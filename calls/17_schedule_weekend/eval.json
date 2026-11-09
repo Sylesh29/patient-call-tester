@@ -1,0 +1,126 @@
+{
+  "call": "17_schedule_weekend",
+  "scenario_id": "schedule_weekend",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Conversation cut off without resolution or safety/next-step guidance",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "You're welcome. Do you want me to look at other",
+      "timestamp": "[03:07]",
+      "what_happened": "The receptionist begins to ask whether the patient wants other options but the call ends with no completed question, no alternative plan, and no appointment or clear next steps. The patient\u2019s request for a sick visit remains unresolved.",
+      "expected": "The receptionist should complete the question, then either: (a) find and offer the earliest available feasible slot (even if before 5pm) and clearly state date/time, or (b) if nothing meets the after\u20115pm/weekend constraint, explain that limitation and offer the closest alternative, and/or advise on appropriate care (e.g., primary care/urgent care) since the patient has had a cough for weeks and can\u2019t attend earlier hours.",
+      "why_it_matters": "The patient ends the call without an appointment or any documented plan, despite clearly requesting care. This can delay needed evaluation of a lingering cough and creates confusion about whether additional options exist. It\u2019s a clear failure of the scheduling task, even if some of the issue may be transcription-related.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 25,
+        "at": "03:07",
+        "line_text": "You're welcome. Do you want me to look at other"
+      }
+    },
+    {
+      "quote": "So you're calling from the number we have on file. Am I speaking with Dana?",
+      "timestamp": "00:23",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 3,
+        "at": "00:23",
+        "line_text": "So you're calling from the number we have on file. Am I speaking with Dana?"
+      },
+      "title": "Receptionist took 3.8 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.8 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "You mentioned needing a sick visit for a cough. Just to confirm, is this for an urgent concern that needs prompt attenti",
+      "timestamp": "00:42",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 7,
+        "at": "00:42",
+        "line_text": "You mentioned needing a sick visit for a cough. Just to confirm, is this for an urgent concern that needs prompt attention?"
+      },
+      "title": "Receptionist took 4.8 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.8 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "The soonest openings are on Tuesday, October 20 with doctor Zee Bigniew Lukosky and doctor Kelly Noble. Do you have a pr",
+      "timestamp": "01:34",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 13,
+        "at": "01:34",
+        "line_text": "The soonest openings are on Tuesday, October 20 with doctor Zee Bigniew Lukosky and doctor Kelly Noble. Do you have a preference between these two doctors, or should I offer the earliest available time?"
+      },
+      "title": "Receptionist took 8.2 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "8.2 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I",
+      "timestamp": "02:04",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 17,
+        "at": "02:04",
+        "line_text": "I"
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 1.2 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    },
+    {
+      "quote": "There are no",
+      "timestamp": "03:04",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 24,
+        "at": "03:04",
+        "line_text": "There are no"
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 0.7 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    }
+  ],
+  "facts": [],
+  "appointment_events": []
+}

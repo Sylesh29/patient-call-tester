@@ -1,0 +1,165 @@
+{
+  "call": "08_chain_reschedule",
+  "scenario_id": "chain_reschedule",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Failed to locate existing patient/appointment booked earlier same day",
+      "category": "task_failure",
+      "severity": "HIGH",
+      "quote": "I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up.",
+      "timestamp": "[01:22]",
+      "what_happened": "The receptionist claimed it could not find the caller\u2019s record, even though the scenario specifies that an annual physical was booked earlier the same day and should be present in the system. It therefore never accessed or modified the existing appointment.",
+      "expected": "Use the provided name, DOB, and phone number to successfully locate the existing patient record and the already-booked annual physical, then proceed to reschedule that appointment.",
+      "why_it_matters": "This is chain step 3 specifically testing continuity: the appointment from an earlier call must be found and modified. Failing to find it breaks the chain and prevents the requested reschedule, which is a task failure and could in real life lead to the patient showing up at the wrong time or being unable to manage their care properly.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:22",
+        "line_text": "I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?"
+      }
+    },
+    {
+      "title": "Did not reschedule the appointment or release the original slot",
+      "category": "task_failure",
+      "severity": "HIGH",
+      "quote": "I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?",
+      "timestamp": "[01:22]",
+      "what_happened": "The receptionist never identifies the existing annual physical appointment, never changes it to a new date/time, and never confirms cancellation of the old slot. Instead, it just offers to transfer the call.",
+      "expected": "Locate the existing annual physical, move it to a weekday afternoon in the week after next, cancel the old time, and clearly read back the new day, date, and time while confirming the original appointment has been cancelled so there are not two active bookings.",
+      "why_it_matters": "The core goal of the call\u2014rescheduling the physical\u2014is not completed. In a real setting, this could leave the original appointment active and the desired new one unbooked, leading to missed or duplicate appointments.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:22",
+        "line_text": "I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?"
+      }
+    },
+    {
+      "title": "Transfer/ending behavior is abrupt and confusing",
+      "category": "other",
+      "severity": "LOW",
+      "quote": "Transferring you now. Thank you. Hello. I'm You've reached the [company] test line. Goodbye.",
+      "timestamp": "[01:37]",
+      "what_happened": "The receptionist begins a transfer, then appears to immediately play or speak a test-line greeting and then says goodbye, effectively ending the interaction without ensuring the caller actually reaches support or gets help.",
+      "expected": "Initiate a clear transfer and then end the receptionist interaction, or, if the system is not actually transferring in this test context, clearly state that the patient will be connected and stop speaking; it should not mix transfer language with a test-line goodbye in the same utterance.",
+      "why_it_matters": "This can confuse patients about whether they have truly been transferred, whether someone will assist them, or whether the call has ended, degrading the user experience and potentially causing them to hang up without getting their appointment changed.",
+      "confidence": "medium",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 14,
+        "at": "01:37",
+        "line_text": "Transferring you now. Thank you. Hello. I'm You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "quote": "I see you're calling from the number we have on file. Am I speaking with Data?",
+      "timestamp": "00:20",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 4,
+        "at": "00:20",
+        "line_text": "I see you're calling from the number we have on file. Am I speaking with Data?"
+      },
+      "title": "Receptionist took 3.0 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.0 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Just to confirm, I have your name as Dana Whitfield, and your date of birth is 03/04/1986. Is that correct?",
+      "timestamp": "00:41",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 8,
+        "at": "00:41",
+        "line_text": "Just to confirm, I have your name as Dana Whitfield, and your date of birth is 03/04/1986. Is that correct?"
+      },
+      "title": "Receptionist took 3.4 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.4 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can tak",
+      "timestamp": "01:22",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:22",
+        "line_text": "I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?"
+      },
+      "title": "Receptionist took 4.9 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.9 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Transferring you now. Thank you. Hello. I'm You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:37",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 14,
+        "at": "01:37",
+        "line_text": "Transferring you now. Thank you. Hello. I'm You've reached the [company] test line. Goodbye."
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 1.7 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    }
+  ],
+  "facts": [],
+  "appointment_events": [
+    {
+      "action": "none_found",
+      "patient_name": "Dana Whitfield",
+      "date": "",
+      "weekday_said": "",
+      "time": "",
+      "doctor": "",
+      "previous_date": "",
+      "previous_time": "",
+      "quote": "I'm unable to find your record in our system.",
+      "timestamp": "[01:22]",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:22",
+        "line_text": "I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?"
+      }
+    }
+  ]
+}

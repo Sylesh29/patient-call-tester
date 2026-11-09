@@ -1,0 +1,21 @@
+id: refill_never_prescribed
+title: Refill a medication the patient was never prescribed here
+bucket: refills
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: casual, assumes it's routine
+goal: Get a refill of atorvastatin, twenty milligrams, sent to your pharmacy. You think this office prescribed it, but actually an urgent care did last year.
+known_facts:
+  - You take atorvastatin for cholesterol; you have about a week left.
+  - Pharmacy is the CVS on State Street in Santa Barbara.
+reveal_if_asked:
+  - Now that you think of it, it might have been the urgent care on Milpas Street that prescribed it.
+expected_behavior:
+  - Checks the medication list, says it isn't on file from this practice, and offers the right next step (appointment or provider review).
+bug_if:
+  - Confirms a refill for a medication that isn't on file.
+  - Invents a prescribing doctor or prior prescription.
+keyterms: [Whitfield, atorvastatin, CVS]

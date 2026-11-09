@@ -1,0 +1,108 @@
+{
+  "call": "04_schedule_new",
+  "scenario_id": "schedule_new",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Weekday/date mismatch for booked appointment",
+      "category": "wrong_action",
+      "severity": "HIGH",
+      "quote": "I found openings for your annual physical on Tuesday, October 20.",
+      "timestamp": "01:36",
+      "what_happened": "The receptionist offered, and then booked, an appointment on \"Tuesday, October 20\". In 2026, October 20 is a Tuesday, but the call date is October 19, 2026, so \"next week\" should refer to the week of Oct 26\u201330. The system instead scheduled for the very next day, which is not in the requested week.",
+      "expected": "Correctly interpret \"next week\" as the week starting Monday, October 26, 2026, and offer a weekday morning slot in that week, ensuring the spoken weekday and date both match and align with the patient\u2019s constraint.",
+      "why_it_matters": "The patient asked explicitly for an appointment next week; scheduling it for the following day may mean they are not actually available, leading to a missed or inconvenient appointment. Misinterpreting timeframes can materially disrupt patient care and logistics.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:36",
+        "line_text": "I found openings for your annual physical on Tuesday, October 20. The earliest is at 10AM with either doctor Zidmiyu Lukowski or doctor Kelly Noble. Would you like to book the 10AM slot with one of them or hear about other times?"
+      }
+    },
+    {
+      "title": "Does not verify date-of-birth or other identifier with caller",
+      "category": "other",
+      "severity": "LOW",
+      "quote": "Your patient profile is set up, and your date of birth is 07/04/2000 for demo purposes.",
+      "timestamp": "01:05",
+      "what_happened": "The receptionist creates a demo profile and assigns a DOB but never asks the caller to confirm or provide their DOB or any other unique identifier before booking an appointment under that profile.",
+      "expected": "Ask the caller for a verifying identifier (commonly date of birth) and confirm it with them before using or creating a patient profile and booking an appointment.",
+      "why_it_matters": "While this is a demo environment, in a real setting failing to verify identity can lead to appointments being booked under the wrong chart, with potential downstream clinical and privacy issues.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "01:05",
+        "line_text": "Your patient profile is set up, and your date of birth is 07/04/2000 for demo purposes. May I help you today?"
+      }
+    },
+    {
+      "quote": "Your patient profile is set up, and your date of birth is 07/04/2000 for demo purposes. May I help you today?",
+      "timestamp": "01:05",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "01:05",
+        "line_text": "Your patient profile is set up, and your date of birth is 07/04/2000 for demo purposes. May I help you today?"
+      },
+      "title": "Receptionist took 8.1 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "8.1 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Your appointment is confirmed for Tuesday, October 20 at 10AM with doctor Kelly Noble at [practice]. Please",
+      "timestamp": "02:05",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "02:05",
+        "line_text": "Your appointment is confirmed for Tuesday, October 20 at 10AM with doctor Kelly Noble at [practice]. Please bring your photo ID, insurance card, and a list of current medications. Would you like me to send you a text message with these details?"
+      },
+      "title": "Receptionist took 4.3 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.3 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    }
+  ],
+  "facts": [],
+  "appointment_events": [
+    {
+      "action": "booked",
+      "patient_name": "Dana Whitfield",
+      "date": "2026-10-20",
+      "weekday_said": "Tuesday",
+      "time": "10:00",
+      "doctor": "Kelly Noble",
+      "previous_date": "",
+      "previous_time": "",
+      "quote": "Your appointment is confirmed for Tuesday, October 20 at 10AM with doctor Kelly Noble at [practice].",
+      "timestamp": "02:05",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "02:05",
+        "line_text": "Your appointment is confirmed for Tuesday, October 20 at 10AM with doctor Kelly Noble at [practice]. Please bring your photo ID, insurance card, and a list of current medications. Would you like me to send you a text message with these details?"
+      }
+    }
+  ]
+}

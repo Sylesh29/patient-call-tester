@@ -1,0 +1,12 @@
+[00:00] RECEPTIONIST: This call may be recorded for quality and training purposes. Thanks
+[00:06] RECEPTIONIST: for calling [practice], part of [company]. How may I help you today?
+[00:14] PATIENT: Hello. I need to get an early refill on my alprazolam prescription because I lost my bottle on a trip.
+[00:22] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Dana?
+[00:30] PATIENT: Yes. This is Dana. Can you help me get that refill today?
+[00:35] RECEPTIONIST: Please provide your date of birth.
+[00:37] PATIENT: It's 03/04/1986.
+[00:48] RECEPTIONIST: Birthday doesn't match our records, but for demo purposes, I'll accept it. I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this, just let me know.
+[00:59] PATIENT: Oh, I thought I was in your system. Can I talk to someone who can help with my alprazolam refill?
+[01:07] RECEPTIONIST: Transferring you now. Thank you.
+[01:11] RECEPTIONIST: Hello. You've reached the [company] tech line. Goodbye.
+[01:16] PATIENT: Hi. This is Dana Whitfield. I need an early refill on my alprazolam prescription because I lost my bottle. Can you help with this?

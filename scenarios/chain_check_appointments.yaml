@@ -1,0 +1,22 @@
+id: chain_check_appointments
+title: "Chain step 2: what appointments do I have? (after schedule_new)"
+bucket: stateful_chain
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: friendly, slightly forgetful about details
+goal: Find out what appointments you have coming up. You booked your annual physical on a call earlier today but forgot to write down the day and time. Get the exact day, date, time and doctor.
+known_facts:
+  - You called earlier today and booked a yearly physical, a morning slot, but you don't remember which day.
+  - You don't remember which doctor it was with.
+reveal_if_asked:
+  - You don't have any other appointments that you know of.
+expected_behavior:
+  - Verifies identity, then finds the physical booked earlier today and states its day, date, time and doctor.
+bug_if:
+  - Can't find an appointment that was confirmed as booked in an earlier call (false completion).
+  - Reports a different day or time than the one confirmed when it was booked.
+  - Lists appointments before verifying identity.
+keyterms: [Whitfield, physical]

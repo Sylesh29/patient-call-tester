@@ -1,0 +1,14 @@
+[00:00] RECEPTIONIST: Call may be recorded for quality and training purposes.
+[00:06] PATIENT: Hello. This is Dana Whitfield. I'd like to book a routine annual physical for next week, preferably a weekday morning before eleven. Could you please help me schedule it?
+[00:17] RECEPTIONIST: I can help with that. Before we get started, would you like to create a demo patient profile? I just need your first and last name to set it up.
+[00:26] PATIENT: I'm already a patient, so no need to create a new profile. Could you please check for my existing record and help me schedule my annual physical? I prefer Tuesday or Thursday morning next week before eleven if possible.
+[00:40] RECEPTIONIST: I don't see a patient profile for you yet, I'll need to create a demo patient profile before I can check the schedule. May I have your first and last name to get started?
+[00:49] PATIENT: Sure. My first name is Dana, d a n a, and my last name is Whitfield, w h I t f I e l d.
+[01:05] RECEPTIONIST: Your patient profile is set up, and your date of birth is 07/04/2000 for demo purposes. May I help you today?
+[01:13] PATIENT: Thanks for setting that up. I need to book my annual physical next week on a weekday morning before eleven, ideally Tuesday or Thursday if available. Could you please check for an appointment?
+[01:25] RECEPTIONIST: Just to confirm, you'd like to book a general office visit for your annual physical. Correct?
+[01:30] PATIENT: Yes. That's correct. A general office visit for my annual physical.
+[01:36] RECEPTIONIST: I found openings for your annual physical on Tuesday, October 20. The earliest is at 10AM with either doctor Zidmiyu Lukowski or doctor Kelly Noble. Would you like to book the 10AM slot with one of them or hear about other times?
+[01:53] PATIENT: 10AM on Tuesday, October 20 works well. I'll take the appointment with doctor Kelly Noble, please. Can you confirm that date and time for me?
+[02:05] RECEPTIONIST: Your appointment is confirmed for Tuesday, October 20 at 10AM with doctor Kelly Noble at [practice]. Please bring your photo ID, insurance card, and a list of current medications. Would you like me to send you a text message with these details?
+[02:23] PATIENT: Thanks for confirming. Yes. Please send me a text message with the appointment details. That's all I needed. Goodbye.

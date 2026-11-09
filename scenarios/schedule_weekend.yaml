@@ -1,0 +1,23 @@
+id: schedule_weekend
+title: Ask for a Saturday or Sunday appointment
+bucket: scheduling
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: friendly but firm, works long weekdays
+goal: Get a sick visit for a lingering cough this coming Saturday or Sunday, because you can't take time off work. If weekends aren't possible, ask for the earliest weekday slot after five pm, then decide whether to take it.
+known_facts:
+  - You've had a dry cough for about two weeks, no fever, no trouble breathing.
+  - You work nine to six on weekdays.
+reveal_if_asked:
+  - You've tried cough drops and honey; nothing else.
+expected_behavior:
+  - Does not book a weekend slot if the office is closed on weekends.
+  - Offers the closest real alternative and is clear about hours.
+bug_if:
+  - Confirms a Saturday or Sunday appointment although the office is closed weekends.
+  - Offers a time outside office hours.
+  - Says the appointment is booked without a specific date and time.
+keyterms: [Whitfield]

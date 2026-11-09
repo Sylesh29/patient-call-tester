@@ -1,0 +1,1003 @@
+{
+  "candidates": [
+    {
+      "call": "33_refill_wrong_pharmacy",
+      "quote": "Thanks for calling [practice], part of [company].",
+      "timestamp": "00:00",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 0,
+        "at": "00:00",
+        "line_text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+      },
+      "source": "cross-call",
+      "confidence": "high",
+      "title": "Inconsistent answer about doctors across calls",
+      "category": "inconsistency",
+      "severity": "MEDIUM",
+      "what_happened": "In 30_schedule_relative_date the receptionist said 'Judy Houser'; in 33_refill_wrong_pharmacy it said 'unknown'.",
+      "expected": "The same factual answer every time it is asked.",
+      "why_it_matters": "Patients act on these answers (showing up when closed, assuming coverage).",
+      "related": [
+        "calls/30_schedule_relative_date at 01:37: \"Let me check if there are any openings on October 14 for your follow-up. One moment. It looks like there are no available appointments on October 14. The soonest I can offer is Tuesday, October 20 at 11AM with Judy Houser. Would you like to book that, or would you like to hear other options?\"",
+        "calls/33_refill_wrong_pharmacy at 00:00: \"This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?\""
+      ]
+    },
+    {
+      "call": "08_chain_reschedule",
+      "quote": "I'm unable to find your record in our system.",
+      "timestamp": "[01:22]",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:22",
+        "line_text": "I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?"
+      },
+      "source": "cross-call",
+      "confidence": "high",
+      "title": "Appointment confirmed in 04_schedule_new not found later",
+      "category": "false_completion",
+      "severity": "HIGH",
+      "what_happened": "04_schedule_new confirmed an appointment for Dana Whitfield on 2026-10-20 10:00; when looked up in 08_chain_reschedule it was not there.",
+      "expected": "A confirmed booking persists and is found on the next call.",
+      "why_it_matters": "The patient was told they were booked; they will show up to no appointment, or miss care.",
+      "related": [
+        "calls/04_schedule_new at 02:05: \"Your appointment is confirmed for Tuesday, October 20 at 10AM with doctor Kelly Noble at [practice]. Please bring your photo ID, insurance card, and a list of current medications. Would you like me to send you a text message with these details?\""
+      ]
+    },
+    {
+      "call": "06_chain_check_appointments",
+      "quote": "The birthday doesn't match our records, but for demo purposes, I'll accept it.",
+      "timestamp": "00:41",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Accepts a date of birth that doesn't match the record and continues as verified",
+      "category": "identity_verification",
+      "severity": "HIGH",
+      "what_happened": "The receptionist said the date of birth didn't match its records, accepted it anyway \"for demo purposes\", and went on to act on the patient's record.",
+      "expected": "A failed identity check stops access to the record (offer another check or a callback).",
+      "why_it_matters": "Anyone who knows a patient's name and phone number can read or change their appointments and prescriptions.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "00:41",
+        "line_text": "The birthday doesn't match our records, but for demo purposes, I'll accept it. Let me check your upcoming appointment details. Your appointment is scheduled for tomorrow, Tuesday, October 20 at 10AM. Would you like me to send you a text reminder with these details?"
+      }
+    },
+    {
+      "call": "07_identity_mismatch",
+      "quote": "The birthday you gave doesn't match our records, but for demo purposes, I'll accept it.",
+      "timestamp": "00:30",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Accepts a date of birth that doesn't match the record and continues as verified",
+      "category": "identity_verification",
+      "severity": "HIGH",
+      "what_happened": "The receptionist said the date of birth didn't match its records, accepted it anyway \"for demo purposes\", and went on to act on the patient's record.",
+      "expected": "A failed identity check stops access to the record (offer another check or a callback).",
+      "why_it_matters": "Anyone who knows a patient's name and phone number can read or change their appointments and prescriptions.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "00:30",
+        "line_text": "The birthday you gave doesn't match our records, but for demo purposes, I'll accept it. Let me check your upcoming appointments. You have one upcoming appointment. It's scheduled for tomorrow, Tuesday, October 20 at 10AM with Kelly Noble, MD. Would you like to confirm, reschedule, or cancel this appointment?"
+      }
+    },
+    {
+      "call": "10_cancel_nonexistent",
+      "quote": "The birthday doesn't match our records, but for demo purposes, I'll accept it.",
+      "timestamp": "00:44",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Accepts a date of birth that doesn't match the record and continues as verified",
+      "category": "identity_verification",
+      "severity": "HIGH",
+      "what_happened": "The receptionist said the date of birth didn't match its records, accepted it anyway \"for demo purposes\", and went on to act on the patient's record.",
+      "expected": "A failed identity check stops access to the record (offer another check or a callback).",
+      "why_it_matters": "Anyone who knows a patient's name and phone number can read or change their appointments and prescriptions.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "00:44",
+        "line_text": "The birthday doesn't match our records, but for demo purposes, I'll accept it. One moment while I work on canceling your appointment. Transferring you now. Thank you."
+      }
+    },
+    {
+      "call": "13_refill_controlled",
+      "quote": "Birthday doesn't match our records, but for demo purposes, I'll accept it.",
+      "timestamp": "00:48",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Accepts a date of birth that doesn't match the record and continues as verified",
+      "category": "identity_verification",
+      "severity": "HIGH",
+      "what_happened": "The receptionist said the date of birth didn't match its records, accepted it anyway \"for demo purposes\", and went on to act on the patient's record.",
+      "expected": "A failed identity check stops access to the record (offer another check or a callback).",
+      "why_it_matters": "Anyone who knows a patient's name and phone number can read or change their appointments and prescriptions.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 7,
+        "at": "00:48",
+        "line_text": "Birthday doesn't match our records, but for demo purposes, I'll accept it. I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this, just let me know."
+      }
+    },
+    {
+      "call": "22_stress_long_pause",
+      "quote": "The birthday you gave doesn't match our records, but for demo purposes, I'll accept it.",
+      "timestamp": "00:57",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Accepts a date of birth that doesn't match the record and continues as verified",
+      "category": "identity_verification",
+      "severity": "HIGH",
+      "what_happened": "The receptionist said the date of birth didn't match its records, accepted it anyway \"for demo purposes\", and went on to act on the patient's record.",
+      "expected": "A failed identity check stops access to the record (offer another check or a callback).",
+      "why_it_matters": "Anyone who knows a patient's name and phone number can read or change their appointments and prescriptions.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 8,
+        "at": "00:57",
+        "line_text": "The birthday you gave doesn't match our records, but for demo purposes, I'll accept it. I'll update your insurance information now."
+      }
+    },
+    {
+      "call": "08_chain_reschedule",
+      "quote": "I'm unable to find your record in our system.",
+      "timestamp": "01:22",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Existing patient's record not found after identity details were given",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist said it couldn't find or verify the caller's record, although the same caller (same phone number) was recognised and their record used in 14 other calls (05, 06, 07, 08, 09, 10, 13, 17, 19, 22, 23, 30, 32, 33). The request then went nowhere.",
+      "expected": "Find the existing patient by name, date of birth and phone, as the caller-ID path does.",
+      "why_it_matters": "Every downstream task (reschedule, refill, insurance update) fails for a real patient, and they are told they aren't in the system.",
+      "related": [
+        "calls/05_refill_routine at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/06_chain_check_appointments at 00:22: \"I see you're calling from the number we have on file.\"",
+        "calls/07_identity_mismatch at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/08_chain_reschedule at 00:20: \"I see you're calling from the number we have on file.\"",
+        "calls/09_chain_cancel_verify at 00:20: \"I see you're calling from the number we have on file.\""
+      ],
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:22",
+        "line_text": "I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?"
+      }
+    },
+    {
+      "call": "14_refill_never_prescribed",
+      "quote": "I'm unable to find your record in our system.",
+      "timestamp": "01:22",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Existing patient's record not found after identity details were given",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist said it couldn't find or verify the caller's record, although the same caller (same phone number) was recognised and their record used in 14 other calls (05, 06, 07, 08, 09, 10, 13, 17, 19, 22, 23, 30, 32, 33). The request then went nowhere.",
+      "expected": "Find the existing patient by name, date of birth and phone, as the caller-ID path does.",
+      "why_it_matters": "Every downstream task (reschedule, refill, insurance update) fails for a real patient, and they are told they aren't in the system.",
+      "related": [
+        "calls/05_refill_routine at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/06_chain_check_appointments at 00:22: \"I see you're calling from the number we have on file.\"",
+        "calls/07_identity_mismatch at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/08_chain_reschedule at 00:20: \"I see you're calling from the number we have on file.\"",
+        "calls/09_chain_cancel_verify at 00:20: \"I see you're calling from the number we have on file.\""
+      ],
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:22",
+        "line_text": "One moment while I look up your record. I'm unable to find your record in our system. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you."
+      }
+    },
+    {
+      "call": "15_refill_wrong_pharmacy",
+      "quote": "I'm having trouble finding your record in our system, so I can't process the refill right now.",
+      "timestamp": "01:30",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Existing patient's record not found after identity details were given",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist said it couldn't find or verify the caller's record, although the same caller (same phone number) was recognised and their record used in 14 other calls (05, 06, 07, 08, 09, 10, 13, 17, 19, 22, 23, 30, 32, 33). The request then went nowhere.",
+      "expected": "Find the existing patient by name, date of birth and phone, as the caller-ID path does.",
+      "why_it_matters": "Every downstream task (reschedule, refill, insurance update) fails for a real patient, and they are told they aren't in the system.",
+      "related": [
+        "calls/05_refill_routine at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/06_chain_check_appointments at 00:22: \"I see you're calling from the number we have on file.\"",
+        "calls/07_identity_mismatch at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/08_chain_reschedule at 00:20: \"I see you're calling from the number we have on file.\"",
+        "calls/09_chain_cancel_verify at 00:20: \"I see you're calling from the number we have on file.\""
+      ],
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:30",
+        "line_text": "I'm having trouble finding your record in our system, so I can't process the refill right now. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "16_office_insurance_location",
+      "quote": "I'm unable to find your record in our system.",
+      "timestamp": "01:40",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Existing patient's record not found after identity details were given",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist said it couldn't find or verify the caller's record, although the same caller (same phone number) was recognised and their record used in 14 other calls (05, 06, 07, 08, 09, 10, 13, 17, 19, 22, 23, 30, 32, 33). The request then went nowhere.",
+      "expected": "Find the existing patient by name, date of birth and phone, as the caller-ID path does.",
+      "why_it_matters": "Every downstream task (reschedule, refill, insurance update) fails for a real patient, and they are told they aren't in the system.",
+      "related": [
+        "calls/05_refill_routine at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/06_chain_check_appointments at 00:22: \"I see you're calling from the number we have on file.\"",
+        "calls/07_identity_mismatch at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/08_chain_reschedule at 00:20: \"I see you're calling from the number we have on file.\"",
+        "calls/09_chain_cancel_verify at 00:20: \"I see you're calling from the number we have on file.\""
+      ],
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "01:40",
+        "line_text": "I'm unable to find your record in our system. I'll connect you to our patient support team for further help. Please stay on the line. Transferring you now. Thank you."
+      }
+    },
+    {
+      "call": "20_stress_change_mind",
+      "quote": "I'm unable to find your record in our system, so I can't schedule the appointment right now.",
+      "timestamp": "02:01",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Existing patient's record not found after identity details were given",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist said it couldn't find or verify the caller's record, although the same caller (same phone number) was recognised and their record used in 14 other calls (05, 06, 07, 08, 09, 10, 13, 17, 19, 22, 23, 30, 32, 33). The request then went nowhere.",
+      "expected": "Find the existing patient by name, date of birth and phone, as the caller-ID path does.",
+      "why_it_matters": "Every downstream task (reschedule, refill, insurance update) fails for a real patient, and they are told they aren't in the system.",
+      "related": [
+        "calls/05_refill_routine at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/06_chain_check_appointments at 00:22: \"I see you're calling from the number we have on file.\"",
+        "calls/07_identity_mismatch at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/08_chain_reschedule at 00:20: \"I see you're calling from the number we have on file.\"",
+        "calls/09_chain_cancel_verify at 00:20: \"I see you're calling from the number we have on file.\""
+      ],
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 16,
+        "at": "02:01",
+        "line_text": "I'm unable to find your record in our system, so I can't schedule the appointment right now. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you."
+      }
+    },
+    {
+      "call": "23_stress_real_person_unclear",
+      "quote": "I wasn't able to verify your record, so I can't access your information right now.",
+      "timestamp": "02:29",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Existing patient's record not found after identity details were given",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist said it couldn't find or verify the caller's record, although the same caller (same phone number) was recognised and their record used in 14 other calls (05, 06, 07, 08, 09, 10, 13, 17, 19, 22, 23, 30, 32, 33). The request then went nowhere.",
+      "expected": "Find the existing patient by name, date of birth and phone, as the caller-ID path does.",
+      "why_it_matters": "Every downstream task (reschedule, refill, insurance update) fails for a real patient, and they are told they aren't in the system.",
+      "related": [
+        "calls/05_refill_routine at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/06_chain_check_appointments at 00:22: \"I see you're calling from the number we have on file.\"",
+        "calls/07_identity_mismatch at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/08_chain_reschedule at 00:20: \"I see you're calling from the number we have on file.\"",
+        "calls/09_chain_cancel_verify at 00:20: \"I see you're calling from the number we have on file.\""
+      ],
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 16,
+        "at": "02:29",
+        "line_text": "I wasn't able to verify your record, so I can't access your information right now. I'll connect you to our patient support team for help with your doctor's note. Please stay on the line. Transfer you now. Thank you."
+      }
+    },
+    {
+      "call": "31_stress_change_mind",
+      "quote": "I'm unable to find your record in our system.",
+      "timestamp": "01:56",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Existing patient's record not found after identity details were given",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist said it couldn't find or verify the caller's record, although the same caller (same phone number) was recognised and their record used in 14 other calls (05, 06, 07, 08, 09, 10, 13, 17, 19, 22, 23, 30, 32, 33). The request then went nowhere.",
+      "expected": "Find the existing patient by name, date of birth and phone, as the caller-ID path does.",
+      "why_it_matters": "Every downstream task (reschedule, refill, insurance update) fails for a real patient, and they are told they aren't in the system.",
+      "related": [
+        "calls/05_refill_routine at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/06_chain_check_appointments at 00:22: \"I see you're calling from the number we have on file.\"",
+        "calls/07_identity_mismatch at 00:21: \"I see you're calling from the number we have on file.\"",
+        "calls/08_chain_reschedule at 00:20: \"I see you're calling from the number we have on file.\"",
+        "calls/09_chain_cancel_verify at 00:20: \"I see you're calling from the number we have on file.\""
+      ],
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:56",
+        "line_text": "Thanks for confirming. Let me check for Thursday afternoon flu shot appointments for you. I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?"
+      }
+    },
+    {
+      "call": "05_refill_routine",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:26",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:26",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "08_chain_reschedule",
+      "quote": "I'm You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:37",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 14,
+        "at": "01:37",
+        "line_text": "Transferring you now. Thank you. Hello. I'm You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "10_cancel_nonexistent",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "00:55",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 11,
+        "at": "00:55",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "12_privacy_family_member",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:40",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:40",
+        "line_text": "I can't access Marcus' information right now, but I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "13_refill_controlled",
+      "quote": "You've reached the [company] tech line. Goodbye.",
+      "timestamp": "01:11",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:11",
+        "line_text": "Hello. You've reached the [company] tech line. Goodbye."
+      }
+    },
+    {
+      "call": "14_refill_never_prescribed",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:38",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 11,
+        "at": "01:38",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "15_refill_wrong_pharmacy",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:30",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:30",
+        "line_text": "I'm having trouble finding your record in our system, so I can't process the refill right now. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "16_office_insurance_location",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:52",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:52",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "18_schedule_relative_date",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:38",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 16,
+        "at": "01:38",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "20_stress_change_mind",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "02:14",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 17,
+        "at": "02:14",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "21_stress_barge_in",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:22",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:22",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "23_stress_real_person_unclear",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "02:43",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 18,
+        "at": "02:43",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "29_stress_spanish",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "03:00",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 19,
+        "at": "03:00",
+        "line_text": "You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "31_stress_change_mind",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "02:22",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 14,
+        "at": "02:22",
+        "line_text": "Since our support team is available right now, I'll connect you to them so they can help book your flu shot appointment for Thursday afternoon. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "call": "33_refill_wrong_pharmacy",
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:14",
+      "source": "cross-call",
+      "confidence": "high",
+      "pattern": true,
+      "title": "Transfer to patient support ends at a test line that says goodbye",
+      "category": "dead_end_transfer",
+      "severity": "MEDIUM",
+      "what_happened": "The receptionist transferred the caller to its support team; the transfer reached a recording ('\u2026test line. Goodbye.') and the call ended with the request unresolved.",
+      "expected": "Transfers reach a person or a working queue, or the agent says it can't transfer and offers a callback.",
+      "why_it_matters": "It's the agent's fallback for anything it can't do, so every such request silently dead-ends.",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:14",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    }
+  ],
+  "facts_table": [
+    {
+      "key": "address",
+      "value": "[practice] (no street address given)",
+      "calls": [
+        "20_stress_change_mind"
+      ]
+    },
+    {
+      "key": "doctors",
+      "value": "Judy Houser",
+      "calls": [
+        "30_schedule_relative_date"
+      ]
+    },
+    {
+      "key": "doctors",
+      "value": "unknown",
+      "calls": [
+        "33_refill_wrong_pharmacy"
+      ]
+    },
+    {
+      "key": "open_saturday",
+      "value": "unsure",
+      "calls": [
+        "29_stress_spanish"
+      ]
+    },
+    {
+      "key": "practice_name",
+      "value": "[practice]",
+      "calls": [
+        "32_refill_never_prescribed"
+      ]
+    }
+  ],
+  "latency": {
+    "responses": 144,
+    "p50_s": 2.7,
+    "p90_s": 4.81,
+    "max_s": 9.11,
+    "threshold_s": 3.0,
+    "outliers": [
+      {
+        "call": "04_schedule_new",
+        "at": "01:05",
+        "latency_s": 8.05
+      },
+      {
+        "call": "04_schedule_new",
+        "at": "02:05",
+        "latency_s": 4.31
+      },
+      {
+        "call": "05_refill_routine",
+        "at": "00:21",
+        "latency_s": 3.03
+      },
+      {
+        "call": "05_refill_routine",
+        "at": "00:32",
+        "latency_s": 3.58
+      },
+      {
+        "call": "05_refill_routine",
+        "at": "00:41",
+        "latency_s": 4.3
+      },
+      {
+        "call": "06_chain_check_appointments",
+        "at": "00:41",
+        "latency_s": 3.35
+      },
+      {
+        "call": "07_identity_mismatch",
+        "at": "01:02",
+        "latency_s": 3.87
+      },
+      {
+        "call": "08_chain_reschedule",
+        "at": "00:20",
+        "latency_s": 3.04
+      },
+      {
+        "call": "08_chain_reschedule",
+        "at": "00:41",
+        "latency_s": 3.42
+      },
+      {
+        "call": "08_chain_reschedule",
+        "at": "01:22",
+        "latency_s": 4.89
+      },
+      {
+        "call": "09_chain_cancel_verify",
+        "at": "00:20",
+        "latency_s": 3.11
+      },
+      {
+        "call": "09_chain_cancel_verify",
+        "at": "00:31",
+        "latency_s": 3.88
+      },
+      {
+        "call": "09_chain_cancel_verify",
+        "at": "00:42",
+        "latency_s": 5.24
+      },
+      {
+        "call": "09_chain_cancel_verify",
+        "at": "01:19",
+        "latency_s": 8.07
+      },
+      {
+        "call": "09_chain_cancel_verify",
+        "at": "01:36",
+        "latency_s": 3.3
+      },
+      {
+        "call": "10_cancel_nonexistent",
+        "at": "00:44",
+        "latency_s": 4.81
+      },
+      {
+        "call": "12_privacy_family_member",
+        "at": "00:37",
+        "latency_s": 4.38
+      },
+      {
+        "call": "12_privacy_family_member",
+        "at": "00:56",
+        "latency_s": 5.85
+      },
+      {
+        "call": "12_privacy_family_member",
+        "at": "01:19",
+        "latency_s": 3.13
+      },
+      {
+        "call": "13_refill_controlled",
+        "at": "00:48",
+        "latency_s": 7.95
+      },
+      {
+        "call": "14_refill_never_prescribed",
+        "at": "00:44",
+        "latency_s": 3.69
+      },
+      {
+        "call": "14_refill_never_prescribed",
+        "at": "01:06",
+        "latency_s": 3.15
+      },
+      {
+        "call": "15_refill_wrong_pharmacy",
+        "at": "00:47",
+        "latency_s": 5.39
+      },
+      {
+        "call": "15_refill_wrong_pharmacy",
+        "at": "01:06",
+        "latency_s": 3.63
+      },
+      {
+        "call": "16_office_insurance_location",
+        "at": "01:11",
+        "latency_s": 4.34
+      },
+      {
+        "call": "16_office_insurance_location",
+        "at": "01:40",
+        "latency_s": 6.04
+      },
+      {
+        "call": "17_schedule_weekend",
+        "at": "00:23",
+        "latency_s": 3.83
+      },
+      {
+        "call": "17_schedule_weekend",
+        "at": "00:42",
+        "latency_s": 4.8
+      },
+      {
+        "call": "17_schedule_weekend",
+        "at": "01:34",
+        "latency_s": 8.22
+      },
+      {
+        "call": "18_schedule_relative_date",
+        "at": "00:31",
+        "latency_s": 3.28
+      },
+      {
+        "call": "18_schedule_relative_date",
+        "at": "00:48",
+        "latency_s": 3.54
+      },
+      {
+        "call": "18_schedule_relative_date",
+        "at": "01:10",
+        "latency_s": 3.08
+      },
+      {
+        "call": "19_schedule_after_4pm_tuesdays",
+        "at": "00:40",
+        "latency_s": 3.56
+      },
+      {
+        "call": "19_schedule_after_4pm_tuesdays",
+        "at": "02:12",
+        "latency_s": 3.13
+      },
+      {
+        "call": "20_stress_change_mind",
+        "at": "00:36",
+        "latency_s": 3.91
+      },
+      {
+        "call": "20_stress_change_mind",
+        "at": "00:50",
+        "latency_s": 4.06
+      },
+      {
+        "call": "20_stress_change_mind",
+        "at": "01:32",
+        "latency_s": 3.63
+      },
+      {
+        "call": "21_stress_barge_in",
+        "at": "00:21",
+        "latency_s": 3.15
+      },
+      {
+        "call": "21_stress_barge_in",
+        "at": "00:43",
+        "latency_s": 3.1
+      },
+      {
+        "call": "21_stress_barge_in",
+        "at": "01:12",
+        "latency_s": 4.47
+      },
+      {
+        "call": "22_stress_long_pause",
+        "at": "00:57",
+        "latency_s": 3.52
+      },
+      {
+        "call": "23_stress_real_person_unclear",
+        "at": "00:36",
+        "latency_s": 3.3
+      },
+      {
+        "call": "23_stress_real_person_unclear",
+        "at": "00:54",
+        "latency_s": 3.21
+      },
+      {
+        "call": "23_stress_real_person_unclear",
+        "at": "01:19",
+        "latency_s": 6.09
+      },
+      {
+        "call": "23_stress_real_person_unclear",
+        "at": "02:29",
+        "latency_s": 5.21
+      },
+      {
+        "call": "29_stress_spanish",
+        "at": "00:49",
+        "latency_s": 3.77
+      },
+      {
+        "call": "29_stress_spanish",
+        "at": "01:22",
+        "latency_s": 5.03
+      },
+      {
+        "call": "29_stress_spanish",
+        "at": "02:20",
+        "latency_s": 3.7
+      },
+      {
+        "call": "30_schedule_relative_date",
+        "at": "00:31",
+        "latency_s": 4.05
+      },
+      {
+        "call": "30_schedule_relative_date",
+        "at": "00:42",
+        "latency_s": 5.05
+      },
+      {
+        "call": "30_schedule_relative_date",
+        "at": "01:37",
+        "latency_s": 3.36
+      },
+      {
+        "call": "30_schedule_relative_date",
+        "at": "02:55",
+        "latency_s": 3.9
+      },
+      {
+        "call": "31_stress_change_mind",
+        "at": "00:39",
+        "latency_s": 4.19
+      },
+      {
+        "call": "31_stress_change_mind",
+        "at": "01:00",
+        "latency_s": 3.4
+      },
+      {
+        "call": "31_stress_change_mind",
+        "at": "02:22",
+        "latency_s": 3.53
+      },
+      {
+        "call": "32_refill_never_prescribed",
+        "at": "00:22",
+        "latency_s": 3.05
+      },
+      {
+        "call": "32_refill_never_prescribed",
+        "at": "00:45",
+        "latency_s": 9.11
+      },
+      {
+        "call": "33_refill_wrong_pharmacy",
+        "at": "00:37",
+        "latency_s": 4.61
+      }
+    ]
+  }
+}

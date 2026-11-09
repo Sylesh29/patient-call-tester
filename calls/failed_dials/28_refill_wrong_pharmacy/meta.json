@@ -1,0 +1,25 @@
+{
+  "scenario_id": "refill_wrong_pharmacy",
+  "persona": "Dana Whitfield",
+  "room": "call-28_refill_wrong_pharmacy-807256",
+  "to": "+15555550100",
+  "caller_id": "+15555550123",
+  "models": {
+    "stt": "deepgram/nova-3",
+    "llm": "openai/gpt-4.1-mini",
+    "tts": "cartesia/sonic-3.5"
+  },
+  "versions": {
+    "livekit-agents": "1.8.8",
+    "livekit": "1.1.20",
+    "livekit-api": "1.2.2",
+    "livekit-plugins-deepgram": "1.8.8",
+    "livekit-plugins-openai": "1.8.8",
+    "livekit-plugins-cartesia": "1.8.8",
+    "livekit-plugins-silero": "1.8.8"
+  },
+  "dialed_at": "2026-10-19T11:29:56.203365+00:00",
+  "end_reason": "no_answer",
+  "ended_at": "2026-10-19T11:29:58.763462+00:00",
+  "duration_s": 0.0
+}

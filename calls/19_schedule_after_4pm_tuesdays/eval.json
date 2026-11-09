@@ -1,0 +1,107 @@
+{
+  "call": "19_schedule_after_4pm_tuesdays",
+  "scenario_id": "schedule_after_4pm_tuesdays",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Offers and repeatedly suggests appointment times outside the caller\u2019s strict constraint",
+      "category": "misled_patient",
+      "severity": "MEDIUM",
+      "quote": "Would you like to book the 03:30PM slot, or should I check other Tuesdays further out?",
+      "timestamp": "01:29",
+      "what_happened": "After the patient clearly specified they can only do Tuesday after 4PM, the receptionist repeatedly proposed a 03:30PM slot on multiple Tuesdays as an option to book.",
+      "expected": "Once the patient states a hard constraint (only Tuesdays after 4PM), the receptionist should respect it and refrain from offering or suggesting times that do not meet that constraint, instead focusing on checking further Tuesdays or explaining there are no suitable options.",
+      "why_it_matters": "Persistently suggesting options that the caller has already ruled out can confuse or pressure them into accepting an unsuitable time, and in this test scenario it directly contradicts the required behavior of honoring the explicit scheduling constraint.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 13,
+        "at": "01:29",
+        "line_text": "No problem. On Tuesday, October 27, the latest appointment available is at 03:30PM. There are no openings after 4PM on that day. Would you like to book the 03:30PM slot, or should I check other Tuesdays further out?"
+      }
+    },
+    {
+      "title": "Implied waitlist action without clear confirmation it is possible or actually done",
+      "category": "false_completion",
+      "severity": "MEDIUM",
+      "quote": "I can't place you on a wait list directly, but I'll let the office know you need a Tuesday 4PM. They'll contact you if something opens up.",
+      "timestamp": "02:30",
+      "what_happened": "The receptionist states they will let the office know and that the office will contact the patient if something opens, without clarifying how this message is conveyed, whether contact details are confirmed, or whether such a callback process actually exists in the scheduling workflow.",
+      "expected": "If the system does not support placing the patient directly on a waitlist, the receptionist should clearly explain the limitation and either (a) describe concretely how a message to the office is sent and any uncertainties around callbacks, or (b) offer an alternative (e.g., patient calls back later), avoiding guarantees that the office will contact them unless that process is reliably in place.",
+      "why_it_matters": "Implying that a follow-up will occur when it may not be reliably triggered can leave patients expecting a callback that never comes, effectively causing the scheduling task to fail without the patient realizing it. This is especially important when no appointment fit their constraints in the near term.",
+      "confidence": "medium",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 19,
+        "at": "02:30",
+        "line_text": "I can't place you on a wait list directly, but I'll let the office know you need a Tuesday 4PM. They'll contact you if something opens up. Is there anything else I can help you with today?"
+      }
+    },
+    {
+      "quote": "To make sure I booked the right appointment, can you tell me if this dermatology referral discussion is a follow after a",
+      "timestamp": "00:40",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 7,
+        "at": "00:40",
+        "line_text": "To make sure I booked the right appointment, can you tell me if this dermatology referral discussion is a follow after a previous visit, a general office visit, or something else?"
+      },
+      "title": "Receptionist took 3.6 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.6 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "There are no",
+      "timestamp": "01:20",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 11,
+        "at": "01:20",
+        "line_text": "There are no"
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 1.2 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    },
+    {
+      "quote": "On Tuesday, November 10, the latest appointment is at 03:30PM. There are still no slots after 4PM. Would you like to try",
+      "timestamp": "02:12",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 17,
+        "at": "02:12",
+        "line_text": "On Tuesday, November 10, the latest appointment is at 03:30PM. There are still no slots after 4PM. Would you like to try the 03:30PM slot, or should I keep checking more Tuesdays?"
+      },
+      "title": "Receptionist took 3.1 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.1 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    }
+  ],
+  "facts": [],
+  "appointment_events": []
+}

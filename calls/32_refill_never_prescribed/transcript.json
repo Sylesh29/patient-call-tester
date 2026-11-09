@@ -1,0 +1,132 @@
+{
+  "call": "32_refill_never_prescribed",
+  "scenario_id": "refill_never_prescribed",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "fe1fc4b2-1a62-45e2-97e4-bf34477ee96d",
+    "recording_start_utc": "Mon, 19 Oct 2026 14:09:05 +0000",
+    "recording_duration_s": 85,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.78,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 4,
+      "latency_p50_s": 2.77,
+      "latency_p90_s": 7.29,
+      "latency_max_s": 9.11,
+      "talked_over_other": []
+    },
+    "patient": {
+      "responses": 5,
+      "latency_p50_s": 1.71,
+      "latency_p90_s": 2.12,
+      "latency_max_s": 2.32,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:22",
+        "latency_s": 3.05,
+        "text": "I see you're calling from the number we have on file. Am I speaking with Dana?"
+      },
+      {
+        "at": "00:45",
+        "latency_s": 9.11,
+        "text": "I don't see any medications on your chart that I can refill right now. If you'd "
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.69,
+    "llm_ttft_p50_s": 0.56,
+    "tts_ttfb_p50_s": 0.15,
+    "llm_tokens": {
+      "prompt": 15196,
+      "completion": 217
+    },
+    "tts_characters": 347,
+    "stt_audio_s": 80.2
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 11.76,
+      "text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 14.07,
+      "end": 19.04,
+      "text": "Hi. I need to get a refill of atorvastatin twenty milligrams sent to my pharmacy.",
+      "response_latency_s": 2.32
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 22.09,
+      "end": 26.16,
+      "text": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "response_latency_s": 3.05
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 27.88,
+      "end": 29.56,
+      "text": "Yes. That's me.",
+      "response_latency_s": 1.71
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 31.05,
+      "end": 32.57,
+      "text": "Please provide your date of birth.",
+      "response_latency_s": 1.49
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 34.2,
+      "end": 36.44,
+      "text": "It's 03/04/1986.",
+      "response_latency_s": 1.63
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 45.55,
+      "end": 52.59,
+      "text": "I don't see any medications on your chart that I can refill right now. If you'd like to speak with our support team about this, just let me know.",
+      "response_latency_s": 9.11
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 54.23,
+      "end": 60.63,
+      "text": "Oh, I think the atorvastatin might have been prescribed by urgent care on Milpas Street, not your office. Could you still help?",
+      "response_latency_s": 1.64
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 63.13,
+      "end": 78.33,
+      "text": "Since the prescription was from another clinic, I can't process the refill here. You'll need to contact the provider who originally prescribed it or let your pharmacy know so they can reach out to that office directly. If you need anything else from [practice], I'm here to help.",
+      "response_latency_s": 2.5
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 80.15,
+      "end": 84.95,
+      "text": "Okay. I'll ask the pharmacy to contact urgent care then. Thanks for your help. Bye.",
+      "response_latency_s": 1.83
+    }
+  ]
+}

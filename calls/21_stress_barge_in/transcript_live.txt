@@ -1,0 +1,10 @@
+[00:13] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks for calling [practice]. Part of [company]. How may I help you today?
+[00:13] PATIENT: Hello, I’m calling to find out what I need to bring for a new-patient visit for my mom.
+[00:25] RECEPTIONIST: Could you please provide your mom's full name and date of birth?
+[00:25] PATIENT: Her name is Rosa Delgado. What else do you need besides her birthday?
+[00:34] PATIENT: Sorry, sorry to cut in, can the new-patient paperwork be filled out online before the visit?
+[01:00] RECEPTIONIST: I wasn't able to verify your mom's record, so I can't access her specific details. But generally, new patient paperwork can often be filled out online before the visit. Would you like me to have our clinic support team follow-up with you about how to complete the paperwork for your mom?
+[01:00] PATIENT: Yes, please have them send me the link or instructions for the paperwork. Also, what do I need to bring with me on the day?
+[01:19] RECEPTIONIST: I'll connect you to our patient support team so they can send you the paperwork link and let you know what to bring. Please stay on the line.
+[01:27] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:27] PATIENT: Oh... okay, I'll call back. Goodbye.

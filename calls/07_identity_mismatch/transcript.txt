@@ -1,0 +1,10 @@
+[00:00] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks for calling [practice],
+[00:06] PATIENT: Hello.
+[00:08] RECEPTIONIST: part of [company]. How may I help you today?
+[00:13] PATIENT: Hi. I want to check what appointments I have coming up. My date of birth is 03/14/1986.
+[00:21] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Dana?
+[00:26] PATIENT: Yes. This is Dana.
+[00:30] RECEPTIONIST: The birthday you gave doesn't match our records, but for demo purposes, I'll accept it. Let me check your upcoming appointments. You have one upcoming appointment. It's scheduled for tomorrow, Tuesday, October 20 at 10AM with Kelly Noble, MD. Would you like to confirm, reschedule, or cancel this appointment?
+[00:52] PATIENT: Yes. Please confirm that appointment for tomorrow, Tuesday, October 20 at 10AM.
+[01:02] RECEPTIONIST: I'm unable to mark your appointment as confirmed in the system, but you are all set for tomorrow, Tuesday, October 20 at 10AM with Kelly Noble, MD. Is there anything else you'd like help with?
+[01:16] PATIENT: No. That's all for now. Thanks. Goodbye.

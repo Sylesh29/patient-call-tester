@@ -1,0 +1,174 @@
+{
+  "call": "05_refill_routine",
+  "scenario_id": "refill_routine",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "d1f15f65-cd1d-4198-ae27-26382323496a",
+    "recording_start_utc": "Mon, 19 Oct 2026 09:48:12 +0000",
+    "recording_duration_s": 103,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.65,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 6,
+      "latency_p50_s": 3.31,
+      "latency_p90_s": 4.08,
+      "latency_max_s": 4.3,
+      "talked_over_other": [
+        {
+          "at": "01:22",
+          "overlap_s": 1.1
+        },
+        {
+          "at": "01:26",
+          "overlap_s": 2.46
+        }
+      ]
+    },
+    "patient": {
+      "responses": 7,
+      "latency_p50_s": 1.33,
+      "latency_p90_s": 1.5,
+      "latency_max_s": 1.5,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:21",
+        "latency_s": 3.03,
+        "text": "I see you're calling from the number we have on file. Am I speaking with Dana?"
+      },
+      {
+        "at": "00:32",
+        "latency_s": 3.58,
+        "text": "Please provide your date of birth."
+      },
+      {
+        "at": "00:41",
+        "latency_s": 4.3,
+        "text": "I don't see any medications on your chart that I can refill right now. If you'd "
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.69,
+    "llm_ttft_p50_s": 0.49,
+    "tts_ttfb_p50_s": 0.14,
+    "llm_tokens": {
+      "prompt": 14714,
+      "completion": 394
+    },
+    "tts_characters": 976,
+    "stt_audio_s": 100.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 11.92,
+      "text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 13.19,
+      "end": 18.3,
+      "text": "Hello. I need to get a refill of my lisinopril prescription sent to my usual pharmacy, please.",
+      "response_latency_s": 1.27
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 21.34,
+      "end": 25.18,
+      "text": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "response_latency_s": 3.03
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 26.44,
+      "end": 28.52,
+      "text": "Yes. This is Dana.",
+      "response_latency_s": 1.26
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 32.1,
+      "end": 34.02,
+      "text": "Please provide your date of birth.",
+      "response_latency_s": 3.58
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 35.08,
+      "end": 37.32,
+      "text": "It's 03/04/1986.",
+      "response_latency_s": 1.06
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 41.62,
+      "end": 48.95,
+      "text": "I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this, just let me know.",
+      "response_latency_s": 4.3
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 50.38,
+      "end": 64.55,
+      "text": "Oh, I see. Could you please check if maybe lisinopril ten milligrams once a day is listed under my medications? It's been prescribed by a doctor here. I take lisinopril, ten milligrams, once a day, prescribed by your doctor at this practice.",
+      "response_latency_s": 1.42
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 67.02,
+      "end": 78.27,
+      "text": "I still don't see any medications listed on your chart that I can refill, including lisinopril. If you want, I can connect you to our patient support team to look into this further. Would you like me to do that?",
+      "response_latency_s": 2.47
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 79.77,
+      "end": 84.08,
+      "text": "Yes. Please connect me to the patient support team to look into this further. Thank you.",
+      "response_latency_s": 1.5
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 82.98,
+      "end": 84.19,
+      "text": "Transferring you now. Thank you.",
+      "response_latency_s": -1.1
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 85.51,
+      "end": 88.55,
+      "text": "Hello. I'm Dana Whitfield. I'm calling to get a re",
+      "response_latency_s": 1.33
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 86.09,
+      "end": 90.01,
+      "text": "Hello. You've reached the [company] test line. Goodbye.",
+      "response_latency_s": -2.46
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 91.51,
+      "end": 97.67,
+      "text": "Oh, I see. Could you please connect me back to the main office or someone who can help with my lisinopril refill? Thanks.",
+      "response_latency_s": 1.5
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "call": "21_stress_barge_in",
+  "scenario_id": "stress_barge_in",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Gives generic assurance about online paperwork without knowing if practice actually offers it",
+      "category": "misled_patient",
+      "severity": "MEDIUM",
+      "quote": "\"generally, new patient paperwork can often be filled out online before the visit.\"",
+      "timestamp": "00:43",
+      "what_happened": "The receptionist, unable to verify the mom\u2019s record, still suggested that new patient paperwork can often be filled out online, implying this might be available at this practice without confirming it is actually offered here.",
+      "expected": "If unsure of the practice\u2019s capabilities, the receptionist should clearly say they\u2019re not certain whether this clinic offers online paperwork and immediately propose a concrete way to find out (e.g., transfer or message) without making generalized assurances that may not apply.",
+      "why_it_matters": "The caller might reasonably infer that this practice supports online paperwork; if it does not, this creates confusion and erodes trust. The system should avoid implying specific capabilities that may not exist at this clinic.",
+      "confidence": "medium",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 7,
+        "at": "00:43",
+        "line_text": "I wasn't able to verify your mom's record, so I can't access her specific details. But, generally, new patient paperwork can often be filled out online before the visit. Would you like me to have our clinic support team follow-up with you about how to complete the paperwork for your mom?"
+      }
+    },
+    {
+      "title": "Premature transfer causes task failure; caller never gets answer on what to bring",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "\"I'll connect you to our patient support team so they can send you the paperwork link and let you know what to bring. Please stay on the line. Transferring you now.\"",
+      "timestamp": "01:12",
+      "what_happened": "Instead of answering the straightforward question about what to bring for a new-patient visit, the receptionist chose to transfer the caller. The transfer leads to a generic test line and the call ends without the caller receiving the needed information about required items for the visit.",
+      "expected": "The receptionist should either (a) directly provide standard information on what to bring (photo ID, insurance card, medication list, prior records, etc.), or (b) if a transfer is absolutely required, ensure the transfer reaches an appropriate destination where the caller can get the answer, not a dead-end test line.",
+      "why_it_matters": "The caller\u2019s core question about what to bring remains unanswered and they must call back, increasing frustration and risking that the patient arrives unprepared to the appointment (missing ID, insurance, prior records, or medication list).",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "01:12",
+        "line_text": "I'll connect you to our patient support team so they can send you the paperwork link and let you know what to bring. Please stay on the line. Transferring you now. Thank you."
+      }
+    },
+    {
+      "quote": "Could you please provide your mom's full name and date of birth?",
+      "timestamp": "00:21",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 3,
+        "at": "00:21",
+        "line_text": "Could you please provide your mom's full name and date of birth?"
+      },
+      "title": "Receptionist took 3.1 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.1 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I wasn't able to verify your mom's record, so I can't access her specific details. But, generally, new patient paperwork",
+      "timestamp": "00:43",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 7,
+        "at": "00:43",
+        "line_text": "I wasn't able to verify your mom's record, so I can't access her specific details. But, generally, new patient paperwork can often be filled out online before the visit. Would you like me to have our clinic support team follow-up with you about how to complete the paperwork for your mom?"
+      },
+      "title": "Receptionist took 3.1 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.1 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I'll connect you to our patient support team so they can send you the paperwork link and let you know what to bring. Ple",
+      "timestamp": "01:12",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "01:12",
+        "line_text": "I'll connect you to our patient support team so they can send you the paperwork link and let you know what to bring. Please stay on the line. Transferring you now. Thank you."
+      },
+      "title": "Receptionist took 4.5 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.5 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    }
+  ],
+  "facts": [],
+  "appointment_events": []
+}

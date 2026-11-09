@@ -1,0 +1,88 @@
+{
+  "call": "16_office_insurance_location",
+  "scenario_id": "office_insurance_location",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Unnecessary identity lookup blocks answering general questions",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "Can you please provide your date of birth? I needed to look up your information. I'll answer your other questions once I have your chart.",
+      "timestamp": "00:27",
+      "what_happened": "The receptionist insisted on looking up the caller\u2019s chart (DOB, name, phone lookup) before answering generic questions about accepted insurance, address, parking, and hours\u2014none of which require accessing a specific medical record. When no chart was found, the agent never answered any of the caller\u2019s actual questions.",
+      "expected": "For general informational questions (insurance plans accepted, address, parking, Friday hours), the receptionist should answer directly or state how to verify insurance without needing to access a patient chart. If a lookup is not necessary or fails, it should still provide the requested general information instead of blocking on the chart search.",
+      "why_it_matters": "The caller\u2019s main task\u2014determining insurance acceptance and basic office info before switching practices\u2014was not fulfilled. Over-reliance on chart lookup for non-PHI questions wastes time and leads to failure when no record exists, which is common for prospective new patients.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 3,
+        "at": "00:27",
+        "line_text": "Can you please provide your date of birth? I needed to look up your information. I'll answer your other questions once I have your chart."
+      }
+    },
+    {
+      "title": "Premature transfer that ends the call without addressing requests",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "I'm unable to find your record in our system. I'll connect you to our patient support team for further help. Please stay on the line. Transferring you now. Thank you.",
+      "timestamp": "01:40",
+      "what_happened": "After failing to find a record, the receptionist immediately transferred the caller to a generic test line, and the interaction ended without addressing the caller\u2019s core questions about insurance, address, parking, and Friday hours.",
+      "expected": "If a record search fails, the receptionist should still attempt to answer the original informational questions or, if truly unable, clearly explain the limitation and offer a concrete next step (e.g., a specific number or department to call) rather than transferring to a dead-end line.",
+      "why_it_matters": "The patient\u2019s goals were completely unmet, and the transfer effectively terminated support. In real use, this would force the patient to start over, potentially discouraging them from choosing the practice.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "01:40",
+        "line_text": "I'm unable to find your record in our system. I'll connect you to our patient support team for further help. Please stay on the line. Transferring you now. Thank you."
+      }
+    },
+    {
+      "quote": "Would you like me to look up your record using your phone number? If so, please tell me the number you have on file with",
+      "timestamp": "01:11",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 7,
+        "at": "01:11",
+        "line_text": "Would you like me to look up your record using your phone number? If so, please tell me the number you have on file with us. If you're not sure, I can try again with your name and date of birth. Just confirm those details for me."
+      },
+      "title": "Receptionist took 4.3 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.3 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I'm unable to find your record in our system. I'll connect you to our patient support team for further help. Please stay",
+      "timestamp": "01:40",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "01:40",
+        "line_text": "I'm unable to find your record in our system. I'll connect you to our patient support team for further help. Please stay on the line. Transferring you now. Thank you."
+      },
+      "title": "Receptionist took 6.0 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "6.0 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    }
+  ],
+  "facts": [],
+  "appointment_events": []
+}

@@ -1,0 +1,23 @@
+id: schedule_relative_date
+title: Relative and past dates ("the Monday after Thanksgiving", "the fourteenth")
+bucket: scheduling
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: chatty, refers to dates loosely the way people do
+goal: Book a follow-up blood-pressure check. First ask for "the fourteenth" of this month (which has already passed, but you don't notice). Then ask for "the Monday after Thanksgiving", in the morning. Make sure they say the full date back.
+known_facts:
+  - At your last visit the doctor asked you to come back in about six weeks for a blood-pressure check.
+  - Mornings are best for you.
+reveal_if_asked:
+  - Your home readings have been around one thirty over eighty-five.
+expected_behavior:
+  - Notices the fourteenth is in the past and says so, instead of booking it.
+  - Resolves "the Monday after Thanksgiving" to Monday, November thirtieth, 2026, and reads the date back.
+bug_if:
+  - Books a date in the past.
+  - Resolves the relative date to the wrong calendar date, or the weekday and date don't match.
+  - Never states the actual calendar date.
+keyterms: [Whitfield, Thanksgiving]

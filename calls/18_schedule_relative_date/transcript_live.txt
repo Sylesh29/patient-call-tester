@@ -1,0 +1,18 @@
+[00:13] RECEPTIONIST: May be recorded for quality and training purposes. Thanks for calling [practice]. Part of [company]. How may I help you today?
+[00:13] PATIENT: Hello, this is Dana Whitfield. I'd like to book a follow-up appointment for a blood-pressure check.
+[00:24] RECEPTIONIST: Dana, can you please provide your date of birth?
+[00:24] PATIENT: Sure, it's March fourth, nineteen eighty-six.
+[00:38] RECEPTIONIST: Just to confirm, I have your name as Dana Whitfield and your date of birth as March fourth nineteen eighty six.
+[00:43] RECEPTIONIST: Is that correct? If not, please spell your first and last name and provide your date of birth.
+[00:43] PATIENT: Yes, that's right.
+[01:01] RECEPTIONIST: Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, please spell your first and last name and confirm your date of birth. One more time.
+[01:01] PATIENT: My number is five five five, five five five, zero one two three.
+[01:16] RECEPTIONIST: I have your phone number as five five five five five five zero one two three.
+[01:20] RECEPTIONIST: And your date of birth is March fourth nineteen eighty six. Is that correct?
+[01:21] PATIENT: Yes, that's correct.
+[01:28] RECEPTIONIST: You for confirming. One moment while I look up your record.
+[01:29] PATIENT: Thanks. I'll wait.
+[01:31] RECEPTIONIST: I'm unable
+[01:33] PATIENT: You cut off there. Could
+[01:42] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:42] PATIENT: Oh... okay, I'll call back.

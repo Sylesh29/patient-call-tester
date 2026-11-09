@@ -1,0 +1,13 @@
+[00:00] RECEPTIONIST: This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?
+[00:15] PATIENT: Hi. This is Dana Whitfield. I wanted to see if you could refill my atorvastatin prescription, twenty milligrams.
+[00:23] RECEPTIONIST: Please provide your date of birth.
+[00:26] PATIENT: It's 03/04/1986.
+[00:31] RECEPTIONIST: Just to confirm, can you please spell your first and last name for me?
+[00:36] PATIENT: Sure. It's d a n a w h I t f I e l d.
+[00:44] RECEPTIONIST: Would you like me to look up your record using your phone number? If so, please provide the number you have on file with us. If you're not sure, just let me know, and we can confirm your name and date of birth again.
+[00:57] PATIENT: Yeah. Please look it up with my number. It's (555) 555-0123.
+[01:06] RECEPTIONIST: I have your phone number as (555) 555-0123, and your date of birth as 03/04/1986. Is that correct?
+[01:19] PATIENT: Yes. That's right.
+[01:22] RECEPTIONIST: One moment while I look up your record. I'm unable to find your record in our system. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you.
+[01:38] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:43] PATIENT: I think I got disconnected. Hello. This is Dana Whitfield. I need a refill on atorvastatin twenty milligrams.

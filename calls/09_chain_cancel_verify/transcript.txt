@@ -1,0 +1,19 @@
+[00:00] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks
+[00:06] RECEPTIONIST: for calling [practice],
+[00:06] PATIENT: Hello.
+[00:08] RECEPTIONIST: part of [company]. How may I help you today?
+[00:12] PATIENT: Hi. I want to cancel my annual physical appointment that I rescheduled earlier today.
+[00:20] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Dana?
+[00:25] PATIENT: Yes. This is Dana.
+[00:31] RECEPTIONIST: Please provide your date of birth.
+[00:34] PATIENT: It's 03/04/1986.
+[00:42] RECEPTIONIST: You have an appointment with Kelly Noble, MD, on Tuesday, October 20. Is this the appointment you want to cancel?
+[00:50] PATIENT: Yes. Please cancel that appointment. I decided to do the physical through my work clinic instead.
+[00:57] RECEPTIONIST: You want to cancel your appointment with Kelly Noble, MD, on Tuesday, October 20 because you'll do your physical through your work clinic. Is that correct?
+[01:09] PATIENT: Yes. That's right. Please cancel it.
+[01:19] RECEPTIONIST: Your appointment with Kelly Noble, MD on Tuesday, October 20, has been canceled. Is there anything else I can help you with today?
+[01:30] PATIENT: Can you please double check if I have any other appointment scheduled?
+[01:36] RECEPTIONIST: You don't have any other appointments scheduled right now. Would you like to book a new appointment or need help with anything else?
+[01:43] PATIENT: No. I don't wanna book anything new now. Just wanna make sure I have no appointments left.
+[01:50] RECEPTIONIST: You have no appointments left on the schedule. Let me know if you need anything else in the future. Have a great day.
+[01:58] PATIENT: Thanks. Goodbye.

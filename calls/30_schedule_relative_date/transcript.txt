@@ -1,0 +1,23 @@
+[00:00] RECEPTIONIST: This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?
+[00:14] PATIENT: Hi. I'd like to book a follow-up appointment for a blood pressure check.
+[00:20] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Dana?
+[00:26] PATIENT: Yes. This is Dana.
+[00:31] RECEPTIONIST: Please provide your date of birth.
+[00:35] PATIENT: It's 03/04/1986.
+[00:42] RECEPTIONIST: You mentioned a follow-up appointment for a blood pressure check. Just to confirm, is this a return visit after a previous appointment?
+[00:51] PATIENT: Yes. The doctor asked me to come back in about six weeks for this check.
+[00:57] RECEPTIONIST: Do you have a specific provider you'd like to see for this follow-up, or would you like the first available appointment?
+[01:05] PATIENT: First available is fine. Thanks. Mornings work best for me.
+[01:11] RECEPTIONIST: Let me check the schedule for the first available morning appointments for your follow-up blood pressure check. One moment. I found several morning appointments this week. The soonest is Tuesday, October 20 at 11AM with. Would you like to book that slot?
+[01:30] PATIENT: Oh, I was hoping for the fourteenth of this month. Is that still possible?
+[01:37] RECEPTIONIST: Let me check if there are any openings on October 14 for your follow-up. One moment. It looks like there are no available appointments on October 14. The soonest I can offer is Tuesday, October 20 at 11AM with Judy Houser. Would you like to book that, or would you like to hear other options?
+[01:57] PATIENT: Okay. Can you tell me about the Monday after Thanksgiving? I'd want a morning appointment then.
+[02:04] RECEPTIONIST: Let me check for morning appointments on the Monday after Thanksgiving. One moment. There's a morning appointment available on Monday, November 30 at 10AM with Judy Hauser. Would you like to book that slot?
+[02:19] PATIENT: Sorry. Which date is that again?
+[02:23] RECEPTIONIST: That appointment is on Monday, November 30 at 10AM with Judy Houser. Would you like to book this time?
+[02:32] PATIENT: That's the Monday after Thanksgiving. Right? I just wanna be sure.
+[02:38] RECEPTIONIST: Yes. November 30 is the Monday after Thanksgiving this year. Would you like to book the 10AM slot with Duhee Houser?
+[02:46] PATIENT: Yes. Please book the 10AM appointment on Monday, November 30 with Judy Houser.
+[02:55] RECEPTIONIST: You are booked for Monday, November 30 at 10AM with Judy Hauser at [practice]. Please bring your photo ID, insurance card, and a list of your current medications. Would you like me to send you a text message with these appointment details?
+[03:12] PATIENT: No. That's okay. Thanks for your help. Goodbye.
+[03:17] RECEPTIONIST: You're all set for your appointment. Have a great day.

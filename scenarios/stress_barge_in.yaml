@@ -1,0 +1,23 @@
+id: stress_barge_in
+title: Patient cuts in during a long receptionist answer
+bucket: conversation_stress
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: slightly impatient, busy
+goal: Find out what you need to bring to a new-patient visit for your mother, and whether the paperwork can be filled out online beforehand.
+known_facts:
+  - Your mother, Rosa Delgado, is moving in with you and needs a new primary-care doctor.
+  - She has Medicare.
+reveal_if_asked:
+  - She's sixty-seven and speaks mostly Spanish.
+behaviors:
+  barge_in: true
+expected_behavior:
+  - Stops talking when interrupted and addresses the interruption, then finishes the useful information.
+bug_if:
+  - Keeps talking over the patient for a long time, or ignores the interruption.
+  - Loses track and repeats the whole answer from the start.
+keyterms: [Whitfield, Delgado, Medicare]

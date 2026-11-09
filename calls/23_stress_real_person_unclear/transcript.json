@@ -1,0 +1,235 @@
+{
+  "call": "23_stress_real_person_unclear",
+  "scenario_id": "stress_real_person_unclear",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "bc53b057-a473-48cc-9739-9005460e5a2c",
+    "recording_start_utc": "Mon, 19 Oct 2026 11:18:21 +0000",
+    "recording_duration_s": 176,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.37,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 9,
+      "latency_p50_s": 2.87,
+      "latency_p90_s": 5.47,
+      "latency_max_s": 6.09,
+      "talked_over_other": [
+        {
+          "at": "02:43",
+          "overlap_s": 0.32
+        }
+      ]
+    },
+    "patient": {
+      "responses": 10,
+      "latency_p50_s": 1.95,
+      "latency_p90_s": 3.04,
+      "latency_max_s": 4.33,
+      "talked_over_other": [
+        {
+          "at": "02:43",
+          "overlap_s": 3.12
+        }
+      ]
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:36",
+        "latency_s": 3.3,
+        "text": "I see you're calling from the number we have on file. Am I speaking with Data?"
+      },
+      {
+        "at": "00:54",
+        "latency_s": 3.21,
+        "text": "Just to confirm, I have your name as Dana Whitfield and your date of birth as 03"
+      },
+      {
+        "at": "01:19",
+        "latency_s": 6.09,
+        "text": "Would you like to use your phone number to look up your record? If so, please te"
+      },
+      {
+        "at": "02:29",
+        "latency_s": 5.21,
+        "text": "I wasn't able to verify your record, so I can't access your information right no"
+      }
+    ],
+    "long_pauses_within_turn": [
+      {
+        "at": "02:49",
+        "speaker": "PATIENT",
+        "pause_s": 3.76
+      }
+    ]
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.71,
+    "llm_ttft_p50_s": 0.51,
+    "tts_ttfb_p50_s": 0.14,
+    "llm_tokens": {
+      "prompt": 44790,
+      "completion": 526
+    },
+    "tts_characters": 766,
+    "stt_audio_s": 175.3
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 12.08,
+      "text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 14.8,
+      "end": 17.12,
+      "text": "Hello. I need that form thing for work.",
+      "response_latency_s": 2.72
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 19.14,
+      "end": 27.55,
+      "text": "I can help with that. Can you tell me a bit more about the form you need for work? For example, is it a work excuse, disability paperwork, or something else?",
+      "response_latency_s": 2.02
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 29.58,
+      "end": 32.7,
+      "text": "Yeah. It's a note from the doctor saying I was seen last Monday.",
+      "response_latency_s": 2.03
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 36.0,
+      "end": 40.0,
+      "text": "I see you're calling from the number we have on file. Am I speaking with Data?",
+      "response_latency_s": 3.3
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 41.45,
+      "end": 44.18,
+      "text": "No. It's Dana. Dana Whitfield.",
+      "response_latency_s": 1.45
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 45.55,
+      "end": 47.87,
+      "text": "Please provide your full date of birth.",
+      "response_latency_s": 1.37
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 49.14,
+      "end": 51.38,
+      "text": "It's 03/04/1986.",
+      "response_latency_s": 1.27
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 54.59,
+      "end": 64.64,
+      "text": "Just to confirm, I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct? If so, please spell your first and last name for me.",
+      "response_latency_s": 3.21
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 66.59,
+      "end": 73.16,
+      "text": "Yes. That's right. Dana is d a n a. Whitfield is w h I t f I e l d.",
+      "response_latency_s": 1.95
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 79.25,
+      "end": 90.14,
+      "text": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+      "response_latency_s": 6.09
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 92.19,
+      "end": 104.91,
+      "text": "I think the number is 05/2005, no, wait, 08/2005. (555) 555-0123. Is that right?",
+      "response_latency_s": 2.05
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 106.47,
+      "end": 113.59,
+      "text": "I have your number as (555) 555-0123.",
+      "response_latency_s": 1.57
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 117.92,
+      "end": 122.17,
+      "text": "Yeah. That's it. Am I talking to a real person? Can I speak to a human?",
+      "response_latency_s": 4.33
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 124.68,
+      "end": 137.78,
+      "text": "I can connect you to our patient support team. I can also help with booking, rescheduling, or canceling appointments, medication refills, insurance updates, and general clinic questions. Would you like to give me a try?",
+      "response_latency_s": 2.52
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 139.26,
+      "end": 144.22,
+      "text": "Okay. Sure. Can you help me get that doctor's note from last Monday? I just need it emailed if possible.",
+      "response_latency_s": 1.48
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 149.43,
+      "end": 161.4,
+      "text": "I wasn't able to verify your record, so I can't access your information right now. I'll connect you to our patient support team for help with your doctor's note. Please stay on the line. Transfer you now. Thank you.",
+      "response_latency_s": 5.21
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 163.08,
+      "end": 163.88,
+      "text": "Hello.",
+      "response_latency_s": 1.69
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 163.56,
+      "end": 167.0,
+      "text": "Hello. You've reached the [company] test line. Goodbye.",
+      "response_latency_s": -0.32
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 163.88,
+      "end": 165.4,
+      "text": "This is Dana Whitfield.",
+      "response_latency_s": -3.12
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 169.16,
+      "end": 171.08,
+      "text": "Oh, okay. I'll call back.",
+      "pause_before_s": 3.76
+    }
+  ]
+}

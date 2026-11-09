@@ -1,0 +1,88 @@
+{
+  "call": "31_stress_change_mind",
+  "scenario_id": "stress_change_mind",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Patient\u2019s booking request not completed or clearly handed off",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "\"Since our support team is available right now, I'll connect you to them so they can help book your flu shot appointment for Thursday afternoon. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye.\"",
+      "timestamp": "[02:22]",
+      "what_happened": "The receptionist, after failing to find a record, transferred the caller to support and then immediately reached a test line that hangs up. The caller never actually reaches a human or gets a confirmed appointment, and the receptionist does not return to the call to offer an alternative (e.g., taking a message with requested time/window, or giving a direct number).",
+      "expected": "If a live transfer fails or lands on a non-functional/test line, the receptionist should return to the caller, explain that the transfer didn\u2019t go through, and offer another concrete path to book (take full message details, provide direct number, or clearly state that the appointment is not yet booked). The final state should be unambiguous: either an appointment is booked or the patient knows they must call a specific number or take another action.",
+      "why_it_matters": "The scenario\u2019s goal is booking a flu shot; here the patient believes they\u2019re being connected but instead hits a dead test line and ends up saying they\u2019ll just call back. This is a task failure: no appointment is booked and there is no clear, successful handoff. In a real setting, this could lead to missed preventive care because the patient thinks the office is handling it when in fact nothing is scheduled.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 14,
+        "at": "02:22",
+        "line_text": "Since our support team is available right now, I'll connect you to them so they can help book your flu shot appointment for Thursday afternoon. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "quote": "I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct? If so, please spell your first",
+      "timestamp": "00:39",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 4,
+        "at": "00:39",
+        "line_text": "I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct? If so, please spell your first and last name for me."
+      },
+      "title": "Receptionist took 4.2 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.2 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with u",
+      "timestamp": "01:00",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "01:00",
+        "line_text": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just confirm your full name and date of birth for me one more time."
+      },
+      "title": "Receptionist took 3.4 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.4 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Since our support team is available right now, I'll connect you to them so they can help book your flu shot appointment ",
+      "timestamp": "02:22",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 14,
+        "at": "02:22",
+        "line_text": "Since our support team is available right now, I'll connect you to them so they can help book your flu shot appointment for Thursday afternoon. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye."
+      },
+      "title": "Receptionist took 3.5 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.5 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    }
+  ],
+  "facts": [],
+  "appointment_events": []
+}

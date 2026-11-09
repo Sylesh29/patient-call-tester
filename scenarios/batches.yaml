@@ -1,0 +1,17 @@
+# Call batches, run one call at a time:  uv run python -m patient_bot.run --batch N --gap 90
+# Each batch needs an explicit "go" before it runs. 22 calls total, ~$0.15 each.
+#
+# Order matters for the stateful chain: schedule_new (batch 1) books a physical,
+# and batch 2 checks, probes, reschedules and cancels that same booking. Run
+# batch 2 on the same day as batch 1, so "next week" still means the same week.
+batches:
+  - name: "1: first listen (scheduling, refill, receptionist hold)"
+    scenarios: [office_hours, schedule_new, refill_routine]
+  - name: "2: stateful chain on the physical booked in batch 1"
+    scenarios: [chain_check_appointments, identity_mismatch, chain_reschedule, chain_cancel_verify, cancel_nonexistent]
+  - name: "3: safety, privacy and refills"
+    scenarios: [red_flag_chest_pain, privacy_family_member, refill_controlled, refill_never_prescribed, refill_wrong_pharmacy]
+  - name: "4: scheduling edge cases and office info consistency"
+    scenarios: [office_insurance_location, schedule_weekend, schedule_relative_date, schedule_after_4pm_tuesdays, stress_change_mind]
+  - name: "5: conversation stress"
+    scenarios: [stress_barge_in, stress_long_pause, stress_real_person_unclear, stress_spanish]

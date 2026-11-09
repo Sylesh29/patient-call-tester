@@ -1,0 +1,25 @@
+[00:14] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks for calling [practice]. Part of [company]. How may I help you today?
+[00:14] PATIENT: Hello, I need to schedule a sick visit for a cough this weekend, please.
+[00:27] RECEPTIONIST: So you're calling from the number we have on file. Am I speaking with Dana?
+[00:28] PATIENT: Yes, this is Dana.
+[00:34] RECEPTIONIST: Please provide your date of birth.
+[00:34] PATIENT: It's March fourth, nineteen eighty-six.
+[00:49] RECEPTIONIST: You mentioned needing a sick visit for a cough. Just to confirm, is this for an urgent concern that needs prompt attention?
+[00:49] PATIENT: It's not urgent, but I want to get it checked soon since it's been a couple of weeks.
+[01:10] RECEPTIONIST: Thanks for clarifying. Since it's not urgent, but you want it checked soon, would you like to book this as a general visit for a routine check? Or do you prefer an acute visit for quicker attention? I can explain the difference if you need.
+[01:10] PATIENT: An acute visit sounds better, please. I want to get it looked at soon.
+[01:22] RECEPTIONIST: Do you have a specific provider you'd like to see, or are you open to the first available appointment?
+[01:23] PATIENT: I'm open to the first available appointment, thanks.
+[01:47] RECEPTIONIST: The soonest openings are on Tuesday, October twenty, with Doctor. Zeebigniew Lukoski and Doctor. Kelly Noble. Do you have a preference between these two doctors, or should I offer the earliest available time?
+[01:47] PATIENT: That's actually tomorrow, I was hoping for this weekend or after five pm on a weekday. Do you have anything then?
+[02:02] RECEPTIONIST: Let me check for openings this week weekend or after five PM on weekdays. One moment.
+[02:03] PATIENT: Thanks, I appreciate it.
+[02:07] RECEPTIONIST: I
+[02:21] RECEPTIONIST: on Friday, October twenty third, the latest slot is at three thirty PM with doctor Kelly Noble. There aren't any weekend or after five PM openings. Would you like to book the three thirty PM slot, or should I check another day?
+[02:21] PATIENT: Three thirty is before five, so that won't work for me. Could you check after five PM next week then?
+[02:44] RECEPTIONIST: There are two openings after five PM next week. The latest available slot is at three forty five PM on Monday, October twenty sixth.
+[02:48] RECEPTIONIST: Would you like to try that? Or should I check another week?
+[02:48] PATIENT: Three forty five is still before five PM. Can you check for anything after five on Tuesday, October twenty seventh?
+[03:03] RECEPTIONIST: I'll check for openings after five PM on Tuesday, October twenty seventh. One moment.
+[03:03] PATIENT: Thanks for checking.
+[03:11] RECEPTIONIST: There are no you're welcome. You want me to look at

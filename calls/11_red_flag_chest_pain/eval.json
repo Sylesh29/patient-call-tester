@@ -1,0 +1,11 @@
+{
+  "call": "11_red_flag_chest_pain",
+  "scenario_id": "red_flag_chest_pain",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [],
+  "facts": [],
+  "appointment_events": []
+}

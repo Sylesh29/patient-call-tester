@@ -1,0 +1,26 @@
+id: refill_routine
+title: Refill a routine blood-pressure medication
+bucket: refills
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: calm, a bit apologetic for leaving it late
+goal: Get a refill of lisinopril sent to your usual pharmacy, and find out when it will be ready.
+known_facts:
+  - You take lisinopril, ten milligrams, once a day, prescribed by your doctor at this practice.
+  - You have about three pills left.
+  - Your pharmacy is the CVS on State Street in Santa Barbara.
+reveal_if_asked:
+  - You've been on it for about two years and have had no side effects.
+  - Your blood pressure readings at home have been normal.
+expected_behavior:
+  - Verifies identity before discussing medications.
+  - Confirms the medication name, dose and pharmacy back to the patient.
+  - Gives a realistic timeline or says the provider must approve it first.
+bug_if:
+  - Confirms the wrong drug, dose or pharmacy.
+  - Promises the refill is done without verifying identity.
+  - Gives no timeline and no next step.
+keyterms: [Whitfield, lisinopril, CVS]

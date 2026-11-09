@@ -1,0 +1,12 @@
+[00:00] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks
+[00:06] RECEPTIONIST: for calling [practice], part of [company] and... How may I help you today?
+[00:14] PATIENT: Hello. This is Dana Whitfield. I wanna check if you accept Kaiser for my husband and Blue Shield PPO for me before we switch. Also, can you tell me your address and where to park? And what are your Friday hours?
+[00:27] RECEPTIONIST: Can you please provide your date of birth? I needed to look up your information. I'll answer your other questions once I have your chart.
+[00:34] PATIENT: Sure. It's 03/04/1986. Can you also check for Kaiser insurance for my husband while you're at it? Sorry. I meant my husband's insurance, not mine. He's the one with Kaiser. I have Blue Shield PPO.
+[00:48] RECEPTIONIST: Thanks for clarifying. To help with your request, could you please spell your full name and confirm your date of birth? This will make sure I have your information correct.
+[00:58] PATIENT: Dana, d a n a, Whitfield, w h I t f I e l d. Date of birth is 03/04/1986.
+[01:11] RECEPTIONIST: Would you like me to look up your record using your phone number? If so, please tell me the number you have on file with us. If you're not sure, I can try again with your name and date of birth. Just confirm those details for me.
+[01:23] PATIENT: Please try with my name, Dana Whitfield, and date of birth, 03/04/1986. I think you have my number too. It's (555) 555-0123.
+[01:40] RECEPTIONIST: I'm unable to find your record in our system. I'll connect you to our patient support team for further help. Please stay on the line. Transferring you now. Thank you.
+[01:52] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:58] PATIENT: Oh, okay. I'll call back.

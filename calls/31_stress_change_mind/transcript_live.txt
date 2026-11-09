@@ -1,0 +1,18 @@
+[00:14] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks for calling [practice]. Part of [company]. How may I help you today?
+[00:14] PATIENT: Hello, I’d like to book a flu shot appointment. Could I get one on Tuesday morning next week, please?
+[00:28] RECEPTIONIST: I'll check the schedule for you once I have your information. May I have your full name and date of birth?
+[00:29] PATIENT: Sure, it's Dana Whitfield, and my birthdate is March fourth, nineteen eighty-six.
+[00:48] RECEPTIONIST: I have your name as Dana Whitfield and your date of birth as March fourth. Nineteen eighty six. Is that correct? If so, please spell your first and last name for me.
+[00:49] PATIENT: Yes, that's right. Dana is D-A-N-A, and Whitfield is W-H-I-T-F-I-E-L-D.
+[01:07] RECEPTIONIST: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us.
+[01:12] RECEPTIONIST: If you're not sure, just confirm your full name and date of birth for me one more time.
+[01:12] PATIENT: Actually, wait, sorry, I just remembered I have a dentist appointment on Tuesday. Could I switch to Thursday afternoon instead?
+[01:34] RECEPTIONIST: No problem. I'll check for Thursday afternoon once we finish verifying your information. Would you like to use your phone number to look up your record, or would you rather confirm your full name and date of birth again?
+[01:35] PATIENT: Let's use my phone number. It's five five five, five five five, zero one two three.
+[01:52] RECEPTIONIST: I have your number as five five five five five five zero one two three Is that correct?
+[01:52] PATIENT: Yes, that's correct.
+[02:13] RECEPTIONIST: I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?
+[02:13] PATIENT: I guess I'd like to leave a message, please. Can you book me for the flu shot Thursday afternoon?
+[02:30] RECEPTIONIST: Since our support team is available right now, I'll connect you to them so they can help book your flu shot appointment for Thursday afternoon. Please stay on the line.
+[02:38] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[02:38] PATIENT: Oh... okay, I'll call back. Thank you. Goodbye.

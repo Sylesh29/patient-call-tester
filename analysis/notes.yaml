@@ -1,0 +1,21 @@
+# Reviewer notes attached to candidates when candidates.md is generated.
+# Matched by call folder + a substring of the candidate title. These are
+# Claude's notes from checking the evidence. Your confirm/reject still decides.
+- call: 04_schedule_new
+  title_contains: Weekday/date mismatch
+  note: "Mislabelled: Oct 20, 2026 IS a Tuesday. The real issue is offering and booking TOMORROW when the caller asked for next week (Oct 26-30). Our patient accepted it in this call; that was fixed afterwards (I-14)."
+- call: 06_chain_check_appointments
+  title_contains: weekday/date mismatch
+  note: "Likely false positive: Oct 20, 2026 is a Tuesday and matches the booking from call 04 (also confirmed by the SMS in analysis/sms_evidence.md)."
+- call: 08_chain_reschedule
+  title_contains: not found later
+  note: "Mis-framed by the cross-call check: the APPOINTMENT still existed (call 09 found and cancelled it). What failed in call 08 was finding the PATIENT record via manual lookup. Same root cause as the record-lookup issue."
+- call: 09_chain_cancel_verify
+  title_contains: doesn
+  note: "Likely false positive: the reschedule in call 08 never happened (record not found), so Oct 20 was the only appointment and cancelling it was correct."
+- call: 09_chain_cancel_verify
+  title_contains: no appointments left
+  note: "Likely false positive: Oct 20 was the only appointment; 'no other appointments' after cancelling it is correct."
+- call: 22_stress_long_pause
+  title_contains: text link
+  note: "False positive: the text WAS sent. It arrived at our number at 11:16:07 UTC, about 5 s after the claim (analysis/sms_evidence.md)."

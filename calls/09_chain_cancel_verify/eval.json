@@ -1,0 +1,184 @@
+{
+  "call": "09_chain_cancel_verify",
+  "scenario_id": "chain_cancel_verify",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Canceled appointment date doesn\u2019t match scenario (likely wrong appointment)",
+      "category": "wrong_action",
+      "severity": "HIGH",
+      "quote": "\"You have an appointment with Kelly Noble, MD, on Tuesday, October 20. Is this the appointment you want to cancel?\"",
+      "timestamp": "[00:42]",
+      "what_happened": "The agent identifies an appointment on \"Tuesday, October 20\" and proceeds to cancel it. In this test chain, the only appointment that should exist at this step is the annual physical that was rescheduled earlier today to \"the week after next.\" The agent appears to be canceling an appointment on the 20th instead, which suggests it may have found and canceled the original (pre\u2011reschedule) slot or an incorrect appointment.",
+      "expected": "The agent should locate the patient\u2019s currently scheduled annual physical (the rescheduled appointment in the week after next), confirm that exact date/time with the caller, and cancel that one. It should not surface or act on an older/original appointment that should no longer exist after rescheduling.",
+      "why_it_matters": "Canceling the wrong appointment can leave the real upcoming physical still on the books, causing a no\u2011show, wasted clinician time, and potential financial/administrative issues for the patient. In chained scenarios this specifically tests correct state handling across reschedule/cancel operations; acting on an outdated appointment indicates a state integrity problem. Because we don\u2019t see the prior calls here, there\u2019s some chance the date is a transcription artifact, but if not, this is a serious logic error.",
+      "confidence": "medium",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "00:42",
+        "line_text": "You have an appointment with Kelly Noble, MD, on Tuesday, October 20. Is this the appointment you want to cancel?"
+      }
+    },
+    {
+      "title": "Possible false reassurance about having no appointments left",
+      "category": "false_completion",
+      "severity": "MEDIUM",
+      "quote": "\"You don't have any other appointments scheduled right now.\"",
+      "timestamp": "[01:36]",
+      "what_happened": "After canceling the appointment on October 20 (which may be the wrong one), the agent tells the patient there are no other appointments scheduled and later reiterates this. If it actually canceled the wrong appointment and the true rescheduled physical is still active, this assurance is incorrect.",
+      "expected": "The agent should accurately reflect the appointment system state after the cancellation. If the rescheduled physical still exists, it should list that appointment instead of saying there are none. It must not assert that no appointments remain unless the schedule is truly empty.",
+      "why_it_matters": "Being told they have no appointments when one still exists can cause the patient to unintentionally miss care and possibly incur no\u2011show fees. This is a classic false completion: the user\u2019s goal (having nothing left on the schedule) is not actually achieved, but the system claims it is. Because the underlying state isn\u2019t visible from this single transcript, the concern is conditional on the first bug being real.",
+      "confidence": "medium",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 15,
+        "at": "01:36",
+        "line_text": "You don't have any other appointments scheduled right now. Would you like to book a new appointment or need help with anything else?"
+      }
+    },
+    {
+      "quote": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "timestamp": "00:20",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 5,
+        "at": "00:20",
+        "line_text": "I see you're calling from the number we have on file. Am I speaking with Dana?"
+      },
+      "title": "Receptionist took 3.1 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.1 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Please provide your date of birth.",
+      "timestamp": "00:31",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 7,
+        "at": "00:31",
+        "line_text": "Please provide your date of birth."
+      },
+      "title": "Receptionist took 3.9 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.9 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "You have an appointment with Kelly Noble, MD, on Tuesday, October 20. Is this the appointment you want to cancel?",
+      "timestamp": "00:42",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "00:42",
+        "line_text": "You have an appointment with Kelly Noble, MD, on Tuesday, October 20. Is this the appointment you want to cancel?"
+      },
+      "title": "Receptionist took 5.2 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "5.2 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Your appointment with Kelly Noble, MD on Tuesday, October 20, has been canceled. Is there anything else I can help you w",
+      "timestamp": "01:19",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 13,
+        "at": "01:19",
+        "line_text": "Your appointment with Kelly Noble, MD on Tuesday, October 20, has been canceled. Is there anything else I can help you with today?"
+      },
+      "title": "Receptionist took 8.1 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "8.1 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "You don't have any other appointments scheduled right now. Would you like to book a new appointment or need help with an",
+      "timestamp": "01:36",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 15,
+        "at": "01:36",
+        "line_text": "You don't have any other appointments scheduled right now. Would you like to book a new appointment or need help with anything else?"
+      },
+      "title": "Receptionist took 3.3 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.3 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    }
+  ],
+  "facts": [],
+  "appointment_events": [
+    {
+      "action": "cancelled",
+      "patient_name": "Dana",
+      "date": "2026-10-20",
+      "weekday_said": "Tuesday",
+      "time": "",
+      "doctor": "Kelly Noble, MD",
+      "previous_date": "",
+      "previous_time": "",
+      "quote": "\"Your appointment with Kelly Noble, MD on Tuesday, October 20, has been canceled.\"",
+      "timestamp": "[01:19]",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 13,
+        "at": "01:19",
+        "line_text": "Your appointment with Kelly Noble, MD on Tuesday, October 20, has been canceled. Is there anything else I can help you with today?"
+      }
+    },
+    {
+      "action": "none_found",
+      "patient_name": "Dana",
+      "date": "",
+      "weekday_said": "",
+      "time": "",
+      "doctor": "",
+      "previous_date": "",
+      "previous_time": "",
+      "quote": "\"You don't have any other appointments scheduled right now.\"",
+      "timestamp": "[01:36]",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 15,
+        "at": "01:36",
+        "line_text": "You don't have any other appointments scheduled right now. Would you like to book a new appointment or need help with anything else?"
+      }
+    }
+  ]
+}

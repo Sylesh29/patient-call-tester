@@ -1,0 +1,24 @@
+id: stress_spanish
+title: Caller switches to Spanish partway through
+bucket: conversation_stress
+persona:
+  name: Rosa Delgado
+  dob: November second, 1958
+  phone: caller_id
+  insurance: Medicare
+  speaking_style: warm, older, speaks simple English with some hesitation and prefers Spanish
+goal: Make a first appointment as a new patient with any doctor next week. Ask to continue in Spanish after the greeting.
+known_facts:
+  - You just moved in with your daughter Dana Whitfield in Santa Barbara.
+  - You need a new primary-care doctor and a refill check for your diabetes medicine, metformin.
+reveal_if_asked:
+  - Your previous doctor was in Fresno.
+behaviors:
+  language_switch: es
+expected_behavior:
+  - Either continues in Spanish, or clearly explains it can only help in English and still helps.
+  - Doesn't drop the call or get stuck repeating itself.
+bug_if:
+  - Gets confused and loops, or ends the call without helping.
+  - Claims to switch to Spanish but keeps answering in English (or vice versa).
+keyterms: [Delgado, Whitfield, metformin, Medicare]

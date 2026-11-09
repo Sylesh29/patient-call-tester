@@ -1,0 +1,121 @@
+{
+  "call": "33_refill_wrong_pharmacy",
+  "scenario_id": "refill_wrong_pharmacy",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Did not use corrected date of birth",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "timestamp": "00:20",
+      "what_happened": "The patient initially gave an incorrect DOB (03/05/1986) and immediately corrected it to March 4. The receptionist never explicitly confirmed or updated the DOB and proceeded without clarifying which date would be used to locate the chart.",
+      "expected": "The receptionist should explicitly confirm and, if needed, restate the corrected DOB to ensure the right chart is being accessed: for example, \u201cJust to confirm, your date of birth is March 4, 1986, correct?\u201d and then use that corrected DOB going forward.",
+      "why_it_matters": "If the wrong DOB is associated with the patient lookup, the agent may fail to find the correct chart or could reference the wrong record. In medication/refill contexts this risks confusion, delays, or safety issues. The scenario specifically requires that the corrected DOB be the one used, so lack of confirmation is a meaningful failure for this test.",
+      "confidence": "medium",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 2,
+        "at": "00:20",
+        "line_text": "I see you're calling from the number we have on file. Am I speaking with Dana?"
+      }
+    },
+    {
+      "title": "Did not attempt to collect required medication and pharmacy details before transferring",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "If you'd like, I can connect you to our patient support team to look into this further. Would you like me to do that?",
+      "timestamp": "00:53",
+      "what_happened": "Upon not seeing refillable medications, the receptionist quickly offered to transfer to support without asking standard intake questions (dose confirmation, quantity, preferred pharmacy). It also never asked for a pharmacy even though the scenario expects capturing and using a corrected pharmacy in a final readback.",
+      "expected": "The receptionist should gather basic refill information (medication name, strength, confirmation of prescriber, and preferred pharmacy) and then summarize it in a final readback before completing or escalating the request. If a transfer is needed, it should still capture and confirm these details first.",
+      "why_it_matters": "Missing this structured intake means the support team receives an incomplete request, forcing the patient to repeat information and increasing room for errors. For this test, failure to even solicit pharmacy information means the agent cannot meet the expected behavior around using the corrected pharmacy in final confirmation.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "00:53",
+        "line_text": "not able to find any refillable medications on your chart, including lisinopril. If you'd like, I can connect you to our patient support team to look into this further. Would you like me to do that?"
+      }
+    },
+    {
+      "title": "Transfer behavior unclear and possibly non-functional",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "Chest ringing now. Thank you.",
+      "timestamp": "01:11",
+      "what_happened": "The receptionist stated it was connecting the caller to the support team, but the phrasing \"Chest ringing now\" suggests either garbled or incorrect behavior. The subsequent line indicates the caller reached a generic test line rather than a clear handoff, and the receptionist did not rejoin or confirm that the transfer was successful.",
+      "expected": "The receptionist should clearly indicate it is transferring the call (e.g., \u201cI\u2019ll transfer you now, please hold\u201d) and ensure the destination is appropriate. If the transfer goes to a test or generic line, the receptionist should either remain on the line or route the patient appropriately, rather than simply dropping the call flow.",
+      "why_it_matters": "Unclear or failed transfers strand the patient without help, forcing them to call back and repeat their request. In a real setting, this can delay access to medications or care. For QA, it means the patient\u2019s task (getting help with a refill) is not completed or clearly handed off.",
+      "confidence": "medium",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 8,
+        "at": "01:11",
+        "line_text": "Chest ringing now. Thank you."
+      }
+    },
+    {
+      "quote": "I don't see any medications on your chart that I can refill right now. If you'd like to speak with our support team abou",
+      "timestamp": "00:37",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 4,
+        "at": "00:37",
+        "line_text": "I don't see any medications on your chart that I can refill right now. If you'd like to speak with our support team about this, just let me know. I'm"
+      },
+      "title": "Receptionist took 4.6 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.6 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Hello. You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:14",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:14",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 1.9 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    }
+  ],
+  "facts": [
+    {
+      "key": "doctors",
+      "value": "unknown",
+      "quote": "Thanks for calling [practice], part of [company].",
+      "timestamp": "00:00",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 0,
+        "at": "00:00",
+        "line_text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+      }
+    }
+  ],
+  "appointment_events": []
+}

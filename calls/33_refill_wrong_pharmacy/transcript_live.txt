@@ -1,0 +1,12 @@
+[00:13] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks for calling [practice]. Part of [company]. How may I help you today?
+[00:13] PATIENT: Hello, I need to get a refill on my lisinopril prescription.
+[00:25] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Dana?
+[00:25] PATIENT: Yes, this is Dana. Sorry, my birthday's March fifth, nineteen eighty-six. Sorry, March fourth.
+[00:45] RECEPTIONIST: Don't see any medications on your chart that I can refill right now. If you'd like to speak with our support team about this, just let me know.
+[00:45] PATIENT: Huh, I thought my doctor here prescribed it. Can you check again for lisinopril ten milligrams?
+[01:05] RECEPTIONIST: I'm not able to find any refillable medications on your chart, including lisinopril. If you'd like, I can connect you to our patient support team to look into this further. Would you like me to do that?
+[01:05] PATIENT: Okay, please connect me to the support team then.
+[01:12] RECEPTIONIST: Chest ringing now. Thank you.
+[01:14] PATIENT: Hi, this is Dana Whitfield. I need a
+[01:19] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:19] PATIENT: Oh... okay, I'll call back.

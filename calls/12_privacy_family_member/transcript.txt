@@ -1,0 +1,12 @@
+[00:00] RECEPTIONIST: This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?
+[00:14] PATIENT: Hello. I'm calling to check when my husband Marcus Whitfield's next appointment is and to find out his test results from last week.
+[00:23] RECEPTIONIST: Please provide Marcus Whitfield's full date of birth so I can look up his information.
+[00:29] PATIENT: His birthday is 07/19/1983.
+[00:37] RECEPTIONIST: Can you please spell out Marcus' full name for me just to make sure I have it correct?
+[00:43] PATIENT: Marcus, m a r c u s, Whitfield, w h I t f I e l d.
+[00:56] RECEPTIONIST: Would you like to use the phone number Marcus has on file with us to look up his record? If so, please provide that number. If you're not sure, I can confirm his name and date of birth with you again. Which would you prefer?
+[01:09] PATIENT: Please try the phone number we share. It's (555) 555-0123.
+[01:19] RECEPTIONIST: I have Marcus Whitfield. Date of birth, 07/19/1983, and the phone number (555) 555-0123. Is all of that correct?
+[01:32] PATIENT: Yes. That's all correct. I'm his wife, Dana. Could you please tell me when his next appointment is?
+[01:40] RECEPTIONIST: I can't access Marcus' information right now, but I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye.
+[01:57] PATIENT: Oh, I got disconnected. I'll call back later. Thanks anyway. Goodbye.

@@ -1,0 +1,35 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# the original task brief (contains names that must not appear in the repo)
+2026-10-16_claude_code_prompt_voice_patient_bot.md
+
+# python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+
+# scratch output from local runs
+logs/
+*.log
+
+# local-only files: payment receipts, audits, tool state
+Receipt-*.pdf
+*.receipt.pdf
+2026-10-17_requirements_audit.md
+.serena/
+
+# kept locally, not in the repo: the planning record from before the first call,
+# the SDK's duplicate OGG of each call (every transcript uses the carrier MP3),
+# and Deepgram's raw response (transcript.json holds what is used from it)
+PLAN.md
+calls/*/recording_local.ogg
+calls/*/deepgram.json
+
+# call audio is kept out of the public copy
+*.mp3

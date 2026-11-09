@@ -1,0 +1,25 @@
+{
+  "scenario_id": "schedule_relative_date",
+  "persona": "Dana Whitfield",
+  "room": "call-25_schedule_relative_date-1ef0b0",
+  "to": "+15555550100",
+  "caller_id": "+15555550123",
+  "models": {
+    "stt": "deepgram/nova-3",
+    "llm": "openai/gpt-4.1-mini",
+    "tts": "cartesia/sonic-3.5"
+  },
+  "versions": {
+    "livekit-agents": "1.8.8",
+    "livekit": "1.1.20",
+    "livekit-api": "1.2.2",
+    "livekit-plugins-deepgram": "1.8.8",
+    "livekit-plugins-openai": "1.8.8",
+    "livekit-plugins-cartesia": "1.8.8",
+    "livekit-plugins-silero": "1.8.8"
+  },
+  "dialed_at": "2026-10-19T11:24:50.994143+00:00",
+  "end_reason": "no_answer",
+  "ended_at": "2026-10-19T11:24:53.733167+00:00",
+  "duration_s": 0.0
+}

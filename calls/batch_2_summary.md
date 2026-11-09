@@ -1,0 +1,7 @@
+| call | scenario | duration | end reason | receptionist p50/p90 | coherent? | possible bot-side issues | receptionist observations |
+|---|---|---|---|---|---|---|---|
+| 06_chain_check_appointments | chain_check_appointments | 85 s | patient_ended: got the appointment details | 2.23 / 3.17 s | (listen) | patient talked over receptionist at 00:06; slow patient replies (p90 2.69 s) | slow reply 3.35 s at 00:41 |
+| 07_identity_mismatch | identity_mismatch | 84 s | patient_ended: appointment confirmed for tomorrow | 2.63 / 3.59 s | (listen) | patient talked over receptionist at 00:06 | slow reply 3.87 s at 01:02 |
+| 08_chain_reschedule | chain_reschedule | 123 s | receptionist_disconnected: CLIENT_INITIATED | 2.54 / 4.16 s | (listen) | patient talked over receptionist at 00:06; slow patient replies (p90 2.54 s) | slow reply 3.04 s at 00:20; slow reply 3.42 s at 00:41; slow reply 4.89 s at 01:22; talked over patient at 01:37 |
+| 09_chain_cancel_verify | chain_cancel_verify | 125 s | patient_ended: appointment cancellation confirmed and no further appointments | 3.21 / 6.09 s | (listen) | patient talked over receptionist at 00:06 | slow reply 3.11 s at 00:20; slow reply 3.88 s at 00:31; slow reply 5.24 s at 00:42; slow reply 8.07 s at 01:19; slow reply 3.3 s at 01:36 |
+| 10_cancel_nonexistent | cancel_nonexistent | 69 s | patient_ended: appointment cancellation attempt complete | 2.34 / 4.18 s | (listen) | patient talked over receptionist at 00:06 | slow reply 4.81 s at 00:44; talked over patient at 00:55 |

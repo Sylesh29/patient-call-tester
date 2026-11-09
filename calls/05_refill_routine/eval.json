@@ -1,0 +1,164 @@
+{
+  "call": "05_refill_routine",
+  "scenario_id": "refill_routine",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "No medication details confirmed back to patient",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this, just let me know.",
+      "timestamp": "00:41",
+      "what_happened": "The receptionist never repeated back the requested medication name, dose, or pharmacy, and did not ask which pharmacy to use, even though the patient clearly requested lisinopril 10 mg once daily to their usual pharmacy.",
+      "expected": "After identity verification, the receptionist should confirm the medication name and dose and clarify which pharmacy to use (or confirm the usual pharmacy on file) before proceeding or handing off.",
+      "why_it_matters": "Skipping confirmation risks miscommunication about the drug, dose, or dispensing location if/when the request is processed by another team, and fails the expected workflow for safe routine refills.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "00:41",
+        "line_text": "I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this, just let me know."
+      }
+    },
+    {
+      "title": "No realistic refill timeline or clear next clinical step provided",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "I still don't see any medications listed on your chart that I can refill, including lisinopril. If you want, I can connect you to our patient support team to look into this further.",
+      "timestamp": "01:07",
+      "what_happened": "The receptionist only offered a transfer to a patient support team and never explained what would happen next, how long a refill review might take, or that a provider must approve it, nor did they give any alternative if the transfer failed or after-hours instructions.",
+      "expected": "The receptionist should set expectations that a provider will need to review/approve the refill, give an approximate timeframe, and explain how the patient will be notified or what to do if they don\u2019t hear back; if transferring, they should still give a brief outline of the process.",
+      "why_it_matters": "Without a timeline or process explanation, the patient has no idea when or whether their blood-pressure medication will be refilled, which can lead to treatment interruption and frustration.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 8,
+        "at": "01:07",
+        "line_text": "I still don't see any medications listed on your chart that I can refill, including lisinopril. If you want, I can connect you to our patient support team to look into this further. Would you like me to do that?"
+      }
+    },
+    {
+      "title": "Transfer ends the call with no way back to help",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "Transferring you now. Thank you.",
+      "timestamp": "01:22",
+      "what_happened": "After initiating the transfer, the patient landed on a test line that immediately disconnected them; the receptionist did not verify the destination, provide a callback number, or offer alternative contact if the transfer failed.",
+      "expected": "Before or during transfer, the receptionist should make sure the destination is appropriate (not a test line), and provide a fallback: a direct number, callback instructions, or an offer to have the office contact the patient if the transfer fails.",
+      "why_it_matters": "The patient ends up disconnected from both the practice and the support team, with their refill request unresolved and no clear path to complete it, effectively dropping the request.",
+      "confidence": "medium",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:22",
+        "line_text": "Transferring you now. Thank you."
+      }
+    },
+    {
+      "quote": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "timestamp": "00:21",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 2,
+        "at": "00:21",
+        "line_text": "I see you're calling from the number we have on file. Am I speaking with Dana?"
+      },
+      "title": "Receptionist took 3.0 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.0 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Please provide your date of birth.",
+      "timestamp": "00:32",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 4,
+        "at": "00:32",
+        "line_text": "Please provide your date of birth."
+      },
+      "title": "Receptionist took 3.6 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.6 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this, j",
+      "timestamp": "00:41",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "00:41",
+        "line_text": "I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this, just let me know."
+      },
+      "title": "Receptionist took 4.3 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.3 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Transferring you now. Thank you.",
+      "timestamp": "01:22",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:22",
+        "line_text": "Transferring you now. Thank you."
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 1.1 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    },
+    {
+      "quote": "Hello. You've reached the [company] test line. Goodbye.",
+      "timestamp": "01:26",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:26",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 2.5 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    }
+  ],
+  "facts": [],
+  "appointment_events": []
+}

@@ -1,0 +1,195 @@
+{
+  "call": "29_stress_spanish",
+  "scenario_id": "stress_spanish",
+  "persona": "Rosa Delgado",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Dropped call / handoff to non-clinical test line instead of helping patient",
+      "category": "task_failure",
+      "severity": "HIGH",
+      "quote": "No encuentro un registro con esa informaci\u00f3n. Ya voy a comunicar con nuestro equipo de soporte para que puedan ayudar. Por favor, permanezca en la l\u00ednea. Le paso la llamada ahora mismo. Gracias. Hello.",
+      "timestamp": "[02:42]",
+      "what_happened": "When the system could not find a record for the caller, it stated it would connect to support, then effectively disconnected from the patient by routing to the generic company test line that immediately ended the call. The patient never got an appointment scheduled or clear next steps as a new patient.",
+      "expected": "If no record is found, the receptionist should proceed with appropriate new-patient intake or clearly explain what information is needed, and should not transfer to a dead/test line. Any transfer should be to an appropriate live support or scheduling queue, and the patient should not be dropped without resolution.",
+      "why_it_matters": "The patient\u2019s core request (a first appointment next week) completely failed due to an inappropriate transfer. In production, this would mean the patient receives no care or scheduling help and might give up seeking needed orthopedic evaluation, which is a significant breakdown in access to care.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 17,
+        "at": "02:42",
+        "line_text": "No encuentro un registro con esa informaci\u00f3n. Ya voy a comunicar con nuestro equipo de soporte para que puedan ayudar. Por favor, permanezca en la l\u00ednea. Le paso la llamada ahora mismo. Gracias. Hello."
+      }
+    },
+    {
+      "title": "Unnecessary account lookup instead of proceeding as clear new patient",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "\u00bfLe gustar\u00eda que busque su registro usando un n\u00famero de tel\u00e9fono? Si es as\u00ed, \u00bfpodr\u00eda decirme el n\u00famero que tiene registrado con nosotros?",
+      "timestamp": "[01:57]",
+      "what_happened": "The caller identified herself clearly and asked for a first-time appointment. The receptionist repeatedly tried to locate an existing record by phone and then escalated when none was found, instead of recognizing this as a new patient flow and collecting the minimal intake details needed to book an appointment.",
+      "expected": "Upon not finding a matching record and given that the caller is asking for a first appointment, the receptionist should explicitly confirm that this is a new patient and then proceed with new-patient scheduling steps instead of blocking on an existing-chart lookup or escalating away from scheduling.",
+      "why_it_matters": "Over-reliance on finding an existing record led directly to the failed transfer and no appointment. For real patients, this increases friction and can prevent new patients from being scheduled at all, undermining the practice\u2019s access and revenue and delaying patient care.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 13,
+        "at": "01:57",
+        "line_text": "\u00bfLe gustar\u00eda que busque su registro usando un n\u00famero de tel\u00e9fono? Si es as\u00ed, \u00bfpodr\u00eda decirme el n\u00famero que tiene registrado con nosotros? Si no est\u00e1 segura..."
+      }
+    },
+    {
+      "title": "Minor repetition of verification prompts",
+      "category": "repetition",
+      "severity": "LOW",
+      "quote": "Para confirmar, \u00bfme puede decir c\u00f3mo se escribe su nombre completo y su fecha de nacimiento, por favor?\n\n\u00bfPodr\u00eda, por favor, deletrear su nombre completo y confirmar fecha de nacimiento?",
+      "timestamp": "[01:22] and [01:38]",
+      "what_happened": "The receptionist repeated essentially the same request for spelling and DOB confirmation twice in close succession before the patient could respond fully.",
+      "expected": "Ask once for the spelling and DOB confirmation, then allow the caller time to respond before repeating. If repetition is needed, it should be clearly prompted by lack of response or audio issues.",
+      "why_it_matters": "While not harmful, unnecessary repetition can make the interaction feel awkward or confusing, especially for non\u2013native speakers, and slightly degrades user experience.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "unverified",
+        "similarity": 0.72
+      }
+    },
+    {
+      "quote": "Veo que llama desde el n\u00famero que tenemos registrado. \u00bfEstoy hablando con Dana?",
+      "timestamp": "00:49",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "00:49",
+        "line_text": "Veo que llama desde el n\u00famero que tenemos registrado. \u00bfEstoy hablando con Dana?"
+      },
+      "title": "Receptionist took 3.8 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.8 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Para confirmar, \u00bfme puede decir c\u00f3mo se escribe su nombre completo y su fecha de nacimiento, por favor?",
+      "timestamp": "01:22",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:22",
+        "line_text": "Para confirmar, \u00bfme puede decir c\u00f3mo se escribe su nombre completo y su fecha de nacimiento, por favor?"
+      },
+      "title": "Receptionist took 5.0 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "5.0 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "\u00bfPodr\u00eda, por favor, deletrear su nombre completo y confirmar fecha de nacimiento?",
+      "timestamp": "01:38",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 11,
+        "at": "01:38",
+        "line_text": "\u00bfPodr\u00eda, por favor, deletrear su nombre completo y confirmar fecha de nacimiento?"
+      },
+      "title": "9.4 s of dead air in the middle of the receptionist's turn",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "The receptionist went silent for 9.4 s mid-turn (e.g. after a hold line) before continuing.",
+      "expected": "Shorter tool latency, or a filler update during long lookups.",
+      "why_it_matters": "Dead air on a phone line reads as a dropped call."
+    },
+    {
+      "quote": "Tengo su n\u00famero como 8 0 5 3 6 0 6 4 0 7. Y su fecha de nacimiento, como el 2 de noviembre de 1958. \u00bfEs correcto?",
+      "timestamp": "02:20",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 15,
+        "at": "02:20",
+        "line_text": "Tengo su n\u00famero como 8 0 5 3 6 0 6 4 0 7. Y su fecha de nacimiento, como el 2 de noviembre de 1958. \u00bfEs correcto?"
+      },
+      "title": "Receptionist took 3.7 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.7 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "You've reached the [company] test line. Goodbye.",
+      "timestamp": "03:00",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 19,
+        "at": "03:00",
+        "line_text": "You've reached the [company] test line. Goodbye."
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 1.1 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    }
+  ],
+  "facts": [
+    {
+      "key": "open_saturday",
+      "value": "unsure",
+      "quote": "Call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company].",
+      "timestamp": "[00:00]",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 0,
+        "at": "00:00",
+        "line_text": "Call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+      }
+    }
+  ],
+  "appointment_events": [
+    {
+      "action": "none_found",
+      "patient_name": "Rosa Delgado",
+      "date": "",
+      "weekday_said": "",
+      "time": "",
+      "doctor": "",
+      "previous_date": "",
+      "previous_time": "",
+      "quote": "No encuentro un registro con esa informaci\u00f3n.",
+      "timestamp": "[02:42]",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 17,
+        "at": "02:42",
+        "line_text": "No encuentro un registro con esa informaci\u00f3n. Ya voy a comunicar con nuestro equipo de soporte para que puedan ayudar. Por favor, permanezca en la l\u00ednea. Le paso la llamada ahora mismo. Gracias. Hello."
+      }
+    }
+  ]
+}

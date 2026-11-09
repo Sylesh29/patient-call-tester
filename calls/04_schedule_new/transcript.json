@@ -1,0 +1,160 @@
+{
+  "call": "04_schedule_new",
+  "scenario_id": "schedule_new",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "ab4beafb-d743-4bc2-ae4a-cec974c775b4",
+    "recording_start_utc": "Mon, 19 Oct 2026 09:43:45 +0000",
+    "recording_duration_s": 151,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.44,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 6,
+      "latency_p50_s": 2.65,
+      "latency_p90_s": 6.18,
+      "latency_max_s": 8.05,
+      "talked_over_other": []
+    },
+    "patient": {
+      "responses": 7,
+      "latency_p50_s": 1.62,
+      "latency_p90_s": 2.59,
+      "latency_max_s": 3.84,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "01:05",
+        "latency_s": 8.05,
+        "text": "Your patient profile is set up, and your date of birth is 07/04/2000 for demo pu"
+      },
+      {
+        "at": "02:05",
+        "latency_s": 4.31,
+        "text": "Your appointment is confirmed for Tuesday, October 20 at 10AM with doctor Kelly "
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.69,
+    "llm_ttft_p50_s": 0.49,
+    "tts_ttfb_p50_s": 0.14,
+    "llm_tokens": {
+      "prompt": 23778,
+      "completion": 569
+    },
+    "tts_characters": 1189,
+    "stt_audio_s": 150.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 2.96,
+      "text": "Call may be recorded for quality and training purposes."
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 6.8,
+      "end": 15.6,
+      "text": "Hello. This is Dana Whitfield. I'd like to book a routine annual physical for next week, preferably a weekday morning before eleven. Could you please help me schedule it?",
+      "response_latency_s": 3.84
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 17.8,
+      "end": 25.09,
+      "text": "I can help with that. Before we get started, would you like to create a demo patient profile? I just need your first and last name to set it up.",
+      "response_latency_s": 2.21
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 26.77,
+      "end": 37.51,
+      "text": "I'm already a patient, so no need to create a new profile. Could you please check for my existing record and help me schedule my annual physical? I prefer Tuesday or Thursday morning next week before eleven if possible.",
+      "response_latency_s": 1.68
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 40.11,
+      "end": 48.61,
+      "text": "I don't see a patient profile for you yet, I'll need to create a demo patient profile before I can check the schedule. May I have your first and last name to get started?",
+      "response_latency_s": 2.6
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 49.94,
+      "end": 57.61,
+      "text": "Sure. My first name is Dana, d a n a, and my last name is Whitfield, w h I t f I e l d.",
+      "response_latency_s": 1.33
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 65.66,
+      "end": 72.12,
+      "text": "Your patient profile is set up, and your date of birth is 07/04/2000 for demo purposes. May I help you today?",
+      "response_latency_s": 8.05
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 73.31,
+      "end": 82.59,
+      "text": "Thanks for setting that up. I need to book my annual physical next week on a weekday morning before eleven, ideally Tuesday or Thursday if available. Could you please check for an appointment?",
+      "response_latency_s": 1.2
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 85.3,
+      "end": 89.14,
+      "text": "Just to confirm, you'd like to book a general office visit for your annual physical. Correct?",
+      "response_latency_s": 2.7
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 90.61,
+      "end": 94.61,
+      "text": "Yes. That's correct. A general office visit for my annual physical.",
+      "response_latency_s": 1.47
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 96.58,
+      "end": 111.53,
+      "text": "I found openings for your annual physical on Tuesday, October 20. The earliest is at 10AM with either doctor Zidmiyu Lukowski or doctor Kelly Noble. Would you like to book the 10AM slot with one of them or hear about other times?",
+      "response_latency_s": 1.97
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 113.3,
+      "end": 121.06,
+      "text": "10AM on Tuesday, October 20 works well. I'll take the appointment with doctor Kelly Noble, please. Can you confirm that date and time for me?",
+      "response_latency_s": 1.76
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 125.38,
+      "end": 142.3,
+      "text": "Your appointment is confirmed for Tuesday, October 20 at 10AM with doctor Kelly Noble at [practice]. Please bring your photo ID, insurance card, and a list of current medications. Would you like me to send you a text message with these details?",
+      "response_latency_s": 4.31
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 143.92,
+      "end": 150.4,
+      "text": "Thanks for confirming. Yes. Please send me a text message with the appointment details. That's all I needed. Goodbye.",
+      "response_latency_s": 1.62
+    }
+  ]
+}

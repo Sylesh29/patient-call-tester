@@ -1,0 +1,215 @@
+{
+  "call": "09_chain_cancel_verify",
+  "scenario_id": "chain_cancel_verify",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "edfa1400-4429-429f-912c-f1d1bd05bd43",
+    "recording_start_utc": "Mon, 19 Oct 2026 10:12:42 +0000",
+    "recording_duration_s": 121,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.33,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 8,
+      "latency_p50_s": 3.21,
+      "latency_p90_s": 6.09,
+      "latency_max_s": 8.07,
+      "talked_over_other": []
+    },
+    "patient": {
+      "responses": 9,
+      "latency_p50_s": 1.47,
+      "latency_p90_s": 2.01,
+      "latency_max_s": 2.22,
+      "talked_over_other": [
+        {
+          "at": "00:06",
+          "overlap_s": 2.0
+        }
+      ]
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:20",
+        "latency_s": 3.11,
+        "text": "I see you're calling from the number we have on file. Am I speaking with Dana?"
+      },
+      {
+        "at": "00:31",
+        "latency_s": 3.88,
+        "text": "Please provide your date of birth."
+      },
+      {
+        "at": "00:42",
+        "latency_s": 5.24,
+        "text": "You have an appointment with Kelly Noble, MD, on Tuesday, October 20. Is this th"
+      },
+      {
+        "at": "01:19",
+        "latency_s": 8.07,
+        "text": "Your appointment with Kelly Noble, MD on Tuesday, October 20, has been canceled."
+      },
+      {
+        "at": "01:36",
+        "latency_s": 3.3,
+        "text": "You don't have any other appointments scheduled right now. Would you like to boo"
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.68,
+    "llm_ttft_p50_s": 0.42,
+    "tts_ttfb_p50_s": 0.15,
+    "llm_tokens": {
+      "prompt": 27515,
+      "completion": 393
+    },
+    "tts_characters": 714,
+    "stt_audio_s": 120.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 4.4,
+      "text": "Call may be recorded for quality and training purposes. Thanks"
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 6.48,
+      "end": 8.72,
+      "text": "for calling [practice],",
+      "pause_before_s": 2.08
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 6.72,
+      "end": 7.28,
+      "text": "Hello.",
+      "response_latency_s": -2.0
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 8.72,
+      "end": 11.6,
+      "text": "part of [company]. How may I help you today?",
+      "response_latency_s": 1.44
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 12.88,
+      "end": 17.27,
+      "text": "Hi. I want to cancel my annual physical appointment that I rescheduled earlier today.",
+      "response_latency_s": 1.28
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 20.39,
+      "end": 24.46,
+      "text": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "response_latency_s": 3.11
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 25.87,
+      "end": 27.63,
+      "text": "Yes. This is Dana.",
+      "response_latency_s": 1.4
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 31.51,
+      "end": 33.11,
+      "text": "Please provide your date of birth.",
+      "response_latency_s": 3.88
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 34.51,
+      "end": 36.83,
+      "text": "It's 03/04/1986.",
+      "response_latency_s": 1.4
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 42.06,
+      "end": 48.7,
+      "text": "You have an appointment with Kelly Noble, MD, on Tuesday, October 20. Is this the appointment you want to cancel?",
+      "response_latency_s": 5.24
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 50.05,
+      "end": 54.85,
+      "text": "Yes. Please cancel that appointment. I decided to do the physical through my work clinic instead.",
+      "response_latency_s": 1.35
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 57.14,
+      "end": 67.7,
+      "text": "You want to cancel your appointment with Kelly Noble, MD, on Tuesday, October 20 because you'll do your physical through your work clinic. Is that correct?",
+      "response_latency_s": 2.29
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 69.23,
+      "end": 71.72,
+      "text": "Yes. That's right. Please cancel it.",
+      "response_latency_s": 1.53
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 79.78,
+      "end": 88.31,
+      "text": "Your appointment with Kelly Noble, MD on Tuesday, October 20, has been canceled. Is there anything else I can help you with today?",
+      "response_latency_s": 8.07
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 90.23,
+      "end": 93.03,
+      "text": "Can you please double check if I have any other appointment scheduled?",
+      "response_latency_s": 1.92
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 96.33,
+      "end": 102.24,
+      "text": "You don't have any other appointments scheduled right now. Would you like to book a new appointment or need help with anything else?",
+      "response_latency_s": 3.3
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 103.8,
+      "end": 108.36,
+      "text": "No. I don't wanna book anything new now. Just wanna make sure I have no appointments left.",
+      "response_latency_s": 1.55
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 110.88,
+      "end": 116.72,
+      "text": "You have no appointments left on the schedule. Let me know if you need anything else in the future. Have a great day.",
+      "response_latency_s": 2.53
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 118.94,
+      "end": 119.82,
+      "text": "Thanks. Goodbye.",
+      "response_latency_s": 2.22
+    }
+  ]
+}

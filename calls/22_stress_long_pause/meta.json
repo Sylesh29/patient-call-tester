@@ -1,0 +1,47 @@
+{
+  "scenario_id": "stress_long_pause",
+  "persona": "Dana Whitfield",
+  "room": "call-22_stress_long_pause-1828b2",
+  "to": "+15555550100",
+  "caller_id": "+15555550123",
+  "models": {
+    "stt": "deepgram/nova-3",
+    "llm": "openai/gpt-4.1-mini",
+    "tts": "cartesia/sonic-3.5"
+  },
+  "versions": {
+    "livekit-agents": "1.8.8",
+    "livekit": "1.1.20",
+    "livekit-api": "1.2.2",
+    "livekit-plugins-deepgram": "1.8.8",
+    "livekit-plugins-openai": "1.8.8",
+    "livekit-plugins-cartesia": "1.8.8",
+    "livekit-plugins-silero": "1.8.8"
+  },
+  "dialed_at": "2026-10-19T11:14:29.046133+00:00",
+  "answered_at": "2026-10-19T11:14:37.110039+00:00",
+  "local_recording_offset_s": 0.404,
+  "end_reason": "patient_ended: updated insurance process started",
+  "local_recording": "recording_local.ogg",
+  "ended_at": "2026-10-19T11:16:28.089867+00:00",
+  "duration_s": 111.0,
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "6ea849dc-78e7-455b-88a7-5f6c0af16c36",
+    "recording_start_utc": "Mon, 19 Oct 2026 11:14:37 +0000",
+    "recording_duration_s": 107,
+    "price_usd": 0.0
+  },
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "cost_usd_est": {
+    "carrier": 0.026,
+    "deepgram": 0.0302,
+    "llm": 0.0109,
+    "tts": 0.0193,
+    "total": 0.0864
+  },
+  "collected_at": "2026-10-19T07:16:30-04:00",
+  "collect_errors": []
+}

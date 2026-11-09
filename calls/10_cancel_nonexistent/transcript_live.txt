@@ -1,0 +1,13 @@
+[00:03] RECEPTIONIST: Call may be recorded for quality and training purposes.
+[00:06] PATIENT: Hello,
+[00:12] RECEPTIONIST: Thanks for calling [practice]. Part of [company]. How may I help you today?
+[00:12] PATIENT: Hi, I need to cancel my appointment for this coming Wednesday at two pm.
+[00:24] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Dana?
+[00:24] PATIENT: Yes, this is Dana. Could you please check for my appointment on Wednesday at two pm? I think I booked it about a month ago.
+[00:36] RECEPTIONIST: Thanks, Dana. Please provide your date of birth.
+[00:37] PATIENT: March fourth, nineteen eighty-six.
+[00:51] RECEPTIONIST: The birthday doesn't match our records, but for demo purposes, I'll accept it. One moment while I work on canceling your appointment.
+[00:53] RECEPTIONIST: Try to ring you now. Thank you.
+[00:53] PATIENT: I don't hear anything. Could you double-check under my name one more time,
+[00:59] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[00:59] PATIENT: Oh, I guess you didn't find the appointment. That's okay, thanks for trying. Goodbye.

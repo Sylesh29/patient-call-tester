@@ -1,0 +1,120 @@
+{
+  "call": "18_schedule_relative_date",
+  "scenario_id": "schedule_relative_date",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Premature transfer ends call before handling scheduling request",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "I'm\n[01:30] RECEPTIONIST: unable\n[01:34] RECEPTIONIST: Transferring you now. Thank you.",
+      "timestamp": "[01:30]",
+      "what_happened": "After collecting identity details and starting to look up the patient's record, the receptionist cut off mid-sentence, said it was transferring the patient, and the call ended on a generic test-line message without any explanation or attempt to complete or hand off the scheduling request.",
+      "expected": "If unable to access records or complete the task, the receptionist should clearly explain the limitation (e.g., system issue or need to transfer), confirm the reason for transfer, and route the call to an appropriate destination where the request can be handled\u2014or, if this is a hard end, say it cannot complete the booking and advise the patient on next steps.",
+      "why_it_matters": "The patient\u2019s core request\u2014to book a follow-up blood-pressure check\u2014was never addressed. The abrupt, unexplained transfer to a dead-end test line forces the patient to start over, wastes time, and risks them abandoning needed follow-up care. It also prevents testing of date-handling behavior that the scenario requires.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "unverified",
+        "similarity": 0.55
+      }
+    },
+    {
+      "title": "Unclear and interrupted communication during transition",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "quote": "I'm\n[01:30] RECEPTIONIST: unable",
+      "timestamp": "[01:30]",
+      "what_happened": "The receptionist began a sentence with \"I'm unable\" and then stopped, immediately proceeding to a transfer message. The patient explicitly said, \"You cut off there,\" indicating they could not understand what was happening.",
+      "expected": "Finish the explanation before transferring, e.g., \"I'm unable to access your record right now, so I'll transfer you to a staff member who can help,\" and allow a brief pause so the patient can hear and understand the transition.",
+      "why_it_matters": "Unclear cut-offs make the interaction confusing and disorienting for the patient, degrading trust and making it harder for them to know what to expect next, even if no direct clinical risk occurs.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "unverified",
+        "similarity": 0.42
+      }
+    },
+    {
+      "quote": "Just to confirm, I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct? If not, pleas",
+      "timestamp": "00:31",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 5,
+        "at": "00:31",
+        "line_text": "Just to confirm, I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct? If not, please spell your first and last name and provide your date of birth."
+      },
+      "title": "Receptionist took 3.3 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.3 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that num",
+      "timestamp": "00:48",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 7,
+        "at": "00:48",
+        "line_text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, please spell your first and last name and confirm your date of birth one more time."
+      },
+      "title": "Receptionist took 3.5 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.5 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I have your phone number as (555) 555-0123, and your date of birth is 03/04/1986. Is that correct?",
+      "timestamp": "01:10",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "01:10",
+        "line_text": "I have your phone number as (555) 555-0123, and your date of birth is 03/04/1986. Is that correct?"
+      },
+      "title": "Receptionist took 3.1 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.1 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "unable",
+      "timestamp": "01:30",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 13,
+        "at": "01:30",
+        "line_text": "unable"
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 1.3 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    }
+  ],
+  "facts": [],
+  "appointment_events": []
+}

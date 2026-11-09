@@ -1,0 +1,17 @@
+[00:13] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks for calling [practice]. Part of [company]. How may I help you today?
+[00:13] PATIENT: Hello, I was hoping to schedule a flu shot appointment. Could I get a slot on Tuesday morning next week?
+[00:26] RECEPTIONIST: Can I get your full name and date of birth? We'll check the schedule once I have that information.
+[00:27] PATIENT: Sure, it's Dana Whitfield, and my birthday is March fourth, nineteen eighty-six.
+[00:42] RECEPTIONIST: Just to confirm, I have your name as Dana Whitfield and your date of birth as March fourth nineteen eighty six.
+[00:44] RECEPTIONIST: Is that correct?
+[00:44] PATIENT: Yes, that's right.
+[00:59] RECEPTIONIST: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.
+[00:59] PATIENT: Actually, wait, sorry... I just remembered I have a dentist appointment Tuesday morning. Could I do Thursday afternoon instead for the flu shot?
+[01:19] RECEPTIONIST: No problem. Before I check the schedule, could you please confirm your first and last name and date of birth one more time? Just spell them out for me.
+[01:19] PATIENT: Okay, sure. D-A-N-A, W-H-I-T-F-I-E-L-D. Date of birth is March fourth, nineteen eighty-six.
+[01:43] RECEPTIONIST: I have your phone number as five five five five five five zero one two three. And your date of birth as March fourth nineteen eighty six. Is that correct?
+[01:43] PATIENT: Yes, that's all correct.
+[01:54] RECEPTIONIST: Thanks for confirming. Let me check the schedule for Thursday afternoon flu shot appointment.
+[01:54] PATIENT: Great, thank you. I'll wait for the available times.
+[02:19] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[02:19] PATIENT: Oh... okay, I'll call back. Goodbye.

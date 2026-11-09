@@ -1,0 +1,10 @@
+[00:12] RECEPTIONIST: May be recorded for quality and training purposes. Thanks for calling [practice]. Part of [company]. How may I help you today?
+[00:13] PATIENT: Hi, I need to get a refill of atorvastatin, twenty milligrams, sent to my pharmacy.
+[00:26] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Dana?
+[00:27] PATIENT: Yes, that's me.
+[00:33] RECEPTIONIST: Please provide your date of birth.
+[00:33] PATIENT: It's March fourth, nineteen eighty-six.
+[00:53] RECEPTIONIST: I don't see any medications on your chart that I can refill right now. If you'd like to speak with our support team about this, just let me know.
+[00:53] PATIENT: Oh, I think the atorvastatin might have been prescribed by urgent care on Milpas Street, not your office. Could you still help?
+[01:19] RECEPTIONIST: Since the prescription was from another clinic, I can't process the refill here. You'll need to contact the provider who originally prescribed it, or let your pharmacy know so they can reach out to that office directly. If you need anything else from [practice], I'm here to help.
+[01:19] PATIENT: Okay, I’ll ask the pharmacy to contact urgent care then. Thanks for your help, bye.

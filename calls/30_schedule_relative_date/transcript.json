@@ -1,0 +1,233 @@
+{
+  "call": "30_schedule_relative_date",
+  "scenario_id": "schedule_relative_date",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "37d4c42c-2a55-4f98-899a-b7926f3c56d4",
+    "recording_start_utc": "Mon, 19 Oct 2026 13:58:56 +0000",
+    "recording_duration_s": 203,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.56,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 11,
+      "latency_p50_s": 2.52,
+      "latency_p90_s": 4.05,
+      "latency_max_s": 5.05,
+      "talked_over_other": []
+    },
+    "patient": {
+      "responses": 11,
+      "latency_p50_s": 1.94,
+      "latency_p90_s": 2.42,
+      "latency_max_s": 2.59,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:31",
+        "latency_s": 4.05,
+        "text": "Please provide your date of birth."
+      },
+      {
+        "at": "00:42",
+        "latency_s": 5.05,
+        "text": "You mentioned a follow-up appointment for a blood pressure check. Just to confir"
+      },
+      {
+        "at": "01:37",
+        "latency_s": 3.36,
+        "text": "Let me check if there are any openings on October 14 for your follow-up. One mom"
+      },
+      {
+        "at": "02:55",
+        "latency_s": 3.9,
+        "text": "You are booked for Monday, November 30 at 10AM with Judy Hauser at [practice] O"
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.7,
+    "llm_ttft_p50_s": 0.71,
+    "tts_ttfb_p50_s": 0.15,
+    "llm_tokens": {
+      "prompt": 58681,
+      "completion": 723
+    },
+    "tts_characters": 665,
+    "stt_audio_s": 200.5
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 11.92,
+      "text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 14.12,
+      "end": 17.8,
+      "text": "Hi. I'd like to book a follow-up appointment for a blood pressure check.",
+      "response_latency_s": 2.21
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 20.74,
+      "end": 24.66,
+      "text": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "response_latency_s": 2.94
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 26.45,
+      "end": 27.89,
+      "text": "Yes. This is Dana.",
+      "response_latency_s": 1.78
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 31.94,
+      "end": 33.3,
+      "text": "Please provide your date of birth.",
+      "response_latency_s": 4.05
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 35.03,
+      "end": 37.43,
+      "text": "It's 03/04/1986.",
+      "response_latency_s": 1.73
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 42.48,
+      "end": 49.77,
+      "text": "You mentioned a follow-up appointment for a blood pressure check. Just to confirm, is this a return visit after a previous appointment?",
+      "response_latency_s": 5.05
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 51.45,
+      "end": 55.28,
+      "text": "Yes. The doctor asked me to come back in about six weeks for this check.",
+      "response_latency_s": 1.68
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 57.73,
+      "end": 63.09,
+      "text": "Do you have a specific provider you'd like to see for this follow-up, or would you like the first available appointment?",
+      "response_latency_s": 2.45
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 65.02,
+      "end": 69.1,
+      "text": "First available is fine. Thanks. Mornings work best for me.",
+      "response_latency_s": 1.93
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 71.55,
+      "end": 88.2,
+      "text": "Let me check the schedule for the first available morning appointments for your follow-up blood pressure check. One moment. I found several morning appointments this week. The soonest is Tuesday, October 20 at 11AM with. Would you like to book that slot?",
+      "response_latency_s": 2.45
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 90.49,
+      "end": 94.17,
+      "text": "Oh, I was hoping for the fourteenth of this month. Is that still possible?",
+      "response_latency_s": 2.29
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 97.53,
+      "end": 115.9,
+      "text": "Let me check if there are any openings on October 14 for your follow-up. One moment. It looks like there are no available appointments on October 14. The soonest I can offer is Tuesday, October 20 at 11AM with Judy Houser. Would you like to book that, or would you like to hear other options?",
+      "response_latency_s": 3.36
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 117.98,
+      "end": 122.3,
+      "text": "Okay. Can you tell me about the Monday after Thanksgiving? I'd want a morning appointment then.",
+      "response_latency_s": 2.08
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 124.81,
+      "end": 137.69,
+      "text": "Let me check for morning appointments on the Monday after Thanksgiving. One moment. There's a morning appointment available on Monday, November 30 at 10AM with Judy Hauser. Would you like to book that slot?",
+      "response_latency_s": 2.52
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 139.6,
+      "end": 141.76,
+      "text": "Sorry. Which date is that again?",
+      "response_latency_s": 1.91
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 143.91,
+      "end": 149.83,
+      "text": "That appointment is on Monday, November 30 at 10AM with Judy Houser. Would you like to book this time?",
+      "response_latency_s": 2.14
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 152.25,
+      "end": 155.77,
+      "text": "That's the Monday after Thanksgiving. Right? I just wanna be sure.",
+      "response_latency_s": 2.42
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 158.03,
+      "end": 164.75,
+      "text": "Yes. November 30 is the Monday after Thanksgiving this year. Would you like to book the 10AM slot with Duhee Houser?",
+      "response_latency_s": 2.27
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 166.69,
+      "end": 171.33,
+      "text": "Yes. Please book the 10AM appointment on Monday, November 30 with Judy Houser.",
+      "response_latency_s": 1.94
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 175.23,
+      "end": 189.67,
+      "text": "You are booked for Monday, November 30 at 10AM with Judy Hauser at [practice]. Please bring your photo ID, insurance card, and a list of your current medications. Would you like me to send you a text message with these appointment details?",
+      "response_latency_s": 3.9
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 192.25,
+      "end": 195.22,
+      "text": "No. That's okay. Thanks for your help. Goodbye.",
+      "response_latency_s": 2.59
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 197.39,
+      "end": 200.19,
+      "text": "You're all set for your appointment. Have a great day.",
+      "response_latency_s": 2.18
+    }
+  ]
+}

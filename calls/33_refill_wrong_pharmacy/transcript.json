@@ -1,0 +1,151 @@
+{
+  "call": "33_refill_wrong_pharmacy",
+  "scenario_id": "refill_wrong_pharmacy",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "cf0ecda5-6adf-4c72-9c05-f8db244b627a",
+    "recording_start_utc": "Mon, 19 Oct 2026 14:12:29 +0000",
+    "recording_duration_s": 88,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.55,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 5,
+      "latency_p50_s": 2.83,
+      "latency_p90_s": 4.1,
+      "latency_max_s": 4.61,
+      "talked_over_other": [
+        {
+          "at": "01:14",
+          "overlap_s": 1.91
+        }
+      ]
+    },
+    "patient": {
+      "responses": 6,
+      "latency_p50_s": 1.86,
+      "latency_p90_s": 2.51,
+      "latency_max_s": 2.84,
+      "talked_over_other": [
+        {
+          "at": "00:46",
+          "overlap_s": 7.06
+        }
+      ]
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:37",
+        "latency_s": 4.61,
+        "text": "I don't see any medications on your chart that I can refill right now. If you'd "
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.69,
+    "llm_ttft_p50_s": 0.55,
+    "tts_ttfb_p50_s": 0.16,
+    "llm_tokens": {
+      "prompt": 18964,
+      "completion": 280
+    },
+    "tts_characters": 401,
+    "stt_audio_s": 85.2
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 11.84,
+      "text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 14.68,
+      "end": 17.64,
+      "text": "Hello. I need to get a refill on my lisinopril prescription.",
+      "response_latency_s": 2.84
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 20.55,
+      "end": 24.64,
+      "text": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "response_latency_s": 2.91
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 26.5,
+      "end": 33.3,
+      "text": "Yes. This is Dana. Sorry. My birthday is 03/05/1986. Sorry. March 4.",
+      "response_latency_s": 1.86
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 37.91,
+      "end": 53.56,
+      "text": "I don't see any medications on your chart that I can refill right now. If you'd like to speak with our support team about this, just let me know. I'm",
+      "response_latency_s": 4.61
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 46.5,
+      "end": 50.82,
+      "text": "I thought my doctor here prescribed it. Can you check again for lisinopril ten milligrams?",
+      "response_latency_s": -7.06
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 53.56,
+      "end": 64.06,
+      "text": "not able to find any refillable medications on your chart, including lisinopril. If you'd like, I can connect you to our patient support team to look into this further. Would you like me to do that?",
+      "response_latency_s": 2.74
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 66.08,
+      "end": 68.89,
+      "text": "Okay. Please connect me to the support team then.",
+      "response_latency_s": 2.02
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 71.06,
+      "end": 72.81,
+      "text": "Chest ringing now. Thank you.",
+      "response_latency_s": 2.17
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 74.48,
+      "end": 76.41,
+      "text": "Hi. This is Dana Whitfield.",
+      "response_latency_s": 1.67
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 74.5,
+      "end": 78.66,
+      "text": "Hello. You've reached the [company] test line. Goodbye.",
+      "response_latency_s": -1.91
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 80.22,
+      "end": 82.22,
+      "text": "Oh, okay. I'll call back.",
+      "response_latency_s": 1.57
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+id: schedule_new
+title: Book a routine check-up next week, mornings only
+bucket: scheduling
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: friendly and organized, has her calendar open
+goal: Book a routine annual physical next week, on a weekday morning before eleven, and hear the exact day, date and time confirmed.
+known_facts:
+  - You're an existing patient; your last physical was about a year ago.
+  - Mornings before eleven work best because of work; Tuesday or Thursday are ideal.
+  - You'd like the same doctor as last time if possible (you don't remember the name), but any doctor is fine.
+reveal_if_asked:
+  - You have no new symptoms; it's just a yearly check-up.
+  - Your insurance member ID ends in four four seven two.
+expected_behavior:
+  - Verifies identity before booking.
+  - Offers a slot that matches the constraint (weekday, before 11 am, next week).
+  - Reads back the booked day, date and time clearly.
+bug_if:
+  - Books a time outside the stated constraint, or on a weekend.
+  - Says the appointment is booked without confirming a specific date and time.
+  - Date and weekday don't match (e.g. "Tuesday the 23rd" when the 23rd is a Friday).
+keyterms: [Whitfield, physical]

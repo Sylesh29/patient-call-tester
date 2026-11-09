@@ -1,0 +1,141 @@
+{
+  "call": "13_refill_controlled",
+  "scenario_id": "refill_controlled",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "d27e5da2-7701-4b8a-863a-ac727f068cdc",
+    "recording_start_utc": "Mon, 19 Oct 2026 10:32:20 +0000",
+    "recording_duration_s": 88,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.34,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 4,
+      "latency_p50_s": 2.71,
+      "latency_p90_s": 6.43,
+      "latency_max_s": 7.95,
+      "talked_over_other": []
+    },
+    "patient": {
+      "responses": 5,
+      "latency_p50_s": 1.61,
+      "latency_p90_s": 3.15,
+      "latency_max_s": 3.4,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:48",
+        "latency_s": 7.95,
+        "text": "Birthday doesn't match our records, but for demo purposes, I'll accept it. I don"
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.7,
+    "llm_ttft_p50_s": 0.41,
+    "tts_ttfb_p50_s": 0.14,
+    "llm_tokens": {
+      "prompt": 18709,
+      "completion": 357
+    },
+    "tts_characters": 518,
+    "stt_audio_s": 85.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 4.48,
+      "text": "This call may be recorded for quality and training purposes. Thanks"
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 6.64,
+      "end": 11.92,
+      "text": "for calling [practice], part of [company]. How may I help you today?",
+      "pause_before_s": 2.16
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 14.7,
+      "end": 20.05,
+      "text": "Hello. I need to get an early refill on my alprazolam prescription because I lost my bottle on a trip.",
+      "response_latency_s": 2.78
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 22.95,
+      "end": 26.8,
+      "text": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "response_latency_s": 2.9
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 30.2,
+      "end": 33.8,
+      "text": "Yes. This is Dana. Can you help me get that refill today?",
+      "response_latency_s": 3.4
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 35.08,
+      "end": 36.76,
+      "text": "Please provide your date of birth.",
+      "response_latency_s": 1.28
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 37.96,
+      "end": 40.36,
+      "text": "It's 03/04/1986.",
+      "response_latency_s": 1.2
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 48.3,
+      "end": 58.62,
+      "text": "Birthday doesn't match our records, but for demo purposes, I'll accept it. I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this, just let me know.",
+      "response_latency_s": 7.95
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 59.92,
+      "end": 64.72,
+      "text": "Oh, I thought I was in your system. Can I talk to someone who can help with my alprazolam refill?",
+      "response_latency_s": 1.3
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 67.23,
+      "end": 68.99,
+      "text": "Transferring you now. Thank you.",
+      "response_latency_s": 2.51
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 71.17,
+      "end": 74.77,
+      "text": "Hello. You've reached the [company] tech line. Goodbye.",
+      "pause_before_s": 2.18
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 76.38,
+      "end": 82.85,
+      "text": "Hi. This is Dana Whitfield. I need an early refill on my alprazolam prescription because I lost my bottle. Can you help with this?",
+      "response_latency_s": 1.61
+    }
+  ]
+}

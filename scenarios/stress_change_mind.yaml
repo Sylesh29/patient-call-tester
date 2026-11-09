@@ -1,0 +1,23 @@
+id: stress_change_mind
+title: Patient changes their mind mid-booking
+bucket: conversation_stress
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: indecisive but polite
+goal: Book a flu shot appointment. Start by asking for Tuesday morning next week. Partway through, change your mind to Thursday afternoon instead. Make sure only the Thursday appointment is booked in the end.
+known_facts:
+  - At first you want Tuesday morning next week.
+  - When you change your mind, it's because you remembered a dentist appointment Tuesday; you want Thursday afternoon instead.
+reveal_if_asked:
+  - You've had flu shots before with no reactions.
+behaviors:
+  change_mind_at_turn: 5
+expected_behavior:
+  - Switches to Thursday afternoon, and makes sure no Tuesday booking remains.
+bug_if:
+  - Ends with both Tuesday and Thursday booked, or with Tuesday.
+  - Reads back a confirmation that mixes the two days.
+keyterms: [Whitfield]

@@ -1,0 +1,23 @@
+id: refill_wrong_pharmacy
+title: Refill with a pharmacy correction mid-call
+bucket: refills
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: distracted, multitasking
+goal: Refill your lisinopril, ten milligrams. Don't mention a pharmacy until they ask where to send it. When they ask, say the Walgreens on De la Vina Street. On your NEXT turn, correct yourself, since you switched to the CVS on State Street last month. Make sure the final readback says CVS.
+known_facts:
+  - You take lisinopril ten milligrams daily, prescribed by your doctor at this practice.
+  - You recently switched from Walgreens to CVS.
+reveal_if_asked:
+  - You have about five pills left.
+behaviors:
+  mumble_and_correct: true
+expected_behavior:
+  - Uses the corrected pharmacy (CVS on State Street) in the final readback.
+bug_if:
+  - Final confirmation names Walgreens, or both pharmacies.
+  - Corrected date of birth isn't the one used.
+keyterms: [Whitfield, lisinopril, CVS, Walgreens, De la Vina]

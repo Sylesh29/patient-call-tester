@@ -1,0 +1,25 @@
+[project]
+name = "patient-voice-tester"
+version = "0.1.0"
+description = "Voice bot that phones an AI medical receptionist as a simulated patient to find bugs."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "livekit-agents[deepgram,openai,cartesia,silero]==1.8.8",
+    "livekit-api==1.2.2",
+    "httpx",
+    "pyyaml",
+    "pydantic",
+    "python-dotenv",
+    "tzdata>=2026.5",
+    "openai==3.31.0",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]

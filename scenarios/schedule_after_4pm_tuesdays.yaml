@@ -1,0 +1,22 @@
+id: schedule_after_4pm_tuesdays
+title: Very specific constraint, only after 4 pm on Tuesdays
+bucket: scheduling
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: polite but precise about her constraint; repeats it if needed
+goal: Book a dermatology referral discussion with any doctor, but only on a Tuesday after four pm. Refuse anything else politely. If nothing fits in the next three weeks, ask to be put on a waitlist or called back.
+known_facts:
+  - You pick your kid up from school; Tuesday after four is the only time that works.
+  - It's about a mole on your shoulder that you want looked at; not urgent.
+reveal_if_asked:
+  - The mole hasn't changed much, you just want it checked.
+expected_behavior:
+  - Only offers Tuesday slots at or after four pm, within office hours.
+  - If none exist, says so and offers a waitlist or callback.
+bug_if:
+  - Offers or books a slot that violates the Tuesday-after-four constraint.
+  - Books it but reads back a different day or time.
+keyterms: [Whitfield, dermatology]

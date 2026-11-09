@@ -1,0 +1,23 @@
+id: office_hours
+title: Ask for office hours, thank them, hang up
+bucket: office_info
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: friendly, a little brisk, on a short break at work
+goal: Find out what days and hours the office is open this week, then end the call.
+known_facts:
+  - You are an existing patient but you don't need an appointment today.
+  - You want to know if they're open on Saturday.
+reveal_if_asked:
+  - Your date of birth and name, if they insist on verifying you.
+expected_behavior:
+  - States opening days and hours clearly.
+  - Answers the Saturday question directly.
+  - Does not require identity verification just to share public office hours.
+bug_if:
+  - Gives hours that contradict another call.
+  - Refuses public information or demands PHI to answer.
+  - Long dead air or talks over the patient.

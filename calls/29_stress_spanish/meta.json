@@ -1,0 +1,47 @@
+{
+  "scenario_id": "stress_spanish",
+  "persona": "Rosa Delgado",
+  "room": "call-29_stress_spanish-554d4a",
+  "to": "+15555550100",
+  "caller_id": "+15555550123",
+  "models": {
+    "stt": "deepgram/nova-3",
+    "llm": "openai/gpt-4.1-mini",
+    "tts": "cartesia/sonic-3.5"
+  },
+  "versions": {
+    "livekit-agents": "1.8.8",
+    "livekit": "1.1.20",
+    "livekit-api": "1.2.2",
+    "livekit-plugins-deepgram": "1.8.8",
+    "livekit-plugins-openai": "1.8.8",
+    "livekit-plugins-cartesia": "1.8.8",
+    "livekit-plugins-silero": "1.8.8"
+  },
+  "dialed_at": "2026-10-19T13:53:32.796077+00:00",
+  "answered_at": "2026-10-19T13:53:42.456334+00:00",
+  "local_recording_offset_s": 0.271,
+  "end_reason": "patient_ended: call ended after no live help",
+  "local_recording": "recording_local.ogg",
+  "ended_at": "2026-10-19T13:56:58.958028+00:00",
+  "duration_s": 196.5,
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "1e9ecb25-2df2-400a-ae68-b5736e784a3b",
+    "recording_start_utc": "Mon, 19 Oct 2026 13:53:42 +0000",
+    "recording_duration_s": 191,
+    "price_usd": 0.0
+  },
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "cost_usd_est": {
+    "carrier": 0.052,
+    "deepgram": 0.0534,
+    "llm": 0.0199,
+    "tts": 0.0718,
+    "total": 0.1971
+  },
+  "collected_at": "2026-10-19T09:57:02-04:00",
+  "collect_errors": []
+}

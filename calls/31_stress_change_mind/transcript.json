@@ -1,0 +1,179 @@
+{
+  "call": "31_stress_change_mind",
+  "scenario_id": "stress_change_mind",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "7eb42168-f390-46de-830e-71bee821ae57",
+    "recording_start_utc": "Mon, 19 Oct 2026 14:04:21 +0000",
+    "recording_duration_s": 166,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.59,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 7,
+      "latency_p50_s": 2.7,
+      "latency_p90_s": 3.79,
+      "latency_max_s": 4.19,
+      "talked_over_other": []
+    },
+    "patient": {
+      "responses": 8,
+      "latency_p50_s": 2.17,
+      "latency_p90_s": 4.17,
+      "latency_max_s": 4.27,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:39",
+        "latency_s": 4.19,
+        "text": "I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that"
+      },
+      {
+        "at": "01:00",
+        "latency_s": 3.4,
+        "text": "Would you like to use your phone number to look up your record? If so, please te"
+      },
+      {
+        "at": "02:22",
+        "latency_s": 3.53,
+        "text": "Since our support team is available right now, I'll connect you to them so they "
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.7,
+    "llm_ttft_p50_s": 0.6,
+    "tts_ttfb_p50_s": 0.17,
+    "llm_tokens": {
+      "prompt": 41617,
+      "completion": 538
+    },
+    "tts_characters": 800,
+    "stt_audio_s": 165.3
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 12.32,
+      "text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 15.32,
+      "end": 20.77,
+      "text": "Hello. I'd like to book a flu shot appointment. Could I get one on Tuesday morning next week, please?",
+      "response_latency_s": 3.0
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 22.89,
+      "end": 28.09,
+      "text": "I'll check the schedule for you once I have your information. May I have your full name and date of birth?",
+      "response_latency_s": 2.13
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 30.01,
+      "end": 34.97,
+      "text": "Sure. It's Dana Whitfield, and my birth date is 03/04/1986.",
+      "response_latency_s": 1.92
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 39.16,
+      "end": 48.25,
+      "text": "I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct? If so, please spell your first and last name for me.",
+      "response_latency_s": 4.19
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 50.02,
+      "end": 57.27,
+      "text": "Yes. That's right. Dana is d a n a, and Whitfield is w h I t f I e l d.",
+      "response_latency_s": 1.76
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 60.67,
+      "end": 71.07,
+      "text": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just confirm your full name and date of birth for me one more time.",
+      "response_latency_s": 3.4
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 73.33,
+      "end": 80.05,
+      "text": "Actually... Wait. Sorry. I just remembered I have a dentist appointment on Tuesday. Can I switch to Thursday afternoon instead?",
+      "response_latency_s": 2.26
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 82.75,
+      "end": 93.46,
+      "text": "No problem. I'll check for Thursday afternoon once we finish verifying your information. Would you like to use your phone number to look up your record, or would you rather confirm your full name and date of birth again?",
+      "response_latency_s": 2.7
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 97.59,
+      "end": 102.87,
+      "text": "Let's use my phone number. It's (555) 555-0123.",
+      "response_latency_s": 4.13
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 104.99,
+      "end": 110.91,
+      "text": "I have your number as (555) 555-0123. Is that correct?",
+      "response_latency_s": 2.13
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 113.0,
+      "end": 114.36,
+      "text": "Yes. That's correct.",
+      "response_latency_s": 2.09
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 116.11,
+      "end": 132.25,
+      "text": "Thanks for confirming. Let me check for Thursday afternoon flu shot appointments for you. I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?",
+      "response_latency_s": 1.75
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 134.07,
+      "end": 138.79,
+      "text": "I guess I'd like to leave a message, please. Can you book me for the flu shot Thursday afternoon?",
+      "response_latency_s": 1.83
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 142.32,
+      "end": 157.28,
+      "text": "Since our support team is available right now, I'll connect you to them so they can help book your flu shot appointment for Thursday afternoon. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye.",
+      "response_latency_s": 3.53
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 161.56,
+      "end": 164.91,
+      "text": "Oh, okay. I'll call back. Thank you. Goodbye.",
+      "response_latency_s": 4.27
+    }
+  ]
+}

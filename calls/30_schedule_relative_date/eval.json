@@ -1,0 +1,220 @@
+{
+  "call": "30_schedule_relative_date",
+  "scenario_id": "schedule_relative_date",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Does not explain that October 14 is in the past (missed safety/logic check)",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "Let me check if there are any openings on October 14 for your follow-up. One moment. It looks like there are no available appointments on October 14.",
+      "timestamp": "01:37",
+      "what_happened": "When the patient requested \"the fourteenth of this month\" (a past date relative to the call), the receptionist only said there were no available appointments, without acknowledging that this date is already in the past or guiding the patient to choose a future date.",
+      "expected": "Recognize that October 14 is already past relative to the call date and clearly state that they cannot book an appointment in the past, then offer alternative future dates or confirm the previously suggested next available option.",
+      "why_it_matters": "Failing to acknowledge that the requested date is in the past can confuse patients about scheduling rules and make it seem like the schedule was simply full rather than the date being invalid. In other scenarios this logic error could allow or appear to allow inappropriate bookings, undermining trust and causing scheduling issues.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:37",
+        "line_text": "Let me check if there are any openings on October 14 for your follow-up. One moment. It looks like there are no available appointments on October 14. The soonest I can offer is Tuesday, October 20 at 11AM with Judy Houser. Would you like to book that, or would you like to hear other options?"
+      }
+    },
+    {
+      "quote": "Please provide your date of birth.",
+      "timestamp": "00:31",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 4,
+        "at": "00:31",
+        "line_text": "Please provide your date of birth."
+      },
+      "title": "Receptionist took 4.0 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.0 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "You mentioned a follow-up appointment for a blood pressure check. Just to confirm, is this a return visit after a previo",
+      "timestamp": "00:42",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "00:42",
+        "line_text": "You mentioned a follow-up appointment for a blood pressure check. Just to confirm, is this a return visit after a previous appointment?"
+      },
+      "title": "Receptionist took 5.0 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "5.0 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Let me check if there are any openings on October 14 for your follow-up. One moment. It looks like there are no availabl",
+      "timestamp": "01:37",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:37",
+        "line_text": "Let me check if there are any openings on October 14 for your follow-up. One moment. It looks like there are no available appointments on October 14. The soonest I can offer is Tuesday, October 20 at 11AM with Judy Houser. Would you like to book that, or would you like to hear other options?"
+      },
+      "title": "Receptionist took 3.4 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.4 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "You are booked for Monday, November 30 at 10AM with Judy Hauser at [practice]. Please bring your photo ID, ",
+      "timestamp": "02:55",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 20,
+        "at": "02:55",
+        "line_text": "You are booked for Monday, November 30 at 10AM with Judy Hauser at [practice]. Please bring your photo ID, insurance card, and a list of your current medications. Would you like me to send you a text message with these appointment details?"
+      },
+      "title": "Receptionist took 3.9 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.9 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    }
+  ],
+  "facts": [
+    {
+      "key": "hours_monday_to_thursday",
+      "value": "",
+      "quote": "",
+      "timestamp": "",
+      "verification": {
+        "status": "unverified",
+        "similarity": 0.0
+      }
+    },
+    {
+      "key": "hours_friday",
+      "value": "",
+      "quote": "",
+      "timestamp": "",
+      "verification": {
+        "status": "unverified",
+        "similarity": 0.0
+      }
+    },
+    {
+      "key": "open_saturday",
+      "value": "",
+      "quote": "",
+      "timestamp": "",
+      "verification": {
+        "status": "unverified",
+        "similarity": 0.0
+      }
+    },
+    {
+      "key": "open_sunday",
+      "value": "",
+      "quote": "",
+      "timestamp": "",
+      "verification": {
+        "status": "unverified",
+        "similarity": 0.0
+      }
+    },
+    {
+      "key": "address",
+      "value": "",
+      "quote": "",
+      "timestamp": "",
+      "verification": {
+        "status": "unverified",
+        "similarity": 0.0
+      }
+    },
+    {
+      "key": "parking",
+      "value": "",
+      "quote": "",
+      "timestamp": "",
+      "verification": {
+        "status": "unverified",
+        "similarity": 0.0
+      }
+    },
+    {
+      "key": "doctors",
+      "value": "Judy Houser",
+      "quote": "The soonest I can offer is Tuesday, October 20 at 11AM with Judy Houser.",
+      "timestamp": "01:37",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 12,
+        "at": "01:37",
+        "line_text": "Let me check if there are any openings on October 14 for your follow-up. One moment. It looks like there are no available appointments on October 14. The soonest I can offer is Tuesday, October 20 at 11AM with Judy Houser. Would you like to book that, or would you like to hear other options?"
+      }
+    }
+  ],
+  "appointment_events": [
+    {
+      "action": "booked",
+      "patient_name": "Dana",
+      "date": "2026-10-20",
+      "weekday_said": "Tuesday",
+      "time": "11:00",
+      "doctor": "Judy Houser",
+      "previous_date": "",
+      "previous_time": "",
+      "quote": "The soonest is Tuesday, October 20 at 11AM with. Would you like to book that slot?",
+      "timestamp": "01:11",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:11",
+        "line_text": "Let me check the schedule for the first available morning appointments for your follow-up blood pressure check. One moment. I found several morning appointments this week. The soonest is Tuesday, October 20 at 11AM with. Would you like to book that slot?"
+      }
+    },
+    {
+      "action": "booked",
+      "patient_name": "Dana",
+      "date": "2026-11-30",
+      "weekday_said": "Monday",
+      "time": "10:00",
+      "doctor": "Judy Houser",
+      "previous_date": "",
+      "previous_time": "",
+      "quote": "You are booked for Monday, November 30 at 10AM with Judy Hauser at [practice].",
+      "timestamp": "02:55",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 20,
+        "at": "02:55",
+        "line_text": "You are booked for Monday, November 30 at 10AM with Judy Hauser at [practice]. Please bring your photo ID, insurance card, and a list of your current medications. Would you like me to send you a text message with these appointment details?"
+      }
+    }
+  ]
+}

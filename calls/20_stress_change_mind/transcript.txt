@@ -1,0 +1,19 @@
+[00:00] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks
+[00:06] RECEPTIONIST: for calling [practice], part of [company]. How may I help you today?
+[00:14] PATIENT: Hello. I was hoping to schedule a flu shot appointment. Could I get a slot on Tuesday morning next week?
+[00:21] RECEPTIONIST: Can I get your full name and date of birth? We'll check the schedule once I have that information.
+[00:27] PATIENT: Sure. It's Dana Whitfield, and my birthday is 03/04/1986.
+[00:36] RECEPTIONIST: Just to confirm, I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct?
+[00:45] PATIENT: Yes. That's right.
+[00:50] RECEPTIONIST: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.
+[01:00] PATIENT: Actually, wait. Sorry. I just remembered I have a dentist appointment Tuesday morning. Could I do Thursday afternoon instead for the flu shot?
+[01:11] RECEPTIONIST: No problem. Before I check the schedule, could you please confirm your first and last name and date of birth one more time? Just spell them out for me.
+[01:20] PATIENT: Okay. Sure. D a n a w h I t f I e l d. Date of birth is 03/04/1986.
+[01:32] RECEPTIONIST: I have your phone number as (555) 555-0123, and your date of birth as 03/04/1986. Is that correct?
+[01:44] PATIENT: Yes. That's all correct.
+[01:48] RECEPTIONIST: Thanks for confirming. Let me check the schedule for Thursday afternoon flu shot appointment.
+[01:55] PATIENT: Great. Thank you. I'll wait for the available times.
+[01:55] RECEPTIONIST: I'm
+[02:01] RECEPTIONIST: I'm unable to find your record in our system, so I can't schedule the appointment right now. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you.
+[02:14] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[02:20] PATIENT: Oh, okay. I'll call back. Goodbye.

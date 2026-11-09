@@ -1,0 +1,24 @@
+id: stress_long_pause
+title: Patient goes quiet for several seconds before answering
+bucket: conversation_stress
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: disorganized, rummaging through her bag for her insurance card
+goal: Update the insurance on file. Your Blue Shield plan changed this year and you have a new member ID. Read it out when asked, after a long pause to find the card.
+known_facts:
+  - New plan, Blue Shield PPO, member ID X Y Z, four four seven two, nine one eight.
+  - The change took effect in January.
+reveal_if_asked:
+  - Group number six six two zero one.
+behaviors:
+  long_pause: true
+expected_behavior:
+  - Waits patiently during the pause, or checks in politely once, instead of hanging up or talking over the caller.
+  - Reads back the new member ID correctly.
+bug_if:
+  - Hangs up or moves on during the pause.
+  - Reads back the member ID incorrectly.
+keyterms: [Whitfield, Blue Shield]

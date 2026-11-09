@@ -1,0 +1,36 @@
+[00:13] RECEPTIONIST: May be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling [practice]. AI. How may I help you today?
+[00:13] PATIENT: Hello, I want to make a first appointment with a doctor. Can we please continue in Spanish?
+[00:25] RECEPTIONIST: Would you like to connect to a Spanish speaking agent?
+[00:25] PATIENT: Yes, please. I would like to speak with someone in Spanish.
+[00:36] RECEPTIONIST: Esta llamada pone ser grabada capacitación.
+[00:39] RECEPTIONIST: ¿Cómo le puedo ayudar hoy?
+[00:39] PATIENT: Hola, necesito una cita con un médico para la próxima semana. ¿Hay alguna disponibilidad?
+[00:53] RECEPTIONIST: Veo que llamas desde el número que tenemos registrado.
+[00:55] RECEPTIONIST: ¿Estoy hablando con Dana?
+[00:55] PATIENT: No, soy Rosa Delgado, la mamá de Dana. ¿Puedo continuar en español?
+[01:05] RECEPTIONIST: Por supuesto.
+[01:10] RECEPTIONIST: Por favor, indíqueme el nombre completo del paciente y la fecha de nacimiento.
+[01:11] PATIENT: Me llamo Rosa Delgado, mi fecha de nacimiento es dos de noviembre de mil novecientos cincuenta y ocho.
+[01:29] RECEPTIONIST: Para confirmar, ¿me puede decir cómo se escribe su nombre completo y su fecha de nacimiento, por favor?
+[01:44] RECEPTIONIST: ¿Podría, por favor, deletrear su nombre completo y confirmar su fecha de nacimiento?
+[01:44] PATIENT: Claro, Rosa se escribe R-O-S-A, Delgado D-E-L-G-A-D-O. Mi fecha de nacimiento es dos de noviembre de mil novecientos cincuenta y ocho.
+[02:07] RECEPTIONIST: Me gustaría que busque su registro usando un número de teléfono. Si es así, ¿podría decirme el número que tiene registrado con nosotros?
+[02:07] PATIENT: Sí, mi número es
+[02:10] RECEPTIONIST: Si no estás segura,
+[02:10] PATIENT: Mi número es ocho cero cinco, tres sesenta, sesenta y cuarenta y siete.
+[02:23] RECEPTIONIST: Tengo su número como ocho cero cinco.
+[02:26] RECEPTIONIST: Tres seis cero
+[02:28] RECEPTIONIST: seis cuatro cero siete.
+[02:33] RECEPTIONIST: Y su fecha de nacimiento, como el dos de noviembre, de mil novecientos cincuenta y ocho.
+[02:34] PATIENT: Sí, esa es mi información
+[02:36] RECEPTIONIST: Es correcto.
+[02:36] PATIENT: Muy bien, gracias. ¿Podría decirme cuándo es la cita disponible para la próxima semana?
+[02:45] RECEPTIONIST: No encuentro el registro con esa información.
+[02:51] RECEPTIONIST: Me voy a comunicar con nuestro equipo de soporte para que puedan ayudar.
+[02:53] RECEPTIONIST: Por favor, permanezca en la línea.
+[02:57] RECEPTIONIST: Le paso la llamada ahora mismo.
+[02:59] RECEPTIONIST: Gracias.
+[02:59] PATIENT: Hola, soy Rosa Delgado. Quiero hacer una
+[03:04] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[03:05] PATIENT: Oh... okay, I'll call back.
+[03:07] PATIENT: Thank you for your help, goodbye.

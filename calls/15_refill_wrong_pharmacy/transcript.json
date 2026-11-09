@@ -1,0 +1,146 @@
+{
+  "call": "15_refill_wrong_pharmacy",
+  "scenario_id": "refill_wrong_pharmacy",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "4bef72b2-b8f1-46cc-823e-067e992629c9",
+    "recording_start_utc": "Mon, 19 Oct 2026 10:39:31 +0000",
+    "recording_duration_s": 121,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.33,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 5,
+      "latency_p50_s": 2.71,
+      "latency_p90_s": 4.69,
+      "latency_max_s": 5.39,
+      "talked_over_other": []
+    },
+    "patient": {
+      "responses": 6,
+      "latency_p50_s": 1.62,
+      "latency_p90_s": 2.42,
+      "latency_max_s": 3.04,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:47",
+        "latency_s": 5.39,
+        "text": "Would you like to use your phone number to look up your record? If so, please te"
+      },
+      {
+        "at": "01:06",
+        "latency_s": 3.63,
+        "text": "I have your phone number as (555) 555-0123, and your date of birth is 03/04/1986"
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.7,
+    "llm_ttft_p50_s": 0.45,
+    "tts_ttfb_p50_s": 0.15,
+    "llm_tokens": {
+      "prompt": 25438,
+      "completion": 563
+    },
+    "tts_characters": 617,
+    "stt_audio_s": 120.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 11.36,
+      "text": "Call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 14.4,
+      "end": 19.45,
+      "text": "Hi. I'm Dana Whitfield. I need to refill my lisinopril prescription, ten milligrams.",
+      "response_latency_s": 3.04
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 21.86,
+      "end": 23.38,
+      "text": "Please provide your date of birth.",
+      "response_latency_s": 2.41
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 24.88,
+      "end": 30.6,
+      "text": "Sure. It's 03/05/1986. Sorry. 03/04/1986.",
+      "response_latency_s": 1.51
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 31.91,
+      "end": 36.15,
+      "text": "Thanks for clarifying. Can you please spell your first and last name for me?",
+      "response_latency_s": 1.31
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 37.56,
+      "end": 42.36,
+      "text": "Yes. It's d a n a w h I t f I e l d.",
+      "response_latency_s": 1.41
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 47.75,
+      "end": 55.75,
+      "text": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.",
+      "response_latency_s": 5.39
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 57.48,
+      "end": 63.16,
+      "text": "Yes. My number is (555) 555-0123.",
+      "response_latency_s": 1.73
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 66.79,
+      "end": 76.79,
+      "text": "I have your phone number as (555) 555-0123, and your date of birth is 03/04/1986. Is that correct?",
+      "response_latency_s": 3.63
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 78.58,
+      "end": 87.57,
+      "text": "Yes. That's right. I want the refill sent to the Walgreens on De La Vina Street. Oh, wait. I switched to the CVS on State Street last month. Please send it to CVS.",
+      "response_latency_s": 1.79
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 90.28,
+      "end": 108.03,
+      "text": "I'm having trouble finding your record in our system, so I can't process the refill right now. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you. Hello. You've reached the [company] test line. Goodbye.",
+      "response_latency_s": 2.71
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 109.4,
+      "end": 115.48,
+      "text": "Hello. I was trying to get a lisinopril refill sent to CVS on State Street. Can you help me with that, please?",
+      "response_latency_s": 1.36
+    }
+  ]
+}

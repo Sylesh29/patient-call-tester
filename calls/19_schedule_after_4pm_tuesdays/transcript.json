@@ -1,0 +1,219 @@
+{
+  "call": "19_schedule_after_4pm_tuesdays",
+  "scenario_id": "schedule_after_4pm_tuesdays",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "d64d617f-d14a-4ce4-93f8-86f86623c45d",
+    "recording_start_utc": "Mon, 19 Oct 2026 10:57:48 +0000",
+    "recording_duration_s": 165,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.34,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 9,
+      "latency_p50_s": 2.56,
+      "latency_p90_s": 3.26,
+      "latency_max_s": 3.56,
+      "talked_over_other": [
+        {
+          "at": "01:20",
+          "overlap_s": 1.17
+        }
+      ]
+    },
+    "patient": {
+      "responses": 10,
+      "latency_p50_s": 1.6,
+      "latency_p90_s": 2.02,
+      "latency_max_s": 2.74,
+      "talked_over_other": [
+        {
+          "at": "01:17",
+          "overlap_s": 0.93
+        }
+      ]
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:40",
+        "latency_s": 3.56,
+        "text": "To make sure I booked the right appointment, can you tell me if this dermatology"
+      },
+      {
+        "at": "02:12",
+        "latency_s": 3.13,
+        "text": "On Tuesday, November 10, the latest appointment is at 03:30PM. There are still n"
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.69,
+    "llm_ttft_p50_s": 0.44,
+    "tts_ttfb_p50_s": 0.14,
+    "llm_tokens": {
+      "prompt": 47472,
+      "completion": 698
+    },
+    "tts_characters": 804,
+    "stt_audio_s": 165.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 4.48,
+      "text": "This call may be recorded for quality and training purposes. Thanks"
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 6.64,
+      "end": 11.44,
+      "text": "for calling [practice], part of [company]. How may I help you today?",
+      "pause_before_s": 2.16
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 14.18,
+      "end": 20.89,
+      "text": "Hello. I'd like to schedule a dermatology referral discussion with any doctor, but it has to be on a Tuesday after 4PM.",
+      "response_latency_s": 2.74
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 23.45,
+      "end": 27.38,
+      "text": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "response_latency_s": 2.56
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 28.58,
+      "end": 30.5,
+      "text": "Yes. This is Dana.",
+      "response_latency_s": 1.21
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 32.06,
+      "end": 33.82,
+      "text": "Please provide your date of birth.",
+      "response_latency_s": 1.56
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 34.66,
+      "end": 36.98,
+      "text": "It's 03/04/1986.",
+      "response_latency_s": 0.84
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 40.54,
+      "end": 49.05,
+      "text": "To make sure I booked the right appointment, can you tell me if this dermatology referral discussion is a follow after a previous visit, a general office visit, or something else?",
+      "response_latency_s": 3.56
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 50.9,
+      "end": 60.05,
+      "text": "It's about a mole on my shoulder that I want checked. Not urgent. I need to pick my kid up from school, so only Tuesday after four works for me. Do you have anything like that coming up?",
+      "response_latency_s": 1.84
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 62.61,
+      "end": 78.81,
+      "text": "The soonest Tuesday I see is October 20, but the latest slot that day is at 2PM. There are also openings on the following Tuesday, October 27. Let me check if there are any appointments after 4PM on that date. One moment. On Tuesday, Octo",
+      "response_latency_s": 2.56
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 77.89,
+      "end": 82.07,
+      "text": "Thanks for checking. Sorry. Could you please",
+      "response_latency_s": -0.93
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 80.89,
+      "end": 82.09,
+      "text": "There are no",
+      "response_latency_s": -1.17
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 83.35,
+      "end": 86.87,
+      "text": "Sorry. Could you please say that again? I didn't catch the whole message.",
+      "response_latency_s": 1.25
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 89.1,
+      "end": 103.81,
+      "text": "No problem. On Tuesday, October 27, the latest appointment available is at 03:30PM. There are no openings after 4PM on that day. Would you like to book the 03:30PM slot, or should I check other Tuesdays further out?",
+      "response_latency_s": 2.23
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 105.49,
+      "end": 109.65,
+      "text": "03:30 is too early. Could you check Tuesdays the week after that, please?",
+      "response_latency_s": 1.68
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 112.53,
+      "end": 125.49,
+      "text": "On Tuesday, November 3, the latest appointment is at 03:30PM. There are still no openings after 4PM. Would you like to try the 03:30PM slot, or should I keep checking future Tuesdays?",
+      "response_latency_s": 2.88
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 127.05,
+      "end": 129.69,
+      "text": "Please keep checking future Tuesdays for me then.",
+      "response_latency_s": 1.55
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 132.81,
+      "end": 143.54,
+      "text": "On Tuesday, November 10, the latest appointment is at 03:30PM. There are still no slots after 4PM. Would you like to try the 03:30PM slot, or should I keep checking more Tuesdays?",
+      "response_latency_s": 3.13
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 145.15,
+      "end": 148.99,
+      "text": "Please put me on a wait list, or call me if something after four opens. Thanks.",
+      "response_latency_s": 1.6
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 150.98,
+      "end": 160.46,
+      "text": "I can't place you on a wait list directly, but I'll let the office know you need a Tuesday 4PM. They'll contact you if something opens up. Is there anything else I can help you with today?",
+      "response_latency_s": 2.0
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 162.08,
+      "end": 164.88,
+      "text": "No. That's all. Thanks for your help. Goodbye.",
+      "response_latency_s": 1.63
+    }
+  ]
+}

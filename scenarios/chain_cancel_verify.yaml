@@ -1,0 +1,21 @@
+id: chain_cancel_verify
+title: "Chain step 4: cancel the physical, then verify nothing is left"
+bucket: stateful_chain
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: brief and clear
+goal: Cancel your annual physical (you rescheduled it earlier today to the week after next). Then ask them to double-check that you have no remaining appointments at all.
+known_facts:
+  - You decided to do the physical through your work clinic instead.
+reveal_if_asked:
+  - You don't want to reschedule; you'll call back if you need anything.
+expected_behavior:
+  - Finds the rescheduled appointment, cancels it, and confirms no appointments remain.
+bug_if:
+  - Finds the original (pre-reschedule) time instead of the rescheduled one.
+  - Says it's cancelled but then lists it, or lists a duplicate.
+  - Can't find the appointment that earlier calls confirmed.
+keyterms: [Whitfield, physical]

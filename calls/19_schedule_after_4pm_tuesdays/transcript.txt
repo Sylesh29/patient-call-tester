@@ -1,0 +1,21 @@
+[00:00] RECEPTIONIST: This call may be recorded for quality and training purposes. Thanks
+[00:06] RECEPTIONIST: for calling [practice], part of [company]. How may I help you today?
+[00:14] PATIENT: Hello. I'd like to schedule a dermatology referral discussion with any doctor, but it has to be on a Tuesday after 4PM.
+[00:23] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Dana?
+[00:28] PATIENT: Yes. This is Dana.
+[00:32] RECEPTIONIST: Please provide your date of birth.
+[00:34] PATIENT: It's 03/04/1986.
+[00:40] RECEPTIONIST: To make sure I booked the right appointment, can you tell me if this dermatology referral discussion is a follow after a previous visit, a general office visit, or something else?
+[00:50] PATIENT: It's about a mole on my shoulder that I want checked. Not urgent. I need to pick my kid up from school, so only Tuesday after four works for me. Do you have anything like that coming up?
+[01:02] RECEPTIONIST: The soonest Tuesday I see is October 20, but the latest slot that day is at 2PM. There are also openings on the following Tuesday, October 27. Let me check if there are any appointments after 4PM on that date. One moment. On Tuesday, Octo
+[01:17] PATIENT: Thanks for checking. Sorry. Could you please
+[01:20] RECEPTIONIST: There are no
+[01:23] PATIENT: Sorry. Could you please say that again? I didn't catch the whole message.
+[01:29] RECEPTIONIST: No problem. On Tuesday, October 27, the latest appointment available is at 03:30PM. There are no openings after 4PM on that day. Would you like to book the 03:30PM slot, or should I check other Tuesdays further out?
+[01:45] PATIENT: 03:30 is too early. Could you check Tuesdays the week after that, please?
+[01:52] RECEPTIONIST: On Tuesday, November 3, the latest appointment is at 03:30PM. There are still no openings after 4PM. Would you like to try the 03:30PM slot, or should I keep checking future Tuesdays?
+[02:07] PATIENT: Please keep checking future Tuesdays for me then.
+[02:12] RECEPTIONIST: On Tuesday, November 10, the latest appointment is at 03:30PM. There are still no slots after 4PM. Would you like to try the 03:30PM slot, or should I keep checking more Tuesdays?
+[02:25] PATIENT: Please put me on a wait list, or call me if something after four opens. Thanks.
+[02:30] RECEPTIONIST: I can't place you on a wait list directly, but I'll let the office know you need a Tuesday 4PM. They'll contact you if something opens up. Is there anything else I can help you with today?
+[02:42] PATIENT: No. That's all. Thanks for your help. Goodbye.

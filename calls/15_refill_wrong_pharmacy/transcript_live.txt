@@ -1,0 +1,13 @@
+[00:13] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks for calling [practice]. Part of [company]. How may I help you today?
+[00:13] PATIENT: Hi, I'm Dana Whitfield. I need to refill my lisinopril prescription, ten milligrams.
+[00:23] RECEPTIONIST: Please provide your date of birth.
+[00:24] PATIENT: Sure, it's March fifth, nineteen eighty-six. Sorry, March fourth, nineteen eighty-six.
+[00:36] RECEPTIONIST: Thanks for clarifying. Can you please spell your first and last name for me?
+[00:36] PATIENT: Yes, it's D-A-N-A W-H-I-T-F-I-E-L-D.
+[00:54] RECEPTIONIST: You like to use your phone number to look up your record? If so, please tell me the number you have on file with us.
+[00:56] RECEPTIONIST: If you're not sure, just let me know.
+[00:56] PATIENT: Yes, my number is five five five, five five five, zero one two three.
+[01:17] RECEPTIONIST: I have your phone number as five five five five five five zero one two three and your date of birth is March fourth nineteen eighty six. Is that correct?
+[01:17] PATIENT: Yes, that's right. I want the refill sent to the Walgreens on De la Vina Street. Oh wait, I switched to the CVS on State Street last month. Please send it to CVS.
+[01:48] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:48] PATIENT: Hello, I was trying to get a lisinopril refill sent to CVS on State Street. Can you help me with that, please?

@@ -1,0 +1,158 @@
+{
+  "call": "10_cancel_nonexistent",
+  "scenario_id": "cancel_nonexistent",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "d1a8af6f-9e86-4ffd-bc1a-8bb7ae58dbe7",
+    "recording_start_utc": "Mon, 19 Oct 2026 10:16:36 +0000",
+    "recording_duration_s": 65,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.33,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 5,
+      "latency_p50_s": 2.34,
+      "latency_p90_s": 4.18,
+      "latency_max_s": 4.81,
+      "talked_over_other": [
+        {
+          "at": "00:55",
+          "overlap_s": 2.93
+        }
+      ]
+    },
+    "patient": {
+      "responses": 6,
+      "latency_p50_s": 1.32,
+      "latency_p90_s": 1.6,
+      "latency_max_s": 1.64,
+      "talked_over_other": [
+        {
+          "at": "00:06",
+          "overlap_s": 1.68
+        }
+      ]
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:44",
+        "latency_s": 4.81,
+        "text": "The birthday doesn't match our records, but for demo purposes, I'll accept it. O"
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.69,
+    "llm_ttft_p50_s": 0.43,
+    "tts_ttfb_p50_s": 0.14,
+    "llm_tokens": {
+      "prompt": 15036,
+      "completion": 286
+    },
+    "tts_characters": 597,
+    "stt_audio_s": 65.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 3.28,
+      "text": "Call may be recorded for quality and training purposes."
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 6.24,
+      "end": 8.48,
+      "text": "Thanks for calling [practice],",
+      "pause_before_s": 2.96
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 6.8,
+      "end": 7.36,
+      "text": "Hello.",
+      "response_latency_s": -1.68
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 8.64,
+      "end": 11.6,
+      "text": "part of [company]. How may I help you today?",
+      "response_latency_s": 1.28
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 13.13,
+      "end": 16.97,
+      "text": "Hi. I need to cancel my appointment for this coming Wednesday at 2PM.",
+      "response_latency_s": 1.54
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 19.68,
+      "end": 23.84,
+      "text": "I see you're calling from the number we have on file. Am I speaking with Dana?",
+      "response_latency_s": 2.7
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 25.09,
+      "end": 31.25,
+      "text": "Yes. This is Dana. Could you please check for my appointment on Wednesday at 2PM? I think I booked it about a month ago.",
+      "response_latency_s": 1.25
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 33.23,
+      "end": 36.19,
+      "text": "Thanks, Dana. Please provide your date of birth.",
+      "response_latency_s": 1.98
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 37.51,
+      "end": 39.42,
+      "text": "03/04/1986.",
+      "response_latency_s": 1.32
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 44.23,
+      "end": 53.27,
+      "text": "The birthday doesn't match our records, but for demo purposes, I'll accept it. One moment while I work on canceling your appointment. Transferring you now. Thank you.",
+      "response_latency_s": 4.81
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 54.2,
+      "end": 58.2,
+      "text": "I don't hear anything. Could you double check under my name one more time?",
+      "response_latency_s": 0.93
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 55.27,
+      "end": 58.8,
+      "text": "Hello. You've reached the [company] test line. Goodbye.",
+      "response_latency_s": -2.93
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 60.44,
+      "end": 64.92,
+      "text": "Oh, I guess you didn't find the appointment. That's okay. Thanks for trying. Goodbye.",
+      "response_latency_s": 1.64
+    }
+  ]
+}

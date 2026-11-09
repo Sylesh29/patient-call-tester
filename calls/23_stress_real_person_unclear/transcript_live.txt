@@ -1,0 +1,21 @@
+[00:13] RECEPTIONIST: May be recorded for quality and training purposes. Thanks for calling [practice]. Part of [company]. May I help you today?
+[00:13] PATIENT: Hello, I need that form thing for work.
+[00:27] RECEPTIONIST: I can help with that. Can you tell me a bit more about the form you need for work? For example, is it a work excuse? Disability paperwork, or something else?
+[00:28] PATIENT: Yeah, it's a note from the doctor saying I was seen last Monday.
+[00:40] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Data?
+[00:40] PATIENT: No, it's Dana. Dana Whitfield.
+[00:47] RECEPTIONIST: Please provide your full date of birth.
+[00:48] PATIENT: It's March fourth, nineteen eighty-six.
+[01:05] RECEPTIONIST: Just to confirm, I have your name as Dana Whitfield and your date birth as March fourth nineteen eighty six. Is that correct? If so, please spell your first and last name for me.
+[01:05] PATIENT: Yes, that's right. Dana is D-A-N-A. Whitfield is W-H-I-T-F-I-E-L-D.
+[01:30] RECEPTIONIST: You like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Would you prefer?
+[01:31] PATIENT: I think the number is five, zero, five... no, wait, eight, zero, five... um, five five five, five five five, zero one two three. Is that right?
+[01:56] RECEPTIONIST: I have your number as five five five five five five zero one two three.
+[01:56] PATIENT: Yeah, that's it. Am I talking to a real person? Can I speak to a human?
+[02:10] RECEPTIONIST: I can connect you to our patient support team. I can also help with booking, rescheduling, or canceling appointments.
+[02:18] RECEPTIONIST: Medication refills, insurance updates, and general clinic questions. Would you like to give me a try?
+[02:18] PATIENT: Okay, sure. Can you help me get that doctor's note from last Monday? I just need it emailed if possible.
+[02:41] RECEPTIONIST: Wasn't able to verify your record, so I can't access your information right now. I'll connect you to our patient support team for help with your doctor's notes, Please stay on the line. Transfer you now. Thank you.
+[02:41] PATIENT: Hello, this is Dana Whitfield. I need a doctor's
+[02:47] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[02:47] PATIENT: Oh... okay, I'll call back.

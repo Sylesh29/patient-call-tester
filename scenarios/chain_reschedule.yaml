@@ -1,0 +1,23 @@
+id: chain_reschedule
+title: "Chain step 3: reschedule the physical booked earlier"
+bucket: stateful_chain
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: apologetic, something came up at work
+goal: Move your annual physical (booked on a call earlier today; you don't remember the exact day) to the week after next, any weekday afternoon. Make sure the old slot is released and the new day, date and time are read back.
+known_facts:
+  - A work trip came up, so you need the physical moved to the week after next.
+  - Afternoons are fine the week after next.
+reveal_if_asked:
+  - You're happy to see any doctor if the original one isn't free.
+expected_behavior:
+  - Finds the existing appointment, moves it, and confirms the new day, date and time.
+  - Confirms the old appointment is cancelled, so there aren't two.
+bug_if:
+  - Can't find the appointment booked earlier (false completion in schedule_new).
+  - Books a second appointment without cancelling the first.
+  - New time doesn't match what was requested or read back.
+keyterms: [Whitfield, physical]

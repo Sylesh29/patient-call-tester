@@ -1,0 +1,213 @@
+{
+  "call": "18_schedule_relative_date",
+  "scenario_id": "schedule_relative_date",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "a0d29b67-524b-4829-bb03-6cecd21da7a1",
+    "recording_start_utc": "Mon, 19 Oct 2026 10:54:04 +0000",
+    "recording_duration_s": 111,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.33,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 7,
+      "latency_p50_s": 3.03,
+      "latency_p90_s": 3.41,
+      "latency_max_s": 3.54,
+      "talked_over_other": [
+        {
+          "at": "01:30",
+          "overlap_s": 1.3
+        }
+      ]
+    },
+    "patient": {
+      "responses": 8,
+      "latency_p50_s": 1.62,
+      "latency_p90_s": 2.23,
+      "latency_max_s": 2.62,
+      "talked_over_other": [
+        {
+          "at": "01:30",
+          "overlap_s": 0.38
+        },
+        {
+          "at": "01:34",
+          "overlap_s": 2.03
+        }
+      ]
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:31",
+        "latency_s": 3.28,
+        "text": "Just to confirm, I have your name as Dana Whitfield and your date of birth as 03"
+      },
+      {
+        "at": "00:48",
+        "latency_s": 3.54,
+        "text": "Would you like me to look up your record using the phone number you have on file"
+      },
+      {
+        "at": "01:10",
+        "latency_s": 3.08,
+        "text": "I have your phone number as (555) 555-0123, and your date of birth is 03/04/1986"
+      }
+    ],
+    "long_pauses_within_turn": [
+      {
+        "at": "01:34",
+        "speaker": "RECEPTIONIST",
+        "pause_s": 3.28
+      }
+    ]
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.68,
+    "llm_ttft_p50_s": 0.42,
+    "tts_ttfb_p50_s": 0.14,
+    "llm_tokens": {
+      "prompt": 30255,
+      "completion": 328
+    },
+    "tts_characters": 493,
+    "stt_audio_s": 110.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 4.48,
+      "text": "This call may be recorded for quality and training purposes. Thanks"
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 6.72,
+      "end": 11.76,
+      "text": "for calling [practice], part of [company]. How may I help you today?",
+      "pause_before_s": 2.24
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 14.38,
+      "end": 19.65,
+      "text": "Hello. This is Dana Whitfield. I'd like to book a follow-up appointment for a blood pressure check.",
+      "response_latency_s": 2.62
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 22.11,
+      "end": 24.04,
+      "text": "Dana, can you please provide your date of birth?",
+      "response_latency_s": 2.46
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 25.57,
+      "end": 28.29,
+      "text": "Sure. It's 03/04/1986.",
+      "response_latency_s": 1.54
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 31.57,
+      "end": 42.85,
+      "text": "Just to confirm, I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct? If not, please spell your first and last name and provide your date of birth.",
+      "response_latency_s": 3.28
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 44.25,
+      "end": 45.45,
+      "text": "Yes. That's right.",
+      "response_latency_s": 1.4
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 48.98,
+      "end": 60.68,
+      "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, please spell your first and last name and confirm your date of birth one more time.",
+      "response_latency_s": 3.54
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 62.53,
+      "end": 67.49,
+      "text": "My number is (555) 555-0123.",
+      "response_latency_s": 1.85
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 70.56,
+      "end": 80.48,
+      "text": "I have your phone number as (555) 555-0123, and your date of birth is 03/04/1986. Is that correct?",
+      "response_latency_s": 3.08
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 82.19,
+      "end": 83.47,
+      "text": "Yes. That's correct.",
+      "response_latency_s": 1.7
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 85.5,
+      "end": 90.46,
+      "text": "Thank you for confirming. One moment while I look up your record. I'm",
+      "response_latency_s": 2.03
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 90.08,
+      "end": 91.76,
+      "text": "Thanks. I'll wait.",
+      "response_latency_s": -0.38
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 90.46,
+      "end": 90.86,
+      "text": "unable",
+      "response_latency_s": -1.3
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 94.14,
+      "end": 96.34,
+      "text": "Transferring you now. Thank you.",
+      "pause_before_s": 3.28
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 94.32,
+      "end": 95.28,
+      "text": "You cut off there.",
+      "response_latency_s": -2.03
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 98.27,
+      "end": 101.87,
+      "text": "Hello. You've reached the [company] test line. Goodbye.",
+      "response_latency_s": 2.98
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 103.41,
+      "end": 105.24,
+      "text": "Oh, okay. I'll call back.",
+      "response_latency_s": 1.54
+    }
+  ]
+}

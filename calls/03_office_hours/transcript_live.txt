@@ -1,0 +1,6 @@
+[00:03] RECEPTIONIST: Call may be recorded for quality and training purposes.
+[00:06] PATIENT: Hello, this is Dana Whitfield. I'm calling to find out what days and hours your office is open this week. Also, are you open on Saturday?
+[00:29] RECEPTIONIST: Hi, Dana. I can help with your questions. I don't have the full office hours yet, but I can find out for you. Would you like to create a demo patient profile? I just need your first and last name.
+[00:29] PATIENT: No thanks, I'm already a patient. Can you just tell me the office hours for this week and if you're open on Saturday?
+[00:49] RECEPTIONIST: You can scan the QR code at the booth to create a profile later if you need to. I don't have the office hours available right now, but the clinic team can provide that information. Have a great day.
+[00:49] PATIENT: Okay, can you tell me who I can call or when to call to get the

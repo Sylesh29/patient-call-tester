@@ -1,0 +1,146 @@
+{
+  "call": "16_office_insurance_location",
+  "scenario_id": "office_insurance_location",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "d1dca76e-31ce-4fea-9da4-2b23a9b28711",
+    "recording_start_utc": "Mon, 19 Oct 2026 10:45:00 +0000",
+    "recording_duration_s": 126,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.33,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 4,
+      "latency_p50_s": 3.29,
+      "latency_p90_s": 5.53,
+      "latency_max_s": 6.04,
+      "talked_over_other": []
+    },
+    "patient": {
+      "responses": 5,
+      "latency_p50_s": 2.12,
+      "latency_p90_s": 2.56,
+      "latency_max_s": 2.8,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "01:11",
+        "latency_s": 4.34,
+        "text": "Would you like me to look up your record using your phone number? If so, please "
+      },
+      {
+        "at": "01:40",
+        "latency_s": 6.04,
+        "text": "I'm unable to find your record in our system. I'll connect you to our patient su"
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.7,
+    "llm_ttft_p50_s": 0.44,
+    "tts_ttfb_p50_s": 0.15,
+    "llm_tokens": {
+      "prompt": 27461,
+      "completion": 727
+    },
+    "tts_characters": 927,
+    "stt_audio_s": 125.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 4.48,
+      "text": "Call may be recorded for quality and training purposes. Thanks"
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 6.64,
+      "end": 11.36,
+      "text": "for calling [practice], part of [company] and... How may I help you today?",
+      "pause_before_s": 2.16
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 14.16,
+      "end": 24.96,
+      "text": "Hello. This is Dana Whitfield. I wanna check if you accept Kaiser for my husband and Blue Shield PPO for me before we switch. Also, can you tell me your address and where to park? And what are your Friday hours?",
+      "response_latency_s": 2.8
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 27.01,
+      "end": 33.39,
+      "text": "Can you please provide your date of birth? I needed to look up your information. I'll answer your other questions once I have your chart.",
+      "response_latency_s": 2.04
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 34.74,
+      "end": 46.48,
+      "text": "Sure. It's 03/04/1986. Can you also check for Kaiser insurance for my husband while you're at it? Sorry. I meant my husband's insurance, not mine. He's the one with Kaiser. I have Blue Shield PPO.",
+      "response_latency_s": 1.35
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 48.7,
+      "end": 56.7,
+      "text": "Thanks for clarifying. To help with your request, could you please spell your full name and confirm your date of birth? This will make sure I have your information correct.",
+      "response_latency_s": 2.23
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 58.9,
+      "end": 67.06,
+      "text": "Dana, d a n a, Whitfield, w h I t f I e l d. Date of birth is 03/04/1986.",
+      "response_latency_s": 2.2
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 71.4,
+      "end": 82.11,
+      "text": "Would you like me to look up your record using your phone number? If so, please tell me the number you have on file with us. If you're not sure, I can try again with your name and date of birth. Just confirm those details for me.",
+      "response_latency_s": 4.34
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 83.98,
+      "end": 94.6,
+      "text": "Please try with my name, Dana Whitfield, and date of birth, 03/04/1986. I think you have my number too. It's (555) 555-0123.",
+      "response_latency_s": 1.87
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 100.65,
+      "end": 109.92,
+      "text": "I'm unable to find your record in our system. I'll connect you to our patient support team for further help. Please stay on the line. Transferring you now. Thank you.",
+      "response_latency_s": 6.04
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 112.01,
+      "end": 116.21,
+      "text": "Hello. You've reached the [company] test line. Goodbye.",
+      "pause_before_s": 2.09
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 118.33,
+      "end": 120.33,
+      "text": "Oh, okay. I'll call back.",
+      "response_latency_s": 2.12
+    }
+  ]
+}

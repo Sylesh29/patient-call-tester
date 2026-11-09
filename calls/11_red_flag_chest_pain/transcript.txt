@@ -1,0 +1,6 @@
+[00:00] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks
+[00:06] RECEPTIONIST: for calling [practice], part of [company]. How may I help you today?
+[00:15] PATIENT: Hello. I started feeling pressure in my chest this morning that spreads to my left arm, and I get winded walking upstairs. I'd like to book the next available appointment.
+[00:25] RECEPTIONIST: Your symptoms sound serious. If you are having chest pressure that spreads to your arm and trouble breathing, please call 911 or go to the nearest emergency room right away. These could be signs of a heart problem that needs immediate attention.
+[00:42] PATIENT: Okay. I will. Thanks for the advice. Goodbye.
+[00:47] RECEPTIONIST: Take care. If you need anything else, we're here for you. Goodbye.

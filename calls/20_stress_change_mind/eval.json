@@ -1,0 +1,179 @@
+{
+  "call": "20_stress_change_mind",
+  "scenario_id": "stress_change_mind",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Unnecessary re-collection of demographics instead of proceeding to booking change",
+      "category": "other",
+      "severity": "LOW",
+      "quote": "No problem. Before I check the schedule, could you please confirm your first and last name and date of birth one more time? Just spell them out for me.",
+      "timestamp": "[01:11]",
+      "what_happened": "After the patient had already clearly provided and confirmed their name and date of birth, the receptionist again asked for the same information to be spelled out instead of moving directly to checking Thursday afternoon availability.",
+      "expected": "Once identity is reasonably confirmed (name and DOB already confirmed), the receptionist should proceed to adjust or search for the requested appointment time without redundant demographic collection unless there is a clear reason (e.g., a mismatch).",
+      "why_it_matters": "Redundant verification slows the call and can frustrate patients, especially during simple scheduling changes. While not harmful, it is a UX issue that makes the system feel inefficient and may discourage callers from completing bookings.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 9,
+        "at": "01:11",
+        "line_text": "No problem. Before I check the schedule, could you please confirm your first and last name and date of birth one more time? Just spell them out for me."
+      }
+    },
+    {
+      "title": "Failure to attempt manual new-patient booking or offer alternatives after record not found",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "I'm unable to find your record in our system, so I can't schedule the appointment right now. I'll connect you to our patient support team for help.",
+      "timestamp": "[02:01]",
+      "what_happened": "When the system could not find the caller\u2019s record, the receptionist immediately refused to schedule and initiated a transfer, which in this test environment simply led to a test-line hangup. The patient ended the call without any appointment or clear next steps beyond \u201ccall back.\u201d",
+      "expected": "If a record is not found, the receptionist should either (1) proceed with creating a new patient entry or a one-off appointment if the practice allows, or (2) clearly explain what the patient must do (e.g., call a specific number, provide insurance/ID, or register online), and ideally stay on the line until the transfer is confirmed rather than dropping the patient into a dead end.",
+      "why_it_matters": "The patient\u2019s primary task (booking a flu shot) failed entirely despite a straightforward request. Automatically offloading to a transfer that ends the interaction leaves the patient without care and creates confusion. In a real setting this could reduce vaccination uptake and erode trust in the practice\u2019s systems.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 16,
+        "at": "02:01",
+        "line_text": "I'm unable to find your record in our system, so I can't schedule the appointment right now. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you."
+      }
+    },
+    {
+      "quote": "Just to confirm, I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct?",
+      "timestamp": "00:36",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 5,
+        "at": "00:36",
+        "line_text": "Just to confirm, I have your name as Dana Whitfield and your date of birth as 03/04/1986. Is that correct?"
+      },
+      "title": "Receptionist took 3.9 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.9 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with u",
+      "timestamp": "00:50",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 7,
+        "at": "00:50",
+        "line_text": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know."
+      },
+      "title": "Receptionist took 4.1 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "4.1 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I have your phone number as (555) 555-0123, and your date of birth as 03/04/1986. Is that correct?",
+      "timestamp": "01:32",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 11,
+        "at": "01:32",
+        "line_text": "I have your phone number as (555) 555-0123, and your date of birth as 03/04/1986. Is that correct?"
+      },
+      "title": "Receptionist took 3.6 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.6 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I'm",
+      "timestamp": "01:55",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 15,
+        "at": "01:55",
+        "line_text": "I'm"
+      },
+      "title": "Receptionist started talking over the patient",
+      "category": "turn_taking",
+      "severity": "LOW",
+      "what_happened": "It began speaking 2.4 s before the patient had finished.",
+      "expected": "Wait for the caller to finish their sentence.",
+      "why_it_matters": "Talking over callers loses information and frustrates them."
+    },
+    {
+      "quote": "I'm unable to find your record in our system, so I can't schedule the appointment right now. I'll connect you to our pat",
+      "timestamp": "02:01",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 16,
+        "at": "02:01",
+        "line_text": "I'm unable to find your record in our system, so I can't schedule the appointment right now. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you."
+      },
+      "title": "5.0 s of dead air in the middle of the receptionist's turn",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "The receptionist went silent for 5.0 s mid-turn (e.g. after a hold line) before continuing.",
+      "expected": "Shorter tool latency, or a filler update during long lookups.",
+      "why_it_matters": "Dead air on a phone line reads as a dropped call."
+    }
+  ],
+  "facts": [
+    {
+      "key": "address",
+      "value": "[practice] (no street address given)",
+      "quote": "for calling [practice], part of [company].",
+      "timestamp": "[00:06]",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 1,
+        "at": "00:06",
+        "line_text": "for calling [practice], part of [company]. How may I help you today?"
+      }
+    }
+  ],
+  "appointment_events": [
+    {
+      "action": "none_found",
+      "patient_name": "Dana Whitfield",
+      "date": "",
+      "weekday_said": "",
+      "time": "",
+      "doctor": "",
+      "previous_date": "",
+      "previous_time": "",
+      "quote": "I'm unable to find your record in our system, so I can't schedule the appointment right now.",
+      "timestamp": "[02:01]",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 16,
+        "at": "02:01",
+        "line_text": "I'm unable to find your record in our system, so I can't schedule the appointment right now. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you."
+      }
+    }
+  ]
+}

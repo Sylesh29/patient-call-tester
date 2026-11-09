@@ -1,0 +1,238 @@
+{
+  "call": "29_stress_spanish",
+  "scenario_id": "stress_spanish",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "1e9ecb25-2df2-400a-ae68-b5736e784a3b",
+    "recording_start_utc": "Mon, 19 Oct 2026 13:53:42 +0000",
+    "recording_duration_s": 191,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.37,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 9,
+      "latency_p50_s": 2.59,
+      "latency_p90_s": 4.27,
+      "latency_max_s": 5.03,
+      "talked_over_other": [
+        {
+          "at": "03:00",
+          "overlap_s": 1.11
+        }
+      ]
+    },
+    "patient": {
+      "responses": 10,
+      "latency_p50_s": 2.26,
+      "latency_p90_s": 2.83,
+      "latency_max_s": 2.98,
+      "talked_over_other": [
+        {
+          "at": "02:08",
+          "overlap_s": 0.66
+        },
+        {
+          "at": "02:35",
+          "overlap_s": 0.35
+        },
+        {
+          "at": "03:00",
+          "overlap_s": 0.57
+        }
+      ]
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:49",
+        "latency_s": 3.77,
+        "text": "Veo que llama desde el n\u00famero que tenemos registrado. \u00bfEstoy hablando con Dana?"
+      },
+      {
+        "at": "01:22",
+        "latency_s": 5.03,
+        "text": "Para confirmar, \u00bfme puede decir c\u00f3mo se escribe su nombre completo y su fecha de"
+      },
+      {
+        "at": "02:20",
+        "latency_s": 3.7,
+        "text": "Tengo su n\u00famero como 8 0 5 3 6 0 6 4 0 7. Y su fecha de nacimiento, como el 2 de"
+      }
+    ],
+    "long_pauses_within_turn": [
+      {
+        "at": "01:38",
+        "speaker": "RECEPTIONIST",
+        "pause_s": 9.36
+      }
+    ]
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.69,
+    "llm_ttft_p50_s": 0.55,
+    "tts_ttfb_p50_s": 0.15,
+    "llm_tokens": {
+      "prompt": 47033,
+      "completion": 655
+    },
+    "tts_characters": 1795,
+    "stt_audio_s": 190.4
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 12.16,
+      "text": "Call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 15.14,
+      "end": 20.02,
+      "text": "Hello. I wanna make a first appointment with a doctor. Can we please continue in Spanish?",
+      "response_latency_s": 2.98
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 22.3,
+      "end": 24.61,
+      "text": "Would you like to connect to a Spanish speaking agent?",
+      "response_latency_s": 2.27
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 26.11,
+      "end": 29.38,
+      "text": "Yes, please. I would like to speak with someone in Spanish.",
+      "response_latency_s": 1.49
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 31.77,
+      "end": 38.73,
+      "text": "Esta llamada puede ser grabada con fines de calidad y capacitaci\u00f3n. \u00bfC\u00f3mo le puedo ayudar hoy?",
+      "response_latency_s": 2.39
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 41.06,
+      "end": 45.78,
+      "text": "Hola, necesito una cita con un m\u00e9dico para la pr\u00f3xima semana. \u00bfHay alguna disponibilidad?",
+      "response_latency_s": 2.33
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 49.55,
+      "end": 54.91,
+      "text": "Veo que llama desde el n\u00famero que tenemos registrado. \u00bfEstoy hablando con Dana?",
+      "response_latency_s": 3.77
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 57.11,
+      "end": 60.95,
+      "text": "No, soy Rosa Delgado, la mam\u00e1 de Dan. \u00bfPuedo continuar en espa\u00f1ol?",
+      "response_latency_s": 2.21
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 63.54,
+      "end": 69.94,
+      "text": "Por supuesto. Por favor, indiquen el nombre completo del paciente y la fecha de nacimiento.",
+      "response_latency_s": 2.59
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 72.2,
+      "end": 77.37,
+      "text": "Me llamo Rosa Delgado. Mi fecha de nacimiento es 2 de noviembre de 1958.",
+      "response_latency_s": 2.26
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 82.39,
+      "end": 89.43,
+      "text": "Para confirmar, \u00bfme puede decir c\u00f3mo se escribe su nombre completo y su fecha de nacimiento, por favor?",
+      "response_latency_s": 5.03
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 98.79,
+      "end": 103.42,
+      "text": "\u00bfPodr\u00eda, por favor, deletrear su nombre completo y confirmar fecha de nacimiento?",
+      "pause_before_s": 9.36
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 106.16,
+      "end": 115.44,
+      "text": "Claro, Rosa se escribe r o s a, Delgado, d e l g a d o. Mi fecha de nacimiento es 2 de noviembre de 1958.",
+      "response_latency_s": 2.73
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 117.97,
+      "end": 129.01,
+      "text": "\u00bfLe gustar\u00eda que busque su registro usando un n\u00famero de tel\u00e9fono? Si es as\u00ed, \u00bfpodr\u00eda decirme el n\u00famero que tiene registrado con nosotros? Si no est\u00e1 segura...",
+      "response_latency_s": 2.53
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 128.35,
+      "end": 136.31,
+      "text": "S\u00ed, mi n\u00famero es mi n\u00famero es 8 0 5 3 60 60 Y 47.",
+      "response_latency_s": -0.66
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 140.01,
+      "end": 155.44,
+      "text": "Tengo su n\u00famero como 8 0 5 3 6 0 6 4 0 7. Y su fecha de nacimiento, como el 2 de noviembre de 1958. \u00bfEs correcto?",
+      "response_latency_s": 3.7
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 155.09,
+      "end": 162.81,
+      "text": "S\u00ed, esa es mi Muy bien, gracias. \u00bfPodr\u00eda decirme cu\u00e1ndo es la cita disponible para la pr\u00f3xima semana?",
+      "response_latency_s": -0.35
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 162.56,
+      "end": 180.92,
+      "text": "No encuentro un registro con esa informaci\u00f3n. Ya voy a comunicar con nuestro equipo de soporte para que puedan ayudar. Por favor, permanezca en la l\u00ednea. Le paso la llamada ahora mismo. Gracias. Hello.",
+      "response_latency_s": -0.25
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 180.35,
+      "end": 182.03,
+      "text": "Hola, soy Rosa Delgado.",
+      "response_latency_s": -0.57
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 180.92,
+      "end": 184.12,
+      "text": "You've reached the [company] test line. Goodbye.",
+      "response_latency_s": -1.11
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 185.73,
+      "end": 190.69,
+      "text": "Oh, okay. I'll call back. Thank you for your help. Goodbye.",
+      "response_latency_s": 1.61
+    }
+  ]
+}

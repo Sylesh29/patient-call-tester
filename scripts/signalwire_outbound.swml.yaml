@@ -1,0 +1,25 @@
+# SWML script that handles every call LiveKit places through SignalWire. LiveKit's
+# trunk dials this script's password-protected SIP Address
+# (sip:*@<space>-public.dapp.signalwire.com). Paste into SignalWire Dashboard >
+# Resources > SWML Script, replacing the caller ID.
+#
+# - `to` is HARDCODED: the carrier itself can only ever dial the target agent,
+#   a second allowlist behind the one in patient_bot/telephony.py.
+# - `from` is our one SignalWire number: every call shows the same caller ID.
+# - answer_on_bridge: LiveKit's call is answered only when the receptionist
+#   answers, so `wait_until_answered` and our timeline start at the real answer.
+# - confirm runs on the receptionist's leg the moment it answers: a stereo MP3
+#   recording "from answer" (one channel per side), fetched later by
+#   patient_bot/recording.py through the Recordings API.
+version: 1.0.0
+sections:
+  main:
+    - connect:
+        to: "+15555550100"
+        from: "+1XXXXXXXXXX"   # <- your SignalWire number (same as CALLER_ID in .env)
+        answer_on_bridge: true
+        timeout: 45
+        confirm:
+          - record_call:
+              format: mp3
+              stereo: true

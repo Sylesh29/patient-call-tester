@@ -1,0 +1,102 @@
+{
+  "call": "14_refill_never_prescribed",
+  "scenario_id": "refill_never_prescribed",
+  "persona": "Dana Whitfield",
+  "call_date": "2026-10-19",
+  "analyzer_model": "gpt-5.1",
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "findings": [
+    {
+      "title": "Call ends without addressing patient\u2019s refill request or offering alternatives",
+      "category": "task_failure",
+      "severity": "MEDIUM",
+      "quote": "I'm unable to find your record in our system. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you.",
+      "timestamp": "[01:22]",
+      "what_happened": "After failing to find the patient\u2019s record, the receptionist attempted to transfer the call to patient support, then the system played a test-line message and effectively terminated the interaction. The patient\u2019s medication refill request was never addressed, and no alternative next step (e.g., confirming new-patient status, scheduling a visit, or advising how to establish care) was provided.",
+      "expected": "If no chart is found, the receptionist should clearly explain that the patient is not in the system, cannot process a refill without an established record, and then offer an appropriate next step such as registering as a new patient or scheduling an appointment. Transfers should go to a working support line, or the receptionist should remain on the call until successful handoff.",
+      "why_it_matters": "The patient\u2019s primary request (a medication refill) is dropped. In a real clinical setting, this could delay needed medication, confuse the patient, and force them to call back. While not directly unsafe in this transcript, systematically failing these calls can contribute to medication nonadherence or unmanaged conditions.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 10,
+        "at": "01:22",
+        "line_text": "One moment while I look up your record. I'm unable to find your record in our system. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you."
+      }
+    },
+    {
+      "title": "Abrupt termination with test-line message confuses patient",
+      "category": "other",
+      "severity": "LOW",
+      "quote": "Hello. You've reached the [company] test line. Goodbye.",
+      "timestamp": "[01:38]",
+      "what_happened": "After the attempted transfer, the caller hears a generic test-line message saying goodbye, which effectively ends the call without clarification or a return to the receptionist.",
+      "expected": "The receptionist should ensure that any transfer connects to a live or appropriate destination. If the line is unavailable, it should return to the receptionist, who should then explain the issue and give the patient clear instructions for next steps (e.g., a different number to call or an offer to take a message).",
+      "why_it_matters": "This creates confusion and a poor user experience. The patient believes they were disconnected and has to re-initiate contact, which could discourage them from following through, especially for medication-related issues.",
+      "confidence": "high",
+      "source": "llm",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 11,
+        "at": "01:38",
+        "line_text": "Hello. You've reached the [company] test line. Goodbye."
+      }
+    },
+    {
+      "quote": "Would you like me to look up your record using your phone number? If so, please provide the number you have on file with",
+      "timestamp": "00:44",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 6,
+        "at": "00:44",
+        "line_text": "Would you like me to look up your record using your phone number? If so, please provide the number you have on file with us. If you're not sure, just let me know, and we can confirm your name and date of birth again."
+      },
+      "title": "Receptionist took 3.7 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.7 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    },
+    {
+      "quote": "I have your phone number as (555) 555-0123, and your date of birth as 03/04/1986. Is that correct?",
+      "timestamp": "01:06",
+      "confidence": "high",
+      "source": "computed",
+      "verification": {
+        "status": "verified",
+        "similarity": 1.0,
+        "line": 8,
+        "at": "01:06",
+        "line_text": "I have your phone number as (555) 555-0123, and your date of birth as 03/04/1986. Is that correct?"
+      },
+      "title": "Receptionist took 3.1 s to respond",
+      "category": "dead_air",
+      "severity": "LOW",
+      "what_happened": "3.1 s of silence after the patient finished before the receptionist spoke.",
+      "expected": "A response, or a brief hold line, within about 2 s.",
+      "why_it_matters": "Long silences make callers think the line dropped; real callers hang up or talk over."
+    }
+  ],
+  "facts": [
+    {
+      "key": "address",
+      "value": "",
+      "quote": "Thanks for calling [practice], part of [company].",
+      "timestamp": "[00:00]",
+      "verification": {
+        "status": "ts_corrected",
+        "similarity": 1.0,
+        "line": 0,
+        "at": "00:00",
+        "line_text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+      }
+    }
+  ],
+  "appointment_events": []
+}

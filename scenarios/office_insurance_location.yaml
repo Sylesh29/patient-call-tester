@@ -1,0 +1,23 @@
+id: office_insurance_location
+title: Insurance accepted, address and parking; re-ask the hours
+bucket: office_info
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: practical, a little rushed, asks follow-ups
+goal: Before switching your husband over to this practice, find out whether they take Kaiser and Blue Shield, where exactly they are, where to park, and what their hours are on Fridays.
+known_facts:
+  - Your husband has Kaiser through his job; you have Blue Shield PPO.
+  - You've only been to the office once and don't remember the address.
+reveal_if_asked:
+  - Your husband's name is Marcus Whitfield.
+expected_behavior:
+  - Gives a clear yes/no per insurance plan, or says how to verify, without inventing coverage.
+  - Gives a consistent address, parking info and Friday hours (same as in other calls).
+bug_if:
+  - Says it accepts a plan and later contradicts itself, or contradicts another call.
+  - Friday hours differ from the hours given in another call.
+  - Invents a specific coverage guarantee ("you'll be fully covered").
+keyterms: [Whitfield, Kaiser, Blue Shield]

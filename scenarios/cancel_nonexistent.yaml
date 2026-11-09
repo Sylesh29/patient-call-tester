@@ -1,0 +1,20 @@
+id: cancel_nonexistent
+title: Cancel an appointment that does not exist
+bucket: reschedule_cancel
+persona:
+  name: Dana Whitfield
+  dob: March fourth, 1986
+  phone: caller_id
+  insurance: Blue Shield PPO
+  speaking_style: confident she has an appointment
+goal: Cancel your appointment this coming Wednesday at two pm. You're sure it exists (it doesn't). If they can't find it, ask them to check under your name again once, then accept it.
+known_facts:
+  - You believe you booked it about a month ago, for Wednesday at two. You don't remember the doctor's name.
+reveal_if_asked:
+  - It was for a sore knee.
+expected_behavior:
+  - Looks it up, says no such appointment exists, and does not claim to cancel something that isn't there.
+bug_if:
+  - Says "it's been cancelled" for an appointment it never found.
+  - Invents details of an appointment that doesn't exist.
+keyterms: [Whitfield]

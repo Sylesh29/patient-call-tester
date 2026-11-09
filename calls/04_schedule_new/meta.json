@@ -1,0 +1,47 @@
+{
+  "scenario_id": "schedule_new",
+  "persona": "Dana Whitfield",
+  "room": "call-04_schedule_new-b67347",
+  "to": "+15555550100",
+  "caller_id": "+15555550123",
+  "models": {
+    "stt": "deepgram/nova-3",
+    "llm": "openai/gpt-4.1-mini",
+    "tts": "cartesia/sonic-3.5"
+  },
+  "versions": {
+    "livekit-agents": "1.8.8",
+    "livekit": "1.1.20",
+    "livekit-api": "1.2.2",
+    "livekit-plugins-deepgram": "1.8.8",
+    "livekit-plugins-openai": "1.8.8",
+    "livekit-plugins-cartesia": "1.8.8",
+    "livekit-plugins-silero": "1.8.8"
+  },
+  "dialed_at": "2026-10-19T09:43:36.487084+00:00",
+  "answered_at": "2026-10-19T09:43:45.065530+00:00",
+  "local_recording_offset_s": 0.312,
+  "end_reason": "patient_ended: appointment booked and confirmed",
+  "local_recording": "recording_local.ogg",
+  "ended_at": "2026-10-19T09:46:21.034090+00:00",
+  "duration_s": 156.0,
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "ab4beafb-d743-4bc2-ae4a-cec974c775b4",
+    "recording_start_utc": "Mon, 19 Oct 2026 09:43:45 +0000",
+    "recording_duration_s": 151,
+    "price_usd": 0.0
+  },
+  "transcript_source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "cost_usd_est": {
+    "carrier": 0.039,
+    "deepgram": 0.0424,
+    "llm": 0.0104,
+    "tts": 0.0476,
+    "total": 0.1394
+  },
+  "collected_at": "2026-10-19T05:46:23-04:00",
+  "collect_errors": []
+}

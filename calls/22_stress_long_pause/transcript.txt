@@ -1,0 +1,14 @@
+[00:00] RECEPTIONIST: This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?
+[00:14] PATIENT: Hi. I need to update the insurance information you have on file for me.
+[00:20] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Data?
+[00:26] PATIENT: Hang on one second.
+[00:29] RECEPTIONIST: No problem. Let me know when you're ready.
+[00:33] PATIENT: Okay. I found my card. My new insurance is Blue Shield PPO. The member ID is XYZ4472918.
+[00:44] RECEPTIONIST: Before I can update your insurance, I need to verify your date of birth. Could you please provide your date of birth?
+[00:51] PATIENT: Sure. It's 03/04/1986.
+[00:57] RECEPTIONIST: The birthday you gave doesn't match our records, but for demo purposes, I'll accept it. I'll update your insurance information now.
+[01:05] PATIENT: Thanks for doing that. Can you confirm you got the member ID I gave you?
+[01:11] RECEPTIONIST: I actually can't take insurance details verbally on this call. To update your insurance, I'll send you a secure text link so you can upload photos of your card. Would you like to receive that link at your number ending in 0123?
+[01:26] PATIENT: Yes. Please send the link to that number.
+[01:31] RECEPTIONIST: I've sent a text link to your number ending in 0123. Please use it to upload photos of your insurance card. Let me know once you've submitted the form or if you have any questions.
+[01:42] PATIENT: Okay. I'll do that soon. Thanks for your help. Goodbye.

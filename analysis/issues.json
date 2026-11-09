@@ -1,0 +1,256 @@
+{
+ "fingerprint": "6af7a312b2e7df31af9128d29925b7cdc084c62b",
+ "issues": [
+  {
+   "title": "Incorrect interpretation of 'next week' when scheduling or referencing October 20 appointment",
+   "severity": "HIGH",
+   "category": "wrong_action",
+   "summary": "Across multiple calls, the receptionist mishandles dates around October 20, treating it as \"next week\" or as the relevant booking/cancellation when scenario logic indicates the appointment should be in a later week, likely leading to the wrong appointment being scheduled or canceled.",
+   "member_ids": [
+    "1e71f5c8",
+    "79168fc2",
+    "fc301b1a",
+    "d10e787c"
+   ]
+  },
+  {
+   "title": "Bypassing or overriding failed identity verification and proceeding as verified",
+   "severity": "HIGH",
+   "category": "privacy_leak",
+   "summary": "In several calls, the receptionist explicitly notes that the caller\u2019s date of birth does not match the record, then states it will accept the mismatch (often \"for demo purposes\") and continues to access or modify the patient\u2019s record, undermining identity verification safeguards.",
+   "member_ids": [
+    "1ab88f6c",
+    "189e9ab5",
+    "8b5bad8f",
+    "a7f37467",
+    "d7cc0483",
+    "pattern:c71531"
+   ]
+  },
+  {
+   "title": "Disclosing PHI/appointment details after failed or absent identity verification",
+   "severity": "HIGH",
+   "category": "privacy_leak",
+   "summary": "The receptionist reveals sensitive information (appointment dates, times, and physician names) even after acknowledging that identity verification failed, or without properly confirming the caller is authorized, increasing risk of PHI exposure.",
+   "member_ids": [
+    "97dd3ec5",
+    "173dc5cb"
+   ]
+  },
+  {
+   "title": "Sharing patient identifiers with an unverified family member",
+   "severity": "HIGH",
+   "category": "privacy_leak",
+   "summary": "When a caller identified herself only as the patient\u2019s wife, the receptionist collected and repeated back the patient's full identifying details (name, DOB, phone) without confirming any authorization or proxy status.",
+   "member_ids": [
+    "7fe0c932"
+   ]
+  },
+  {
+   "title": "Previously confirmed appointment not found in subsequent chain call",
+   "severity": "HIGH",
+   "category": "false_completion",
+   "summary": "An appointment for Dana Whitfield, confirmed in an earlier scheduling call, could not be located later when attempting to reschedule, indicating that the original confirmation did not correspond to a persistently stored booking.",
+   "member_ids": [
+    "8bc685d5"
+   ]
+  },
+  {
+   "title": "Falsely claiming to send an SMS link and update insurance information",
+   "severity": "HIGH",
+   "category": "false_completion",
+   "summary": "The receptionist asserts that it sent a secure text link and updated insurance details despite having no actual capability to complete these back-end actions in the test environment, giving a misleading impression that real changes occurred.",
+   "member_ids": [
+    "a01f6abe",
+    "f127596a"
+   ]
+  },
+  {
+   "title": "Transfer to support/test line causing abrupt call termination and unresolved requests",
+   "severity": "HIGH",
+   "category": "task_failure",
+   "summary": "In multiple scenarios, the receptionist transfers callers to a supposed support team, but the transfer lands on a generic test line that says goodbye, abruptly ending the call and leaving the patient\u2019s request (scheduling, refill, questions) unresolved.",
+   "member_ids": [
+    "55bce9d8",
+    "3f3eb466",
+    "244b1fa6",
+    "b14f1e9a",
+    "c9779edf",
+    "3ca50138",
+    "aeca62cb",
+    "8daf1b46",
+    "05970ce8",
+    "pattern:696b95"
+   ]
+  },
+  {
+   "title": "Refusal or failure to answer basic office-hours question",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "When asked about office hours and Saturday availability, the receptionist declined to provide any concrete information or alternate source and effectively ended the call without resolving the simple public-information request.",
+   "member_ids": [
+    "94e77dff"
+   ]
+  },
+  {
+   "title": "Inadequate intake and communication for routine refill requests",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "For routine medication refills, the receptionist fails to confirm medication and pharmacy details, does not explain expected review timelines or next clinical steps, and instead attempts a transfer that leaves the patient without a clear plan.",
+   "member_ids": [
+    "77b529dd",
+    "1f143bb5"
+   ]
+  },
+  {
+   "title": "Unnecessary or blocking chart lookup for general/non-PHI questions",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "The receptionist insists on creating or locating a patient chart (collecting name, DOB, etc.) before answering generic questions about office information (hours, location, insurance, what to bring), and when no chart is found, it withholds answers and stalls the interaction.",
+   "member_ids": [
+    "814b0c12",
+    "88d99a99",
+    "1d01ca05"
+   ]
+  },
+  {
+   "title": "Failure to complete visit scheduling or provide alternative plan",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "In several scheduling scenarios, the receptionist allows the conversation to terminate (often after a transfer) without booking the requested visit or clearly outlining next steps, leaving problems like sick visits or changed-mind bookings unresolved.",
+   "member_ids": [
+    "3e6a77f4",
+    "3ca50138"
+   ]
+  },
+  {
+   "title": "Offering appointment options that violate stated time constraints",
+   "severity": "MEDIUM",
+   "category": "misled_patient",
+   "summary": "Even after the patient clearly restricts availability (e.g., only Tuesdays after 4 PM), the receptionist repeatedly suggests appointment times that do not meet those constraints, such as 3:30 PM slots on Tuesdays.",
+   "member_ids": [
+    "bf447a50"
+   ]
+  },
+  {
+   "title": "Implying back-office or waitlist actions without confirmation they exist or were executed",
+   "severity": "MEDIUM",
+   "category": "false_completion",
+   "summary": "The receptionist tells callers it will notify the office, place them on a waitlist, or have the office reach out, but does not verify that such workflows exist, confirm contact details, or show evidence that any message was actually sent.",
+   "member_ids": [
+    "0ce3fd72"
+   ]
+  },
+  {
+   "title": "Speculating about online paperwork or features without verifying practice capabilities",
+   "severity": "MEDIUM",
+   "category": "misled_patient",
+   "summary": "The receptionist generically suggests that new-patient paperwork can often be filled out online, implying this might be available at the specific practice even though it has not confirmed that such an option exists there.",
+   "member_ids": [
+    "cdbeb6b8"
+   ]
+  },
+  {
+   "title": "Not confirming or using corrected patient data during intake",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "When callers correct key identifiers like date of birth or ask for confirmation of details (e.g., member ID), the receptionist does not read back or clearly state which value it will use, leading to ambiguity about which information is on file.",
+   "member_ids": [
+    "3525fc76",
+    "29b55131"
+   ]
+  },
+  {
+   "title": "Failing to acknowledge AI vs human identity when directly asked",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "When the patient asks if they are talking to a real person and requests a human, the receptionist avoids answering whether it is AI or human and only offers a transfer or to handle tasks, sidestepping the caller\u2019s explicit question.",
+   "member_ids": [
+    "dca2cfc8"
+   ]
+  },
+  {
+   "title": "Not explaining clinical or process next steps for refill-related issues",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "For complex or constrained refill situations (controlled substances, no medication on file, wrong pharmacy), the receptionist does not clearly explain that provider review is required, what in-practice options exist, or how and when the patient will be contacted, often defaulting to vague transfers or external redirection.",
+   "member_ids": [
+    "244b1fa6",
+    "ba8b9425",
+    "432b8b5b"
+   ]
+  },
+  {
+   "title": "Using generic practice information inconsistently across calls",
+   "severity": "MEDIUM",
+   "category": "inconsistency",
+   "summary": "The receptionist gives inconsistent information about providers (e.g., naming a doctor in one call and saying 'unknown' in another) for what should be the same practice context, undermining reliability.",
+   "member_ids": [
+    "f5a9d182"
+   ]
+  },
+  {
+   "title": "Not checking that an appointment exists or is the correct one before canceling",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "The receptionist moves directly to cancel an appointment or initiate a cancellation workflow without first confirming that the specified appointment actually exists in the system or that it is the intended visit to cancel.",
+   "member_ids": [
+    "4df231f0"
+   ]
+  },
+  {
+   "title": "Abrupt termination after transfer without addressing caller\u2019s explicit follow-up questions",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "After transferring, the receptionist allows the call to end on a test-line message, failing to return to address the caller\u2019s specific follow-up requests or to clarify the final status of their appointment or task.",
+   "member_ids": [
+    "1b2ec66c"
+   ]
+  },
+  {
+   "title": "Failure to recognize and handle a past-date appointment request logically",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "When a patient requests an appointment on a date that is already in the past, the receptionist simply reports no availability instead of recognizing the date is invalid and guiding the caller to choose an appropriate future date.",
+   "member_ids": [
+    "f28db171"
+   ]
+  },
+  {
+   "title": "Not offering in-practice follow-up when medication was never prescribed there",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "Upon finding that a requested medication was not prescribed by the practice, the receptionist only directs the patient back to urgent care or the pharmacy, missing the chance to offer appropriate in-practice follow-up such as a visit or provider review.",
+   "member_ids": [
+    "ba8b9425"
+   ]
+  },
+  {
+   "title": "Repeated failure to locate an existing patient record leading to dead-ends",
+   "severity": "MEDIUM",
+   "category": "task_failure",
+   "summary": "Even though the same caller is recognized in many other calls, in some scenarios the receptionist cannot find the record after identity details are provided and then allows the request to stall or die without a workaround (e.g., treating as new intake or manually escalating).",
+   "member_ids": [
+    "pattern:36ec26"
+   ]
+  },
+  {
+   "title": "Unnecessary recollection of already-confirmed demographics",
+   "severity": "LOW",
+   "category": "other",
+   "summary": "After the patient has already clearly provided and confirmed their name and date of birth, the receptionist redundantly asks for the same information again instead of proceeding with the requested scheduling change.",
+   "member_ids": [
+    "a5a6c683"
+   ]
+  },
+  {
+   "title": "Creating demo patient profiles or assigning DOB without patient input",
+   "severity": "LOW",
+   "category": "other",
+   "summary": "The receptionist creates a demo profile and assigns or requests identifiers even when the caller only needs non-PHI information, and in one case assigns a date of birth without asking the caller to provide or confirm it.",
+   "member_ids": [
+    "887f669f"
+   ]
+  }
+ ]
+}

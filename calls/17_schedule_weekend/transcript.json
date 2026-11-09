@@ -1,0 +1,264 @@
+{
+  "call": "17_schedule_weekend",
+  "scenario_id": "schedule_weekend",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "bc5889b6-7985-46f9-9724-a7a2349e424d",
+    "recording_start_utc": "Mon, 19 Oct 2026 10:49:01 +0000",
+    "recording_duration_s": 189,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.35,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 11,
+      "latency_p50_s": 2.65,
+      "latency_p90_s": 5.48,
+      "latency_max_s": 8.22,
+      "talked_over_other": [
+        {
+          "at": "02:04",
+          "overlap_s": 1.17
+        },
+        {
+          "at": "03:04",
+          "overlap_s": 0.74
+        }
+      ]
+    },
+    "patient": {
+      "responses": 11,
+      "latency_p50_s": 1.41,
+      "latency_p90_s": 1.82,
+      "latency_max_s": 2.83,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:23",
+        "latency_s": 3.83,
+        "text": "So you're calling from the number we have on file. Am I speaking with Dana?"
+      },
+      {
+        "at": "00:42",
+        "latency_s": 4.8,
+        "text": "You mentioned needing a sick visit for a cough. Just to confirm, is this for an "
+      },
+      {
+        "at": "01:34",
+        "latency_s": 8.22,
+        "text": "The soonest openings are on Tuesday, October 20 with doctor Zee Bigniew Lukosky "
+      }
+    ],
+    "long_pauses_within_turn": [
+      {
+        "at": "02:07",
+        "speaker": "RECEPTIONIST",
+        "pause_s": 3.41
+      }
+    ]
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.69,
+    "llm_ttft_p50_s": 0.45,
+    "tts_ttfb_p50_s": 0.14,
+    "llm_tokens": {
+      "prompt": 54190,
+      "completion": 567
+    },
+    "tts_characters": 829,
+    "stt_audio_s": 185.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 4.48,
+      "text": "Call may be recorded for quality and training purposes. Thanks"
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 6.56,
+      "end": 12.88,
+      "text": "for calling [practice], part of [company]. How may I help you today?",
+      "pause_before_s": 2.08
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 15.71,
+      "end": 19.64,
+      "text": "Hello. I need to schedule a sick visit for a cough this weekend, please.",
+      "response_latency_s": 2.83
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 23.46,
+      "end": 27.39,
+      "text": "So you're calling from the number we have on file. Am I speaking with Dana?",
+      "response_latency_s": 3.83
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 28.74,
+      "end": 30.58,
+      "text": "Yes. This is Dana.",
+      "response_latency_s": 1.35
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 32.38,
+      "end": 34.14,
+      "text": "Please provide your date of birth.",
+      "response_latency_s": 1.8
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 35.3,
+      "end": 37.54,
+      "text": "It's 03/04/1986.",
+      "response_latency_s": 1.16
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 42.34,
+      "end": 48.83,
+      "text": "You mentioned needing a sick visit for a cough. Just to confirm, is this for an urgent concern that needs prompt attention?",
+      "response_latency_s": 4.8
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 50.23,
+      "end": 54.0,
+      "text": "It's not urgent, but I wanna get it checked soon since it's been a couple of weeks.",
+      "response_latency_s": 1.41
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 56.39,
+      "end": 69.75,
+      "text": "Thanks for clarifying. Since it's not urgent, but you want it checked soon, would you like to book this as a general office visit for a routine check, or do you prefer an acute visit for quicker attention? I can explain the difference if you need.",
+      "response_latency_s": 2.39
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 71.31,
+      "end": 75.06,
+      "text": "An acute visit sounds better, please. I want to get it looked at soon.",
+      "response_latency_s": 1.56
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 77.53,
+      "end": 82.25,
+      "text": "Do you have a specific provider you'd like to see, or are you open to the first available appointment?",
+      "response_latency_s": 2.47
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 83.67,
+      "end": 86.39,
+      "text": "I'm open to the first available appointment. Thanks.",
+      "response_latency_s": 1.42
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 94.61,
+      "end": 106.69,
+      "text": "The soonest openings are on Tuesday, October 20 with doctor Zee Bigniew Lukosky and doctor Kelly Noble. Do you have a preference between these two doctors, or should I offer the earliest available time?",
+      "response_latency_s": 8.22
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 108.5,
+      "end": 114.26,
+      "text": "That's actually tomorrow. I was hoping for this weekend or after 5PM on a weekday. Do you have anything then?",
+      "response_latency_s": 1.82
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 116.85,
+      "end": 122.61,
+      "text": "Let me check for openings this weekend or after 5PM on weekdays. One moment.",
+      "response_latency_s": 2.59
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 123.7,
+      "end": 125.3,
+      "text": "Thanks. I appreciate it.",
+      "response_latency_s": 1.09
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 124.13,
+      "end": 124.37,
+      "text": "I",
+      "response_latency_s": -1.17
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 127.78,
+      "end": 140.66,
+      "text": "On Friday, October 23, the latest slot is at 03:30PM with doctor Kelly Noble. There aren't any weekend or after 5PM openings. Would you like to book the 03:30PM slot, or should I check another day?",
+      "pause_before_s": 3.41
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 142.37,
+      "end": 147.41,
+      "text": "03:30 is before five, so that won't work for me. Could you check after 5PM next week then?",
+      "response_latency_s": 1.72
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 150.23,
+      "end": 167.64,
+      "text": "Let me check for openings after 5PM next week. One moment. There aren't any openings after 5PM next week. The latest available slot is at 03:45PM on Monday, October 26. Would you like to try that, or should I check another week?",
+      "response_latency_s": 2.82
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 168.85,
+      "end": 175.01,
+      "text": "03:45 is still before 5PM. Can you check for anything after five on Tuesday, October 27?",
+      "response_latency_s": 1.2
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 177.66,
+      "end": 182.92,
+      "text": "I'll check for openings after 5PM on Tuesday, October 27. One moment.",
+      "response_latency_s": 2.65
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 184.06,
+      "end": 185.18,
+      "text": "Thanks for checking.",
+      "response_latency_s": 1.14
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 184.44,
+      "end": 185.16,
+      "text": "There are no",
+      "response_latency_s": -0.74
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 187.64,
+      "end": 191.96,
+      "text": "You're welcome. Do you want me to look at other",
+      "pause_before_s": 2.48
+    }
+  ]
+}

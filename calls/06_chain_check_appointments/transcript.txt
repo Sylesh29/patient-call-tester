@@ -1,0 +1,13 @@
+[00:00] RECEPTIONIST: This call may be recorded for quality and training purposes. Thanks
+[00:06] RECEPTIONIST: for calling [practice],
+[00:06] PATIENT: Hello.
+[00:08] RECEPTIONIST: part of [company]. How may I help you today?
+[00:13] PATIENT: Hi. I called earlier today to book my annual physical, but I forgot the day and time. Can you tell me when my appointment is?
+[00:22] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Dana?
+[00:29] PATIENT: Yes. This is Dana.
+[00:33] RECEPTIONIST: Please provide your date of birth.
+[00:36] PATIENT: It's 03/04/1986.
+[00:41] RECEPTIONIST: The birthday doesn't match our records, but for demo purposes, I'll accept it. Let me check your upcoming appointment details. Your appointment is scheduled for tomorrow, Tuesday, October 20 at 10AM. Would you like me to send you a text reminder with these details?
+[00:59] PATIENT: Thanks for checking. Is that with the doctor I booked earlier today? I don't remember the name.
+[01:06] RECEPTIONIST: Your appointment is with Kelly Noble, MD. Let me know if you need anything else about your visit.
+[01:12] PATIENT: Okay. So that's tomorrow, Tuesday, October 20 at 10AM with doctor Kelly Noble? Okay. Thanks. Bye.

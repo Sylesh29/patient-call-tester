@@ -1,0 +1,16 @@
+[00:00] RECEPTIONIST: This call may be recorded for quality and training purposes. Thanks for calling [practice],
+[00:06] PATIENT: Hello.
+[00:08] RECEPTIONIST: part of [company]. How may I help you today?
+[00:13] PATIENT: Hi. I need to move my annual physical appointment to the week after next, any afternoon.
+[00:20] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Data?
+[00:26] PATIENT: Actually, it's Dana, Dana Whitfield. Sorry if that was unclear.
+[00:32] RECEPTIONIST: No problem. Please provide your date of birth.
+[00:35] PATIENT: It's 03/04/1986.
+[00:41] RECEPTIONIST: Just to confirm, I have your name as Dana Whitfield, and your date of birth is 03/04/1986. Is that correct?
+[00:50] PATIENT: Yes. That's right.
+[00:53] RECEPTIONIST: Thanks for confirming. One moment while I look up your appointment details. Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, I can confirm your name and date of birth again.
+[01:11] PATIENT: Yes. Please use the number I gave you. (555) 555-0123.
+[01:22] RECEPTIONIST: I'm unable to find your record in our system. I can connect you to our patient support team, or if you'd like, I can take a message for follow-up. Would you like to speak with someone from our team?
+[01:34] PATIENT: Yes. Please transfer me to the patient support team. I need to move my annual physical to the week
+[01:37] RECEPTIONIST: Transferring you now. Thank you. Hello. I'm You've reached the [company] test line. Goodbye.
+[01:45] PATIENT: Hi. This is Dana Whitfield. I need to reschedule my annual physical to the week after next. Any afternoon, please.

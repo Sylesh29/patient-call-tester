@@ -1,0 +1,21 @@
+[00:00] RECEPTIONIST: Call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?
+[00:15] PATIENT: Hello. I wanna make a first appointment with a doctor. Can we please continue in Spanish?
+[00:22] RECEPTIONIST: Would you like to connect to a Spanish speaking agent?
+[00:26] PATIENT: Yes, please. I would like to speak with someone in Spanish.
+[00:31] RECEPTIONIST: Esta llamada puede ser grabada con fines de calidad y capacitación. ¿Cómo le puedo ayudar hoy?
+[00:41] PATIENT: Hola, necesito una cita con un médico para la próxima semana. ¿Hay alguna disponibilidad?
+[00:49] RECEPTIONIST: Veo que llama desde el número que tenemos registrado. ¿Estoy hablando con Dana?
+[00:57] PATIENT: No, soy Rosa Delgado, la mamá de Dan. ¿Puedo continuar en español?
+[01:03] RECEPTIONIST: Por supuesto. Por favor, indiquen el nombre completo del paciente y la fecha de nacimiento.
+[01:12] PATIENT: Me llamo Rosa Delgado. Mi fecha de nacimiento es 2 de noviembre de 1958.
+[01:22] RECEPTIONIST: Para confirmar, ¿me puede decir cómo se escribe su nombre completo y su fecha de nacimiento, por favor?
+[01:38] RECEPTIONIST: ¿Podría, por favor, deletrear su nombre completo y confirmar fecha de nacimiento?
+[01:46] PATIENT: Claro, Rosa se escribe r o s a, Delgado, d e l g a d o. Mi fecha de nacimiento es 2 de noviembre de 1958.
+[01:57] RECEPTIONIST: ¿Le gustaría que busque su registro usando un número de teléfono? Si es así, ¿podría decirme el número que tiene registrado con nosotros? Si no está segura...
+[02:08] PATIENT: Sí, mi número es mi número es 8 0 5 3 60 60 Y 47.
+[02:20] RECEPTIONIST: Tengo su número como 8 0 5 3 6 0 6 4 0 7. Y su fecha de nacimiento, como el 2 de noviembre de 1958. ¿Es correcto?
+[02:35] PATIENT: Sí, esa es mi Muy bien, gracias. ¿Podría decirme cuándo es la cita disponible para la próxima semana?
+[02:42] RECEPTIONIST: No encuentro un registro con esa información. Ya voy a comunicar con nuestro equipo de soporte para que puedan ayudar. Por favor, permanezca en la línea. Le paso la llamada ahora mismo. Gracias. Hello.
+[03:00] PATIENT: Hola, soy Rosa Delgado.
+[03:00] RECEPTIONIST: You've reached the [company] test line. Goodbye.
+[03:05] PATIENT: Oh, okay. I'll call back. Thank you for your help. Goodbye.

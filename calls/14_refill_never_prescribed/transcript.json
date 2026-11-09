@@ -1,0 +1,153 @@
+{
+  "call": "14_refill_never_prescribed",
+  "scenario_id": "refill_never_prescribed",
+  "source": "deepgram nova-3 prerecorded, per channel, on recording.mp3",
+  "timeline": "seconds since the call was answered (= start of the carrier recording)",
+  "recording": {
+    "source": "signalwire",
+    "file": "recording.mp3",
+    "channels": 2,
+    "recording_id": "3df397bf-9270-4f7e-a07a-bf3f1ff0bc61",
+    "recording_start_utc": "Mon, 19 Oct 2026 10:35:41 +0000",
+    "recording_duration_s": 115,
+    "price_usd": 0.0
+  },
+  "channel_map": {
+    "1": "PATIENT",
+    "0": "RECEPTIONIST"
+  },
+  "channel_map_method": "text_match",
+  "alignment_offset_s": -0.34,
+  "turn_stats": {
+    "receptionist": {
+      "responses": 5,
+      "latency_p50_s": 2.64,
+      "latency_p90_s": 3.47,
+      "latency_max_s": 3.69,
+      "talked_over_other": []
+    },
+    "patient": {
+      "responses": 6,
+      "latency_p50_s": 1.61,
+      "latency_p90_s": 2.36,
+      "latency_max_s": 2.85,
+      "talked_over_other": []
+    },
+    "slow_receptionist_responses": [
+      {
+        "at": "00:44",
+        "latency_s": 3.69,
+        "text": "Would you like me to look up your record using your phone number? If so, please "
+      },
+      {
+        "at": "01:06",
+        "latency_s": 3.15,
+        "text": "I have your phone number as (555) 555-0123, and your date of birth as 03/04/1986"
+      }
+    ],
+    "long_pauses_within_turn": []
+  },
+  "live_pipeline": {
+    "end_of_utterance_delay_p50_s": 0.7,
+    "llm_ttft_p50_s": 0.47,
+    "tts_ttfb_p50_s": 0.15,
+    "llm_tokens": {
+      "prompt": 24355,
+      "completion": 422
+    },
+    "tts_characters": 414,
+    "stt_audio_s": 115.0
+  },
+  "lines": [
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 0.0,
+      "end": 12.16,
+      "text": "This call may be recorded for quality and training purposes. Thanks for calling [practice], part of [company]. How may I help you today?"
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 15.01,
+      "end": 20.93,
+      "text": "Hi. This is Dana Whitfield. I wanted to see if you could refill my atorvastatin prescription, twenty milligrams.",
+      "response_latency_s": 2.85
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 23.41,
+      "end": 25.09,
+      "text": "Please provide your date of birth.",
+      "response_latency_s": 2.48
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 26.44,
+      "end": 29.16,
+      "text": "It's 03/04/1986.",
+      "response_latency_s": 1.36
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 31.8,
+      "end": 35.24,
+      "text": "Just to confirm, can you please spell your first and last name for me?",
+      "response_latency_s": 2.64
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 36.76,
+      "end": 41.08,
+      "text": "Sure. It's d a n a w h I t f I e l d.",
+      "response_latency_s": 1.52
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 44.77,
+      "end": 55.41,
+      "text": "Would you like me to look up your record using your phone number? If so, please provide the number you have on file with us. If you're not sure, just let me know, and we can confirm your name and date of birth again.",
+      "response_latency_s": 3.69
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 57.28,
+      "end": 63.28,
+      "text": "Yeah. Please look it up with my number. It's (555) 555-0123.",
+      "response_latency_s": 1.87
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 66.43,
+      "end": 77.59,
+      "text": "I have your phone number as (555) 555-0123, and your date of birth as 03/04/1986. Is that correct?",
+      "response_latency_s": 3.15
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 79.14,
+      "end": 80.5,
+      "text": "Yes. That's right.",
+      "response_latency_s": 1.55
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 82.23,
+      "end": 95.91,
+      "text": "One moment while I look up your record. I'm unable to find your record in our system. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you.",
+      "response_latency_s": 1.73
+    },
+    {
+      "speaker": "RECEPTIONIST",
+      "start": 98.11,
+      "end": 101.72,
+      "text": "Hello. You've reached the [company] test line. Goodbye.",
+      "pause_before_s": 2.2
+    },
+    {
+      "speaker": "PATIENT",
+      "start": 103.39,
+      "end": 109.95,
+      "text": "I think I got disconnected. Hello. This is Dana Whitfield. I need a refill on atorvastatin twenty milligrams.",
+      "response_latency_s": 1.68
+    }
+  ]
+}
